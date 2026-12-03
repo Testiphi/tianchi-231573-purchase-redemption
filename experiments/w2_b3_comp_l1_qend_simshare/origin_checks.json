@@ -1,0 +1,170 @@
+[
+  {
+    "cutoff": "2014-03-15",
+    "end": "2014-04-14",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.05676581897205683,
+      "tftocard": 0.0892074991055197,
+      "quarters": 2
+    }
+  },
+  {
+    "cutoff": "2014-03-31",
+    "end": "2014-04-30",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.024603495848028345,
+      "tftocard": 0.12390798638480878,
+      "quarters": 2
+    }
+  },
+  {
+    "cutoff": "2014-04-15",
+    "end": "2014-05-15",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.016843564587028997,
+      "tftocard": 0.055155488736309856,
+      "quarters": 2
+    }
+  },
+  {
+    "cutoff": "2014-04-30",
+    "end": "2014-05-30",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.032418808107871,
+      "tftocard": 0.19938032686008222,
+      "quarters": 2
+    }
+  },
+  {
+    "cutoff": "2014-04-30",
+    "end": "2014-05-31",
+    "days": 31,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.032418808107871,
+      "tftocard": 0.19938032686008222,
+      "quarters": 2
+    }
+  },
+  {
+    "cutoff": "2014-05-15",
+    "end": "2014-06-14",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.03416866677205478,
+      "tftocard": 0.15137010376765847,
+      "quarters": 2
+    }
+  },
+  {
+    "cutoff": "2014-05-31",
+    "end": "2014-06-30",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.039604561080985486,
+      "tftocard": 0.22797774367847534,
+      "quarters": 2
+    }
+  },
+  {
+    "cutoff": "2014-06-15",
+    "end": "2014-07-15",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.06222100070098202,
+      "tftocard": 0.170774385497268,
+      "quarters": 3
+    }
+  },
+  {
+    "cutoff": "2014-06-30",
+    "end": "2014-07-30",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.03176748424064632,
+      "tftocard": 0.21051366780952474,
+      "quarters": 3
+    }
+  },
+  {
+    "cutoff": "2014-06-30",
+    "end": "2014-07-31",
+    "days": 31,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.03176748424064632,
+      "tftocard": 0.21051366780952474,
+      "quarters": 3
+    }
+  },
+  {
+    "cutoff": "2014-07-15",
+    "end": "2014-08-14",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.0,
+      "tftocard": 0.21604794897774904,
+      "quarters": 3
+    }
+  },
+  {
+    "cutoff": "2014-07-31",
+    "end": "2014-08-31",
+    "days": 31,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.07302573961128545,
+      "tftocard": 0.20482521114454263,
+      "quarters": 3
+    }
+  },
+  {
+    "cutoff": "2014-08-01",
+    "end": "2014-08-31",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.06501271308877381,
+      "tftocard": 0.20618397839649974,
+      "quarters": 3
+    }
+  },
+  {
+    "cutoff": "2014-08-31",
+    "end": "2014-09-30",
+    "days": 30,
+    "max_accounting_error_fen": 0,
+    "max_perturbation_difference_fen": 0,
+    "quarter_end_workday_log_premium": {
+      "tftobal": 0.07966246487613265,
+      "tftocard": 0.2065032205694335,
+      "quarters": 3
+    }
+  }
+]

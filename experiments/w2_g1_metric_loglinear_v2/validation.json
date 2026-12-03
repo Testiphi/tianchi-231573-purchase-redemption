@@ -1,0 +1,255 @@
+{
+  "gradient_check": {
+    "parameters_checked": 58,
+    "max_diff": 1.4605743697826412e-10
+  },
+  "inner_feature_replays": [
+    {
+      "cutoff": "2013-10-26",
+      "horizons": 14,
+      "max_diff": 0.0
+    },
+    {
+      "cutoff": "2014-03-25",
+      "horizons": 30,
+      "max_diff": 0.0
+    },
+    {
+      "cutoff": "2014-06-23",
+      "horizons": 30,
+      "max_diff": 0.0
+    }
+  ],
+  "perturbed_observed_columns": [
+    "tBalance",
+    "yBalance",
+    "total_purchase_amt",
+    "direct_purchase_amt",
+    "purchase_bal_amt",
+    "purchase_bank_amt",
+    "total_redeem_amt",
+    "consume_amt",
+    "transfer_amt",
+    "tftobal_amt",
+    "tftocard_amt",
+    "share_amt",
+    "category1",
+    "category2",
+    "category3",
+    "category4",
+    "net_flow",
+    "active_users",
+    "nonzero_bal_users",
+    "purchase_users",
+    "redeem_users",
+    "consume_users",
+    "tftocard_users",
+    "new_users",
+    "new_users_purchase",
+    "new_users_redeem",
+    "top1_purchase",
+    "top5_purchase",
+    "top1_redeem",
+    "top5_redeem",
+    "purchase_cap_100k",
+    "purchase_cap_200k",
+    "purchase_cap_500k",
+    "redeem_cap_100k",
+    "redeem_cap_200k",
+    "redeem_cap_500k",
+    "tier0_bal",
+    "tier0_purchase",
+    "tier0_redeem",
+    "tier0_users",
+    "tier1_bal",
+    "tier1_purchase",
+    "tier1_redeem",
+    "tier1_users",
+    "tier2_bal",
+    "tier2_purchase",
+    "tier2_redeem",
+    "tier2_users",
+    "tier3_bal",
+    "tier3_purchase",
+    "tier3_redeem",
+    "tier3_users",
+    "mfd_daily_yield",
+    "mfd_7daily_yield",
+    "Interest_O_N",
+    "Interest_1_W",
+    "Interest_2_W",
+    "Interest_1_M",
+    "Interest_3_M",
+    "Interest_6_M",
+    "Interest_9_M",
+    "Interest_1_Y"
+  ],
+  "post_cutoff_refits": [
+    {
+      "cutoff": "2014-03-31",
+      "end": "2014-04-30",
+      "rows": 30,
+      "perturbed_future_rows": 183,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        125568459.7458131,
+        92124931.6218197
+      ]
+    },
+    {
+      "cutoff": "2014-04-30",
+      "end": "2014-05-31",
+      "rows": 31,
+      "perturbed_future_rows": 153,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        105537231.55312034,
+        93320276.60871604
+      ]
+    },
+    {
+      "cutoff": "2014-05-31",
+      "end": "2014-06-30",
+      "rows": 30,
+      "perturbed_future_rows": 122,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        140893677.99806115,
+        133988098.52027884
+      ]
+    },
+    {
+      "cutoff": "2014-06-30",
+      "end": "2014-07-31",
+      "rows": 31,
+      "perturbed_future_rows": 92,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        141875382.36755994,
+        152321758.7015053
+      ]
+    },
+    {
+      "cutoff": "2014-07-31",
+      "end": "2014-08-31",
+      "rows": 31,
+      "perturbed_future_rows": 61,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        143715145.64680135,
+        160207998.91840652
+      ]
+    },
+    {
+      "cutoff": "2014-03-15",
+      "end": "2014-04-14",
+      "rows": 30,
+      "perturbed_future_rows": 199,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        128293613.89715494,
+        92854891.9202041
+      ]
+    },
+    {
+      "cutoff": "2014-04-15",
+      "end": "2014-05-15",
+      "rows": 30,
+      "perturbed_future_rows": 168,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        108466980.36432633,
+        93338910.34620261
+      ]
+    },
+    {
+      "cutoff": "2014-04-30",
+      "end": "2014-05-30",
+      "rows": 30,
+      "perturbed_future_rows": 153,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        105537231.55312034,
+        93320276.60871604
+      ]
+    },
+    {
+      "cutoff": "2014-05-15",
+      "end": "2014-06-14",
+      "rows": 30,
+      "perturbed_future_rows": 138,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        149627605.83091527,
+        136613918.39127666
+      ]
+    },
+    {
+      "cutoff": "2014-06-15",
+      "end": "2014-07-15",
+      "rows": 30,
+      "perturbed_future_rows": 107,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        157102467.56607926,
+        136038455.6408938
+      ]
+    },
+    {
+      "cutoff": "2014-06-30",
+      "end": "2014-07-30",
+      "rows": 30,
+      "perturbed_future_rows": 92,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        141875382.36755994,
+        152321758.7015053
+      ]
+    },
+    {
+      "cutoff": "2014-07-15",
+      "end": "2014-08-14",
+      "rows": 30,
+      "perturbed_future_rows": 77,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        142890623.99915338,
+        159150848.8688199
+      ]
+    },
+    {
+      "cutoff": "2014-08-01",
+      "end": "2014-08-31",
+      "rows": 30,
+      "perturbed_future_rows": 60,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        146499934.7436436,
+        159651187.4770869
+      ]
+    },
+    {
+      "cutoff": "2014-08-31",
+      "end": "2014-09-30",
+      "rows": 30,
+      "perturbed_future_rows": 30,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        129264197.57158938,
+        124372828.47792214
+      ]
+    }
+  ],
+  "cv5_bias_gate": {
+    "pass": true,
+    "tolerance": 0.03,
+    "cv5_mean": {
+      "p_bias": 0.0010577716507012946,
+      "r_bias": -0.004495449745455236
+    },
+    "cv5_pooled": {
+      "p_bias": 0.0007605266722733325,
+      "r_bias": -0.0046464185874551195
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "gradient_check": {
+    "parameters_checked": 290,
+    "max_diff": 2.158368830884605e-10
+  },
+  "inner_feature_replays": [
+    {
+      "cutoff": "2013-10-26",
+      "horizons": 14,
+      "max_diff": 0.0
+    },
+    {
+      "cutoff": "2014-03-25",
+      "horizons": 30,
+      "max_diff": 0.0
+    },
+    {
+      "cutoff": "2014-06-23",
+      "horizons": 30,
+      "max_diff": 0.0
+    }
+  ],
+  "perturbed_observed_columns": [
+    "tBalance",
+    "yBalance",
+    "total_purchase_amt",
+    "direct_purchase_amt",
+    "purchase_bal_amt",
+    "purchase_bank_amt",
+    "total_redeem_amt",
+    "consume_amt",
+    "transfer_amt",
+    "tftobal_amt",
+    "tftocard_amt",
+    "share_amt",
+    "category1",
+    "category2",
+    "category3",
+    "category4",
+    "net_flow",
+    "active_users",
+    "nonzero_bal_users",
+    "purchase_users",
+    "redeem_users",
+    "consume_users",
+    "tftocard_users",
+    "new_users",
+    "new_users_purchase",
+    "new_users_redeem",
+    "top1_purchase",
+    "top5_purchase",
+    "top1_redeem",
+    "top5_redeem",
+    "purchase_cap_100k",
+    "purchase_cap_200k",
+    "purchase_cap_500k",
+    "redeem_cap_100k",
+    "redeem_cap_200k",
+    "redeem_cap_500k",
+    "tier0_bal",
+    "tier0_purchase",
+    "tier0_redeem",
+    "tier0_users",
+    "tier1_bal",
+    "tier1_purchase",
+    "tier1_redeem",
+    "tier1_users",
+    "tier2_bal",
+    "tier2_purchase",
+    "tier2_redeem",
+    "tier2_users",
+    "tier3_bal",
+    "tier3_purchase",
+    "tier3_redeem",
+    "tier3_users",
+    "mfd_daily_yield",
+    "mfd_7daily_yield",
+    "Interest_O_N",
+    "Interest_1_W",
+    "Interest_2_W",
+    "Interest_1_M",
+    "Interest_3_M",
+    "Interest_6_M",
+    "Interest_9_M",
+    "Interest_1_Y"
+  ],
+  "post_cutoff_refits": [
+    {
+      "cutoff": "2014-03-31",
+      "end": "2014-04-30",
+      "rows": 30,
+      "perturbed_future_rows": 183,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        137421914.53526363,
+        52574277.09326126
+      ]
+    },
+    {
+      "cutoff": "2014-04-30",
+      "end": "2014-05-31",
+      "rows": 31,
+      "perturbed_future_rows": 153,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        93664791.91952178,
+        93857116.22564629
+      ]
+    },
+    {
+      "cutoff": "2014-05-31",
+      "end": "2014-06-30",
+      "rows": 30,
+      "perturbed_future_rows": 122,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        134566073.35966548,
+        136739805.40848368
+      ]
+    },
+    {
+      "cutoff": "2014-06-30",
+      "end": "2014-07-31",
+      "rows": 31,
+      "perturbed_future_rows": 92,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        136456317.72873306,
+        152522201.9564582
+      ]
+    },
+    {
+      "cutoff": "2014-07-31",
+      "end": "2014-08-31",
+      "rows": 31,
+      "perturbed_future_rows": 61,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        143723704.9635944,
+        167322545.19661984
+      ]
+    },
+    {
+      "cutoff": "2014-03-15",
+      "end": "2014-04-14",
+      "rows": 30,
+      "perturbed_future_rows": 199,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        154581128.40196663,
+        64760853.99332698
+      ]
+    },
+    {
+      "cutoff": "2014-04-15",
+      "end": "2014-05-15",
+      "rows": 30,
+      "perturbed_future_rows": 168,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        94331698.98420237,
+        98837847.3714667
+      ]
+    },
+    {
+      "cutoff": "2014-04-30",
+      "end": "2014-05-30",
+      "rows": 30,
+      "perturbed_future_rows": 153,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        93664791.91952178,
+        93857116.22564629
+      ]
+    },
+    {
+      "cutoff": "2014-05-15",
+      "end": "2014-06-14",
+      "rows": 30,
+      "perturbed_future_rows": 138,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        140893760.76701087,
+        141295199.12567556
+      ]
+    },
+    {
+      "cutoff": "2014-06-15",
+      "end": "2014-07-15",
+      "rows": 30,
+      "perturbed_future_rows": 107,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        159145740.60457256,
+        140322835.32003486
+      ]
+    },
+    {
+      "cutoff": "2014-06-30",
+      "end": "2014-07-30",
+      "rows": 30,
+      "perturbed_future_rows": 92,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        136456317.72873306,
+        152522201.9564582
+      ]
+    },
+    {
+      "cutoff": "2014-07-15",
+      "end": "2014-08-14",
+      "rows": 30,
+      "perturbed_future_rows": 77,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        145436970.61493003,
+        156678373.02342185
+      ]
+    },
+    {
+      "cutoff": "2014-08-01",
+      "end": "2014-08-31",
+      "rows": 30,
+      "perturbed_future_rows": 60,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        145091865.38990083,
+        165852077.58536887
+      ]
+    },
+    {
+      "cutoff": "2014-08-31",
+      "end": "2014-09-30",
+      "rows": 30,
+      "perturbed_future_rows": 30,
+      "max_abs_diff_fen": 0.0,
+      "min_prediction_fen": [
+        127139888.16764751,
+        136968403.38134688
+      ]
+    }
+  ],
+  "max_recursive_share_error_fen": 2.3283064365386963e-09,
+  "cv5_component_shares": {
+    "purchase_bal_amt": {
+      "predicted_fraction_of_side": 0.3404270938266051,
+      "observed_fraction_of_side": 0.35909798725410663
+    },
+    "purchase_bank_amt": {
+      "predicted_fraction_of_side": 0.6494739548641741,
+      "observed_fraction_of_side": 0.6311625665682793
+    },
+    "consume_amt": {
+      "predicted_fraction_of_side": 0.16831447135399868,
+      "observed_fraction_of_side": 0.2034021242061739
+    },
+    "tftobal_amt": {
+      "predicted_fraction_of_side": 0.13596182535717843,
+      "observed_fraction_of_side": 0.13601848177603568
+    },
+    "tftocard_amt": {
+      "predicted_fraction_of_side": 0.695723703288823,
+      "observed_fraction_of_side": 0.6605793940177904
+    },
+    "share_amt": {
+      "predicted_fraction_of_side": 0.010098951309220719,
+      "observed_fraction_of_side": 0.00973944617761411
+    }
+  }
+}

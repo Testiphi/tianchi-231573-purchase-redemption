@@ -1,0 +1,29 @@
+{
+  "ablation": {
+    "cv5": {
+      "stage1": 155.54904206740352,
+      "boosted": 155.4781767759897,
+      "delta": -0.07086529141380993
+    },
+    "cv10": {
+      "stage1": 151.4762157179253,
+      "boosted": 151.64913699099264,
+      "delta": 0.17292127306734528
+    }
+  },
+  "august_linear": 153.75540213534248,
+  "seconds": 7.38605179998558,
+  "positive_and_finite": true,
+  "perturbation": {
+    "cutoff": "2014-06-30",
+    "historical_origin": "2014-05-16",
+    "perturbed_observation_columns": 62,
+    "max_absolute_difference": {
+      "forecast": 0.0,
+      "base": 0.0,
+      "residual": 0.0
+    },
+    "historical_features_base_and_rescale_equal": true,
+    "inner_scores_and_scales_equal": true
+  }
+}

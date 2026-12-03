@@ -1,0 +1,73 @@
+30-day linear proxy score, arithmetic mean across folds
+          CV5    CV10     Aug  CV5 wMAPE %  CV10 wMAPE %  Aug purchase bias %
+model                                                                        
+W1-A1  159.70  152.12  157.57        15.35         16.54                -8.41
+W2-A1  161.93  156.37  161.30        14.78         15.78                -9.65
+W2-A2  160.71  156.71  159.64        14.94         15.70                -9.05
+W2-A3  160.59  158.05  158.69        15.06         15.65                -5.58
+W2-A4  153.71  145.17  153.88        15.62         16.91                -8.83
+
+All folds
+model             W1-A1   W2-A1   W2-A2   W2-A3   W2-A4
+suite fold                                             
+cv10  r20140315  110.45  130.32  129.16  125.11  112.22
+      r20140331  170.61  166.64  166.51  171.30  166.26
+      r20140415  162.90  159.82  160.13  166.46  135.77
+      r20140430  163.33  169.03  163.07  159.95  160.19
+      r20140515  151.70  169.18  164.92  164.16  161.01
+      r20140531  138.36  138.05  142.15  145.68  136.59
+      r20140615  137.78  137.95  149.69  163.06  135.17
+      r20140630  167.74  172.85  170.61  164.70  150.17
+      r20140715  160.22  156.42  160.39  161.94  140.11
+      r20140801  158.12  163.44  160.48  158.19  154.26
+cv5   m201404    170.61  166.64  166.51  171.30  166.26
+      m201405    164.46  171.31  165.42  163.85  161.71
+      m201406    138.36  138.05  142.15  145.68  136.59
+      m201407    167.50  172.34  169.83  163.42  150.12
+      m201408    157.57  161.30  159.64  158.69  153.88
+
+Pooled calendar slices
+model                              W1-A1   W2-A1   W2-A2   W2-A3   W2-A4
+suite slice               n_days                                        
+cv10  makeup_workday      2       109.51  116.68  116.16  121.12   74.04
+      month_start_end     57      156.06  155.39  156.00  156.66  126.93
+      normal_weekend      74      140.83  147.11  142.57  150.29  141.12
+      normal_workday      197     159.43  160.07  163.09  162.31  146.62
+      post_holiday_return 4        72.79  152.25  127.44  140.75  151.95
+      pre_holiday_workday 6       165.26  149.32  160.50  156.66  166.63
+      statutory_holiday   17      135.59  161.93  154.68  151.44  145.23
+cv5   makeup_workday      1       128.85  132.91  130.74  109.07   81.29
+      month_start_end     30      162.42  155.41  156.87  157.94  132.04
+      normal_weekend      38      151.85  154.62  149.81  156.09  151.16
+      normal_workday      100     166.60  165.01  165.37  162.65  154.09
+      post_holiday_return 2        99.02  169.01  146.69  164.08  168.63
+      pre_holiday_workday 3       183.28  146.52  166.79  162.55  186.42
+      statutory_holiday   9       126.39  167.46  160.79  161.47  154.68
+
+Historical quarter contrasts at the September origin, capped component (%)
+segment    off   work  work_dom_10_end  work_dom_1_9
+month                                               
+2013-09  89.37  21.47            23.94           NaN
+2013-12  -1.80  25.75            31.77          6.88
+2014-03  26.05  21.27            21.85         -2.43
+2014-06  27.46  14.76            28.00          2.41
+
+Primary minus paired control, mean linear points
+suite                       cv10   cv5
+control                               
+a1_original_holiday_shape   3.00  4.30
+a1_raw_only                 3.12  4.71
+a1_redeem_cap_500k         -1.33 -0.59
+a1_uniform_quarter          3.36  0.99
+a2_cap_only                -0.88 -1.48
+a2_no_dow_dom              -0.16 -1.24
+a2_workday_dom_ge_10_only   2.45  3.03
+a2_workday_only             1.33  1.44
+a3_no_prequential_bias      3.26  2.12
+a3_no_shibor               -0.07  0.08
+a3_no_user_yield_or_shibor  0.02 -0.78
+
+CV10 counts origin/date pairs. Month edges overlap the other calendar slices.
+Quarter contrasts use ordinary days and completed same-regime neighbor months at each origin.
+Pre-March contrasts use redemption relative to purchase. Missing cells lack sufficient support.
+September has no observed targets. All four models passed exact post-cutoff replay on 16 forecasts each.
