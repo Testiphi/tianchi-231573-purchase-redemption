@@ -1,0 +1,16 @@
+model,metric,value,target,passed
+w35_d1_lgbm_segqend_500k,cv5_total,162.21402520992183,162.5,False
+w35_d1_lgbm_segqend_500k,cv10_total,157.88148956832933,158.5,False
+w35_d1_lgbm_segqend_500k,cv5_redeem,156.2723426389747,156.0,True
+w35_d1_lgbm_segqend_500k,cv5_purchase,169.47608168552387,171.0,False
+w35_d2_catboost_segqend_500k,cv5_total,161.70636391173417,162.0,False
+w35_d2_catboost_segqend_500k,cv10_total,157.73445403299482,158.0,False
+w35_d2_catboost_segqend_500k,cv5_redeem,156.58651550867813,156.0,True
+w35_d3_xgb_segqend_500k,cv5_total,162.40446262692308,162.0,True
+w35_d3_xgb_segqend_500k,cv10_total,157.81936793264123,158.0,False
+w35_d3_xgb_segqend_500k,cv5_redeem,156.6350427275886,156.0,True
+w35_b1_comp_segqend_500k,cv5_total,159.34580221101447,159.5,False
+w35_b1_comp_segqend_500k,cv10_total,157.70548376441843,156.5,True
+w35_b1_comp_segqend_500k,cv5_redeem,152.02144110510542,154.0,False
+w35_b1_comp_segqend_500k,cv5_share_mape_pct,2.24720617220906,2.4,True
+w35_b1_comp_segqend_500k,cv10_share_mape_pct,3.7849482737874625,2.4,False

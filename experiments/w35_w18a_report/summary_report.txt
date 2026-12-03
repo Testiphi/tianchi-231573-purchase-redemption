@@ -1,0 +1,166 @@
+Wave 3.5A | Tianchi 231573 | local fixed-origin proxies
+
+Equal fold means. CV5 and CV10 overlap. The candidate comparison uses both suites for selection. Neither validation suite contains a long-holiday departure. Their gains measure the paired model settings. January 30 tests the holiday mechanism separately. September has no observed outcomes. Amounts are fen unless labelled wanyuan (1,000,000 fen).
+
+Monthly and rolling results, including parent models
+                       model  cv5_lin  cv5_comp   cv5_p   cv5_r  cv5_wmape_pct  aug_lin  cv10_lin  cv10_comp  cv10_p  cv10_r  cv10_wmape_pct
+     w2_a1_whale_eb_periodic  161.929   141.498 170.648 154.796         14.777  161.303   156.371    136.577 161.545 152.137          15.785
+       w25_a_unified_eb_500k  161.018   140.344 165.787 157.116         14.976  160.145   157.350    137.298 158.391 156.499          15.710
+       w3_a1_eb_fastdow_500k  162.785   142.141 169.713 157.118         14.827  159.726   158.561    138.540 162.087 155.676          15.637
+      w35_a1_eb_half_fb_500k  164.198   143.412 172.603 157.322         14.605  163.282   159.720    139.667 163.086 156.966          15.427
+   w25_f2_tier_segqend_whale  163.918   143.628 170.527 158.510         14.607  166.049   160.369    140.160 165.594 156.094          15.234
+    w3_f2_tier_fastdow_asymq  163.118   142.283 169.086 158.235         14.730  163.952   161.368    140.878 165.335 158.122          15.135
+   w35_f2_tier_prelong_champ  164.134   143.733 171.592 158.031         14.561  165.738   161.072    140.665 167.012 156.212          15.143
+   w25_f1_city_segqend_whale  161.101   141.085 170.052 153.778         14.841  167.774   157.100    137.145 164.228 151.269          15.773
+    w3_f1_city_fastdow_asymq  160.025   139.939 167.871 153.606         14.932  168.335   156.713    136.632 163.547 151.121          15.784
+   w35_f1_city_prelong_champ  161.698   141.732 169.559 155.267         14.829  171.148   157.778    137.952 164.106 152.600          15.755
+  w25_c_sarimax_segqend_500k  161.258   140.807 170.191 153.950         14.981  165.538   156.187    136.263 162.925 150.675          15.835
+ w3_c1_sarimax_fastdow_asymq  160.976   140.472 166.229 156.678         15.083  163.547   154.953    135.189 159.079 151.577          16.071
+w35_c1_sarimax_prelong_champ  161.824   141.410 168.795 156.121         15.031  165.093   156.024    136.383 161.222 151.772          15.978
+      w25_e_gam_segqend_500k  159.435   138.868 162.417 156.995         15.104  162.074   156.687    136.566 158.528 155.180          15.713
+    w35_e1_gam_prelong_champ  161.523   141.161 166.154 157.735         14.889  162.479   158.070    138.021 160.948 155.716          15.574
+
+Sunday redemption and Monday purchase. Bias is median 100 * (forecast / actual - 1).
+                       model  cv5_sun_r_n  cv5_sun_r_linear  cv5_sun_r_median_bias_pct  cv5_mon_p_n  cv5_mon_p_linear  cv5_mon_p_median_bias_pct  cv10_sun_r_n  cv10_sun_r_linear  cv10_sun_r_median_bias_pct  cv10_mon_p_n  cv10_mon_p_linear  cv10_mon_p_median_bias_pct
+     w2_a1_whale_eb_periodic           22           132.054                      5.507           21           158.852                     -4.862            43            124.869                       6.075            43            138.799                       0.720
+       w25_a_unified_eb_500k           22           129.003                      3.073           21           160.130                     -9.915            43            124.932                       1.930            43            134.557                      -9.163
+       w3_a1_eb_fastdow_500k           22           134.848                      1.367           21           165.443                     -6.116            43            132.414                       1.118            43            138.885                      -5.312
+      w35_a1_eb_half_fb_500k           22           130.663                      2.803           21           164.487                     -6.287            43            128.068                       1.443            43            140.687                      -4.475
+   w25_f2_tier_segqend_whale           22           109.893                     12.777           21           155.250                    -10.816            43            110.671                      13.048            43            144.135                      -5.290
+    w3_f2_tier_fastdow_asymq           22           119.547                      9.082           21           157.794                     -9.644            43            118.161                      10.103            43            146.082                      -3.922
+   w35_f2_tier_prelong_champ           22           113.724                     10.982           21           156.696                    -11.235            43            114.832                      11.442            43            146.849                      -5.666
+   w25_f1_city_segqend_whale           22            99.282                     11.054           21           150.742                     -8.403            43            102.107                      10.572            43            140.398                      -3.729
+    w3_f1_city_fastdow_asymq           22           101.451                      6.694           21           153.821                     -6.287            43            106.025                       1.932            43            141.095                      -4.050
+   w35_f1_city_prelong_champ           22           101.791                      8.637           21           153.122                     -6.701            43            105.608                       3.782            43            140.990                      -3.442
+  w25_c_sarimax_segqend_500k           22            95.687                     11.267           21           149.243                     -5.671            43            100.087                       9.611            43            132.810                       0.714
+ w3_c1_sarimax_fastdow_asymq           22            99.494                      9.831           21           155.340                     -5.700            43            101.616                       9.242            43            134.436                       0.159
+w35_c1_sarimax_prelong_champ           22            98.449                     10.303           21           153.043                     -5.354            43            100.316                       9.242            43            131.681                       1.173
+      w25_e_gam_segqend_500k           22           111.961                      9.351           21           158.155                     -9.319            43            114.243                       6.761            43            140.701                      -5.699
+    w35_e1_gam_prelong_champ           22           111.313                      9.893           21           161.160                     -8.418            43            113.318                       7.431            43            143.470                      -3.190
+
+September 28 to 30 | each parent next to its champion | 10,000 yuan
+                       model  sep28_p_wanyuan  sep28_r_wanyuan  sep29_p_wanyuan  sep29_r_wanyuan  sep30_p_wanyuan  sep30_r_wanyuan
+     w2_a1_whale_eb_periodic          196.363          278.180          391.373          350.565          190.494          235.771
+       w25_a_unified_eb_500k          203.090          325.316          404.781          382.783          197.020          262.385
+       w3_a1_eb_fastdow_500k          196.732          325.824          392.106          383.382          190.850          262.796
+      w35_a1_eb_half_fb_500k          199.318          325.316          317.887          446.995          206.944          287.402
+   w25_f2_tier_segqend_whale          210.714          283.336          301.331          409.968          245.899          339.566
+    w3_f2_tier_fastdow_asymq          214.552          286.696          306.532          414.614          250.185          343.477
+   w35_f2_tier_prelong_champ          211.926          281.503          334.165          393.550          218.134          252.385
+   w25_f1_city_segqend_whale          212.302          276.682          301.637          440.644          253.524          373.354
+    w3_f1_city_fastdow_asymq          213.893          263.522          303.871          419.502          255.381          355.779
+   w35_f1_city_prelong_champ          215.280          271.290          347.638          426.414          213.929          294.053
+  w25_c_sarimax_segqend_500k          208.651          289.173          306.043          478.634          249.660          395.960
+ w3_c1_sarimax_fastdow_asymq          210.033          287.487          306.043          478.634          249.660          395.960
+w35_c1_sarimax_prelong_champ          209.843          288.144          336.257          435.287          205.977          294.948
+      w25_e_gam_segqend_500k          206.828          323.562          316.409          446.452          271.359          385.091
+    w35_e1_gam_prelong_champ          206.350          325.023          332.380          435.178          212.903          269.707
+
+Observed candidate scores. Prefer meeting all specified thresholds, then maximize the mean of both linear scores. Thresholds use unrounded numbers.
+   kind                   variant  cv5_lin  cv10_lin  cv5_comp  cv10_comp   cv5_r  aug_lin  worst_target_deficit
+     a1                    native  163.896   159.460   143.130    139.421 157.081  162.261                 0.040
+     a1                quarter_65  163.623   159.558   142.843    139.554 157.002  161.811                 0.000
+     a1                   half_65  163.381   159.349   142.631    139.404 157.075  161.278                 0.151
+     a1                      fast  162.785   158.561   142.141    138.540 157.118  159.726                 0.939
+     a1      native_weekend_split  162.836   158.871   141.950    138.757 157.116  161.586                 0.664
+     a1 settled_native_or_quarter  163.623   159.433   142.843    139.404 157.002  161.811                 0.067
+     a1           weekend_half_65  163.432   159.568   142.503    139.425 156.997  161.492                 0.068
+     a1          residual_half_65  163.355   159.424   142.561    139.452 156.574  161.085                 0.145
+     a1       residual_quarter_65  163.665   159.573   142.873    139.580 156.831  161.665                 0.000
+     a1       sun_r_mon_p_half_65  164.198   159.720   143.412    139.667 157.322  163.282                 0.000
+   tier                    native  163.984   160.282   143.675    139.905 157.789  166.191                 0.518
+   tier                quarter_65  164.134   161.072   143.733    140.665 158.031  165.738                 0.000
+   tier                   half_65  163.654   161.272   143.102    140.807 157.784  164.936                 0.146
+   tier                      fast  163.118   161.368   142.283    140.878 158.235  163.952                 0.682
+   city              same_eb_180d  160.681   157.202   140.555    137.137 153.954  169.534                 0.519
+   city                    native  160.382   156.227   140.074    135.872 152.939  166.911                 1.073
+   city                   half_65  160.177   156.813   140.173    136.785 153.070  167.734                 1.023
+   city                      fast  160.054   156.760   139.947    136.676 153.659  168.335                 1.146
+   city             native_mild_q  160.621   156.719   140.549    136.608 153.419  166.310                 1.190
+   city               slow_mild_q  161.196   157.718   141.060    137.633 154.896  169.525                 0.004
+   city      native_weekend_split  160.984   156.563   140.693    136.173 153.243  169.478                 0.737
+   city        slow_weekend_split  161.192   157.310   141.219    137.479 154.262  171.160                 0.008
+   city       slow_weekend_mild_q  161.698   157.778   141.732    137.952 155.267  171.148                 0.000
+sarimax                w17_pooled  161.590   155.798   141.227    136.165 156.246  165.104                 0.202
+sarimax                 pooled_65  161.455   155.667   141.058    136.015 156.198  165.104                 0.333
+sarimax            pooled_half_65  161.557   155.834   141.099    136.089 155.681  166.297                 0.166
+sarimax             pooled_native  161.081   155.877   140.618    135.901 154.419  166.390                 0.419
+sarimax                fast_split  160.988   154.957   140.488    135.195 156.700  163.545                 1.043
+sarimax        pooled_fast_mild_q  161.824   156.024   141.410    136.383 156.121  165.093                 0.000
+sarimax        pooled_half_mild_q  161.701   156.012   141.210    136.292 155.448  165.898                 0.000
+    gam                split_asym  160.746   157.383   140.084    137.073 156.322  163.447                 1.178
+    gam              split_mild_q  161.039   157.523   140.486    137.320 157.098  163.112                 0.402
+    gam            split_parent_q  160.799   157.430   140.241    137.267 157.334  162.616                 0.166
+    gam               pooled_asym  159.485   156.728   138.814    136.467 156.239  162.837                 1.261
+    gam            weekend_mild_q  159.810   156.877   139.271    136.711 157.050  162.546                 0.450
+    gam     split_parent_redeem_q  161.303   157.826   140.811    137.664 157.334  162.899                 0.166
+    gam         split_near_median  161.443   157.971   141.015    137.865 157.589  162.680                 0.000
+    gam       split_median_redeem  161.523   158.070   141.161    138.021 157.735  162.479                 0.000
+
+Fixed choices
+a1  sun_r_mon_p_half_65
+tier  quarter_65
+city  slow_weekend_mild_q
+sarimax  pooled_fast_mild_q
+gam  split_median_redeem
+
+Spline GAM controls on three fully settled historical blocks available at August 31, equal block means
+              variant  linear  composite  redeem
+          pooled_asym 154.322    133.355 142.455
+           split_asym 154.624    133.775 142.455
+  split_median_redeem 153.653    132.723 140.690
+         split_mild_q 154.376    133.541 141.998
+    split_near_median 153.780    132.860 140.920
+       split_parent_q 153.913    133.076 141.228
+split_parent_redeem_q 153.949    133.041 141.228
+       weekend_mild_q 154.075    133.122 141.998
+
+CV5/CV10 targets (the GAM redemption target refers to CV5)
+{'a1': {'cv5_lin': 163.5, 'cv10_lin': 159.5}, 'tier': {'cv5_lin': 163.8, 'cv10_lin': 160.8}, 'city': {'cv5_lin': 161.2, 'cv10_lin': 157.3, 'aug_lin': 167.5}, 'sarimax': {'cv5_lin': 161.5, 'cv10_lin': 156.0}, 'gam': {'cv5_lin': 160.2, 'cv10_lin': 157.0, 'cv5_r': 157.5}}
+
+Calendar handling. Same-date native weekday, month position, yield, and balance exposures provide the level. For day 1 the ordinary three-day departure multiplier uses prior short events relative to matched weekdays in the prior 28 calendar days. An edge-specific estimate borrows three events from the pooled, one-pseudoevent prior. Without a same-edge ordinary short example the native short-departure estimate is retained. The long increment always uses all normal workdays as its denominator. Before March, the latest eight weeks anchor each model. SARIMAX fits that regime directly. Tier and city adjustments enter each cohort before the daily stock recursion or summation.
+
+September EB evidence. n1=2, tau1=3, compared to four ordinary short departures. n2=1, tau2=8. Day 1 P/R multipliers [0.845082, 0.827887]. Day 2 P/R multipliers [1.097337, 1.0]. The quarter gate is active Sep 28 and 29. It is disabled Sep 30 and during statutory holidays. Every reference date and event denominator is in holiday_evidence.json.
+
+September ranges are diagnostics. Numerical misses of the requested approximate bands
+                       model  day   side  prediction_wanyuan  lower  upper
+      w35_a1_eb_half_fb_500k   29 redeem             446.995    370    435
+w35_c1_sarimax_prelong_champ   29 redeem             435.287    370    435
+    w35_e1_gam_prelong_champ   29 redeem             435.178    370    435
+
+January 30 | cutoff Jan 25 | paired adjustment only | APE in percent, reduction in percentage points
+                       model     side  truth_fen    before_fen     after_fen  before_ape_pct  after_ape_pct  reduction_pp
+      w35_a1_eb_half_fb_500k purchase  227916211 271828669.301 239437034.524          19.267          5.055        14.212
+      w35_a1_eb_half_fb_500k   redeem  105288105 140445543.887 117669034.772          33.392         11.759        21.633
+   w35_f2_tier_prelong_champ purchase  227916211 328025227.091 288937100.806          43.924         26.773        17.150
+   w35_f2_tier_prelong_champ   redeem  105288105 169351136.774 141886913.962          60.845         34.761        26.085
+   w35_f1_city_prelong_champ purchase  227916211 342830273.505 301977948.993          50.419         32.495        17.924
+   w35_f1_city_prelong_champ   redeem  105288105 161205750.657 135062491.515          53.109         28.279        24.830
+w35_c1_sarimax_prelong_champ purchase  227916211 353758446.622 311603899.672          55.214         36.719        18.496
+w35_c1_sarimax_prelong_champ   redeem  105288105 186561045.357 156305835.883          77.191         48.455        28.736
+    w35_e1_gam_prelong_champ purchase  227916211 333799270.332 294023097.784          46.457         29.005        17.452
+    w35_e1_gam_prelong_champ   redeem  105288105 145096545.336 121565768.240          37.809         15.460        22.349
+
+Raw balance CSV and observed panel suffix poisoning. Date keys retained. Each replay uses fresh model caches. City and Tier consume the raw ledger. Direct models consume the daily panel.
+     fold                        model  raw_suffix_rows  panel_fields  raw_non_date_fields  max_abs_diff_fen
+  m201407       w35_a1_eb_half_fb_500k           751808            62                   17             0.000
+  m201407    w35_f2_tier_prelong_champ           751808            62                   17             0.000
+  m201407    w35_f1_city_prelong_champ           751808            62                   17             0.000
+  m201407 w35_c1_sarimax_prelong_champ           751808            62                   17             0.000
+  m201407     w35_e1_gam_prelong_champ           751808            62                   17             0.000
+r20140615       w35_a1_eb_half_fb_500k           925157            62                   17             0.000
+r20140615    w35_f2_tier_prelong_champ           925157            62                   17             0.000
+r20140615    w35_f1_city_prelong_champ           925157            62                   17             0.000
+r20140615 w35_c1_sarimax_prelong_champ           925157            62                   17             0.000
+r20140615     w35_e1_gam_prelong_champ           925157            62                   17             0.000
+    jan25       w35_a1_eb_half_fb_500k          2271098            62                   17             0.000
+    jan25    w35_f2_tier_prelong_champ          2271098            62                   17             0.000
+    jan25    w35_f1_city_prelong_champ          2271098            62                   17             0.000
+    jan25 w35_c1_sarimax_prelong_champ          2271098            62                   17             0.000
+    jan25     w35_e1_gam_prelong_champ          2271098            62                   17             0.000
+
+SARIMAX parent and champion calendar slices
+                       model  cv5_statutory_holiday  cv5_pre_holiday_workday  cv10_statutory_holiday  cv10_pre_holiday_workday
+  w25_c_sarimax_segqend_500k                191.969                  197.101                 182.000                   183.367
+ w3_c1_sarimax_fastdow_asymq                191.969                  197.101                 182.000                   183.367
+w35_c1_sarimax_prelong_champ                191.969                  197.101                 182.000                   183.367

@@ -1,0 +1,9 @@
+model,fold,cutoff,days,poisoned_panel_fields,poisoned_raw_fields,poisoned_raw_rows,raw_source_consumed,max_abs_diff_fen
+w35_d1_lgbm_segqend_500k,m201407,2014-06-30,31,62,17,751808,False,0.0
+w35_d2_catboost_segqend_500k,m201407,2014-06-30,31,62,17,751808,False,0.0
+w35_d3_xgb_segqend_500k,m201407,2014-06-30,31,62,17,751808,False,0.0
+w35_b1_comp_segqend_500k,m201407,2014-06-30,31,62,17,751808,True,0.0
+w35_d1_lgbm_segqend_500k,r20140615,2014-06-15,30,62,17,925157,False,0.0
+w35_d2_catboost_segqend_500k,r20140615,2014-06-15,30,62,17,925157,False,0.0
+w35_d3_xgb_segqend_500k,r20140615,2014-06-15,30,62,17,925157,False,0.0
+w35_b1_comp_segqend_500k,r20140615,2014-06-15,30,62,17,925157,True,0.0
