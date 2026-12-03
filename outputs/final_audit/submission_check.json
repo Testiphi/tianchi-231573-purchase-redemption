@@ -1,0 +1,317 @@
+{
+  "sha256": "dd2629db55605403a79408e42d8b26f6e9fb5f35c2f1a5c24274509f86fa069c",
+  "bytes": 870,
+  "lines": 30,
+  "checks": {
+    "exactly_30_lines": true,
+    "pure_ascii": true,
+    "lf_only_and_final_lf": true,
+    "exact_regex_every_line": true,
+    "no_header_no_index": true,
+    "no_nan_or_decimal_positive_integer_fen": true,
+    "exact_ordered_dates": true,
+    "exact_full_template_date_match": false,
+    "supplied_template_prefix_matches": true,
+    "exact_match_to_rounded_forecast": true,
+    "audit_amounts_match": true,
+    "daily_purchase_in_band": true,
+    "daily_redeem_in_band": true,
+    "monthly_totals_reconciled": true,
+    "opening_aum_verified": true,
+    "all_30_daily_balances_reconciled": true,
+    "ending_aum_in_band": true
+  },
+  "template_dates": [
+    "20140901",
+    "20140902",
+    "20140903"
+  ],
+  "template_rows": 3,
+  "purchase_total_fen": 7324830464,
+  "redeem_total_fen": 8709718353,
+  "net_total_fen": -1384887889,
+  "opening_aum_fen": 20098150321,
+  "ending_aum_fen": 18713262432,
+  "daily_min_fen": [
+    147590929,
+    148127054
+  ],
+  "daily_max_fen": [
+    389223270,
+    415843540
+  ],
+  "per_day": [
+    {
+      "report_date": "20140901",
+      "purchase_fen": 389223270,
+      "redeem_fen": 343451976,
+      "implied_aum_fen": 20143921615,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140902",
+      "purchase_fen": 319475541,
+      "redeem_fen": 312241857,
+      "implied_aum_fen": 20151155299,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140903",
+      "purchase_fen": 310006416,
+      "redeem_fen": 300458772,
+      "implied_aum_fen": 20160702943,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140904",
+      "purchase_fen": 294326321,
+      "redeem_fen": 279676137,
+      "implied_aum_fen": 20175353127,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140905",
+      "purchase_fen": 215599548,
+      "redeem_fen": 247201222,
+      "implied_aum_fen": 20143751453,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140906",
+      "purchase_fen": 151960229,
+      "redeem_fen": 148127054,
+      "implied_aum_fen": 20147584628,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140907",
+      "purchase_fen": 147590929,
+      "redeem_fen": 156099844,
+      "implied_aum_fen": 20139075713,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140908",
+      "purchase_fen": 158112549,
+      "redeem_fen": 166780658,
+      "implied_aum_fen": 20130407604,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140909",
+      "purchase_fen": 289026495,
+      "redeem_fen": 333896344,
+      "implied_aum_fen": 20085537755,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140910",
+      "purchase_fen": 309038125,
+      "redeem_fen": 364056880,
+      "implied_aum_fen": 20030519000,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140911",
+      "purchase_fen": 269634711,
+      "redeem_fen": 330755385,
+      "implied_aum_fen": 19969398326,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140912",
+      "purchase_fen": 226777321,
+      "redeem_fen": 305357205,
+      "implied_aum_fen": 19890818442,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140913",
+      "purchase_fen": 164157104,
+      "redeem_fen": 173349733,
+      "implied_aum_fen": 19881625813,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140914",
+      "purchase_fen": 164396445,
+      "redeem_fen": 177799072,
+      "implied_aum_fen": 19868223186,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140915",
+      "purchase_fen": 316707891,
+      "redeem_fen": 362964441,
+      "implied_aum_fen": 19821966636,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140916",
+      "purchase_fen": 311224970,
+      "redeem_fen": 359202752,
+      "implied_aum_fen": 19773988854,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140917",
+      "purchase_fen": 274990680,
+      "redeem_fen": 352220488,
+      "implied_aum_fen": 19696759046,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140918",
+      "purchase_fen": 268742628,
+      "redeem_fen": 315588108,
+      "implied_aum_fen": 19649913566,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140919",
+      "purchase_fen": 222823696,
+      "redeem_fen": 300403397,
+      "implied_aum_fen": 19572333865,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140920",
+      "purchase_fen": 166851769,
+      "redeem_fen": 158872906,
+      "implied_aum_fen": 19580312728,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140921",
+      "purchase_fen": 162397340,
+      "redeem_fen": 169466011,
+      "implied_aum_fen": 19573244057,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140922",
+      "purchase_fen": 290044383,
+      "redeem_fen": 394156942,
+      "implied_aum_fen": 19469131498,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140923",
+      "purchase_fen": 260414968,
+      "redeem_fen": 363937404,
+      "implied_aum_fen": 19365609062,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140924",
+      "purchase_fen": 259364186,
+      "redeem_fen": 386215472,
+      "implied_aum_fen": 19238757776,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140925",
+      "purchase_fen": 250924107,
+      "redeem_fen": 362259448,
+      "implied_aum_fen": 19127422435,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140926",
+      "purchase_fen": 217532318,
+      "redeem_fen": 338659286,
+      "implied_aum_fen": 19006295467,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140927",
+      "purchase_fen": 159058915,
+      "redeem_fen": 189943014,
+      "implied_aum_fen": 18975411368,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140928",
+      "purchase_fen": 209208591,
+      "redeem_fen": 308205332,
+      "implied_aum_fen": 18876414627,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140929",
+      "purchase_fen": 326391395,
+      "redeem_fen": 415843540,
+      "implied_aum_fen": 18786962482,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    },
+    {
+      "report_date": "20140930",
+      "purchase_fen": 218827623,
+      "redeem_fen": 292527673,
+      "implied_aum_fen": 18713262432,
+      "exact_forecast_rounding": true,
+      "audit_balance_matches": true,
+      "both_amounts_in_band": true
+    }
+  ],
+  "pass": false,
+  "submission_valid": true
+}

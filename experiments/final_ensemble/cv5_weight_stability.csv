@@ -1,0 +1,17 @@
+model_id,full_cv5_purchase_units_of_360,full_cv5_redeem_units_of_360,m201404_purchase_units_of_360,m201404_redeem_units_of_360,m201405_purchase_units_of_360,m201405_redeem_units_of_360,m201406_purchase_units_of_360,m201406_redeem_units_of_360,m201407_purchase_units_of_360,m201407_redeem_units_of_360,m201408_purchase_units_of_360,m201408_redeem_units_of_360,full_cv10_purchase_units_of_360,full_cv10_redeem_units_of_360
+w25_f2_tier_segqend_whale,56,58,47,49,41,53,56,58,31,55,56,58,47,57
+w25_f1_city_segqend_whale,52,44,67,56,66,54,52,44,73,58,52,44,50,65
+w2_a1_whale_eb_periodic,37,32,44,37,41,32,37,32,50,36,37,32,32,41
+w25_c_sarimax_segqend_500k,33,43,42,27,46,36,33,43,56,22,33,43,35,32
+w25_e_gam_segqend_500k,35,22,32,32,30,24,35,22,24,26,35,22,30,21
+w2_d1_lgbm_resid_l1,13,19,15,22,13,22,13,19,13,23,13,19,9,21
+w25_b_comp_segqend_simshare,6,33,3,25,6,36,6,33,3,30,6,33,7,43
+w25_g1_metric_segqend_500k,42,29,32,26,41,20,42,29,25,22,42,29,41,18
+w2_f1_tier_bottomup_qend,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+w2_f2_city_bottomup_qend,0,0,36,44,35,47,0,0,35,58,0,0,0,0
+w2_a3_user_yield_eb,47,40,0,0,41,36,47,40,0,0,47,40,50,42
+w2_c2_kalman_ucm_qend_yield,0,0,0,0,0,0,0,0,50,30,0,0,0,0
+w2_e1_spline_gam_qend_whale,39,40,42,42,0,0,39,40,0,0,39,40,0,0
+w2_d4_catboost_comp_simshare,0,0,0,0,0,0,0,0,0,0,0,0,59,20
+w2_b1_comp_eb_simshare,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+w2_g3_metric_end2end_comp,0,0,0,0,0,0,0,0,0,0,0,0,0,0

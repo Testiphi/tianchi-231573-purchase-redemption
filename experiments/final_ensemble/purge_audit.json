@@ -1,0 +1,281 @@
+{
+  "cv5": [
+    {
+      "fold": "m201404",
+      "held_start": "2014-04-01",
+      "held_end": "2014-04-30",
+      "validation_rows": 30,
+      "train_rows": 123,
+      "purged_other_rows": 0,
+      "shared_dates": 0,
+      "train_folds": [
+        "m201405",
+        "m201406",
+        "m201407",
+        "m201408"
+      ]
+    },
+    {
+      "fold": "m201405",
+      "held_start": "2014-05-01",
+      "held_end": "2014-05-31",
+      "validation_rows": 31,
+      "train_rows": 122,
+      "purged_other_rows": 0,
+      "shared_dates": 0,
+      "train_folds": [
+        "m201404",
+        "m201406",
+        "m201407",
+        "m201408"
+      ]
+    },
+    {
+      "fold": "m201406",
+      "held_start": "2014-06-01",
+      "held_end": "2014-06-30",
+      "validation_rows": 30,
+      "train_rows": 123,
+      "purged_other_rows": 0,
+      "shared_dates": 0,
+      "train_folds": [
+        "m201404",
+        "m201405",
+        "m201407",
+        "m201408"
+      ]
+    },
+    {
+      "fold": "m201407",
+      "held_start": "2014-07-01",
+      "held_end": "2014-07-31",
+      "validation_rows": 31,
+      "train_rows": 122,
+      "purged_other_rows": 0,
+      "shared_dates": 0,
+      "train_folds": [
+        "m201404",
+        "m201405",
+        "m201406",
+        "m201408"
+      ]
+    },
+    {
+      "fold": "m201408",
+      "held_start": "2014-08-01",
+      "held_end": "2014-08-31",
+      "validation_rows": 31,
+      "train_rows": 122,
+      "purged_other_rows": 0,
+      "shared_dates": 0,
+      "train_folds": [
+        "m201404",
+        "m201405",
+        "m201406",
+        "m201407"
+      ]
+    }
+  ],
+  "cv10": [
+    {
+      "fold": "r20140315",
+      "held_start": "2014-03-16",
+      "held_end": "2014-04-14",
+      "validation_rows": 30,
+      "train_rows": 256,
+      "purged_other_rows": 14,
+      "shared_dates": 0,
+      "train_folds": [
+        "r20140331",
+        "r20140415",
+        "r20140430",
+        "r20140515",
+        "r20140531",
+        "r20140615",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ]
+    },
+    {
+      "fold": "r20140331",
+      "held_start": "2014-04-01",
+      "held_end": "2014-04-30",
+      "validation_rows": 30,
+      "train_rows": 241,
+      "purged_other_rows": 29,
+      "shared_dates": 0,
+      "train_folds": [
+        "r20140315",
+        "r20140415",
+        "r20140430",
+        "r20140515",
+        "r20140531",
+        "r20140615",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ]
+    },
+    {
+      "fold": "r20140415",
+      "held_start": "2014-04-16",
+      "held_end": "2014-05-15",
+      "validation_rows": 30,
+      "train_rows": 240,
+      "purged_other_rows": 30,
+      "shared_dates": 0,
+      "train_folds": [
+        "r20140315",
+        "r20140331",
+        "r20140430",
+        "r20140515",
+        "r20140531",
+        "r20140615",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ]
+    },
+    {
+      "fold": "r20140430",
+      "held_start": "2014-05-01",
+      "held_end": "2014-05-30",
+      "validation_rows": 30,
+      "train_rows": 240,
+      "purged_other_rows": 30,
+      "shared_dates": 0,
+      "train_folds": [
+        "r20140315",
+        "r20140331",
+        "r20140415",
+        "r20140515",
+        "r20140531",
+        "r20140615",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ]
+    },
+    {
+      "fold": "r20140515",
+      "held_start": "2014-05-16",
+      "held_end": "2014-06-14",
+      "validation_rows": 30,
+      "train_rows": 241,
+      "purged_other_rows": 29,
+      "shared_dates": 0,
+      "train_folds": [
+        "r20140315",
+        "r20140331",
+        "r20140415",
+        "r20140430",
+        "r20140531",
+        "r20140615",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ]
+    },
+    {
+      "fold": "r20140531",
+      "held_start": "2014-06-01",
+      "held_end": "2014-06-30",
+      "validation_rows": 30,
+      "train_rows": 241,
+      "purged_other_rows": 29,
+      "shared_dates": 0,
+      "train_folds": [
+        "r20140315",
+        "r20140331",
+        "r20140415",
+        "r20140430",
+        "r20140515",
+        "r20140615",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ]
+    },
+    {
+      "fold": "r20140615",
+      "held_start": "2014-06-16",
+      "held_end": "2014-07-15",
+      "validation_rows": 30,
+      "train_rows": 240,
+      "purged_other_rows": 30,
+      "shared_dates": 0,
+      "train_folds": [
+        "r20140315",
+        "r20140331",
+        "r20140415",
+        "r20140430",
+        "r20140515",
+        "r20140531",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ]
+    },
+    {
+      "fold": "r20140630",
+      "held_start": "2014-07-01",
+      "held_end": "2014-07-30",
+      "validation_rows": 30,
+      "train_rows": 240,
+      "purged_other_rows": 30,
+      "shared_dates": 0,
+      "train_folds": [
+        "r20140315",
+        "r20140331",
+        "r20140415",
+        "r20140430",
+        "r20140515",
+        "r20140531",
+        "r20140615",
+        "r20140715",
+        "r20140801"
+      ]
+    },
+    {
+      "fold": "r20140715",
+      "held_start": "2014-07-16",
+      "held_end": "2014-08-14",
+      "validation_rows": 30,
+      "train_rows": 242,
+      "purged_other_rows": 28,
+      "shared_dates": 0,
+      "train_folds": [
+        "r20140315",
+        "r20140331",
+        "r20140415",
+        "r20140430",
+        "r20140515",
+        "r20140531",
+        "r20140615",
+        "r20140630",
+        "r20140801"
+      ]
+    },
+    {
+      "fold": "r20140801",
+      "held_start": "2014-08-02",
+      "held_end": "2014-08-31",
+      "validation_rows": 30,
+      "train_rows": 257,
+      "purged_other_rows": 13,
+      "shared_dates": 0,
+      "train_folds": [
+        "r20140315",
+        "r20140331",
+        "r20140415",
+        "r20140430",
+        "r20140515",
+        "r20140531",
+        "r20140615",
+        "r20140630",
+        "r20140715"
+      ]
+    }
+  ]
+}

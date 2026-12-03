@@ -1,0 +1,191 @@
+{
+  "champion": "M7_meta_consensus_m4_m5_m6",
+  "leaderboard_rank": 1,
+  "leaderboard_size": 87,
+  "source_hashes_rechecked": 312,
+  "gpu_AvgComp_delta": -0.4602428726824854,
+  "gpu_composite_deltas": {
+    "cv5": -0.5505216257290613,
+    "cv10": -0.3699641196359096
+  },
+  "strict_vs_saved_w15_max_abs_fen": {
+    "cv5": 0.0,
+    "cv10": 21638177.776543796
+  },
+  "holiday_swaps": {
+    "w25_c_sarimax_segqend_500k": "w35_c1_sarimax_prelong_champ",
+    "w25_e_gam_segqend_500k": "w35_e1_gam_prelong_champ",
+    "w25_f2_tier_segqend_whale": "w35_f2_tier_prelong_champ",
+    "w25_f1_city_segqend_whale": "w35_f1_city_prelong_champ"
+  },
+  "substitution_dates": [
+    "2014-09-30"
+  ],
+  "individual_sep30_fen": {
+    "w25_c_sarimax_segqend_500k": [
+      249659986.51166204,
+      395960365.8460182
+    ],
+    "w25_e_gam_segqend_500k": [
+      271359050.5133741,
+      385090748.13391495
+    ],
+    "w25_f2_tier_segqend_whale": [
+      245898933.99084893,
+      339565567.75773156
+    ],
+    "w25_f1_city_segqend_whale": [
+      253523969.97588068,
+      373353624.11930865
+    ],
+    "w35_c1_sarimax_prelong_champ": [
+      205976640.93926623,
+      294948168.33962953
+    ],
+    "w35_e1_gam_prelong_champ": [
+      212903139.24018922,
+      269707481.86429554
+    ],
+    "w35_f2_tier_prelong_champ": [
+      218133909.23759532,
+      252385454.38203105
+    ],
+    "w35_f1_city_prelong_champ": [
+      213929046.4547713,
+      294053000.8831633
+    ]
+  },
+  "holiday_counterfactual": {
+    "M0_w15_whole_fold_refit": {
+      "unmodified_fen": [
+        227086313.47232565,
+        303059001.4223328
+      ],
+      "substituted_fen": [
+        207692699.22157437,
+        263430387.65276033
+      ]
+    },
+    "M1_hier8_zero_param_median": {
+      "unmodified_fen": [
+        219764931.1657197,
+        283624974.6768828
+      ],
+      "substituted_fen": [
+        214544319.3917925,
+        269940418.02367663
+      ]
+    },
+    "M2_hier8_zero_param_trim20_med": {
+      "unmodified_fen": [
+        217799137.64554292,
+        285512898.2942831
+      ],
+      "substituted_fen": [
+        212618611.04192474,
+        271726020.63620436
+      ]
+    },
+    "M3_lofo_cap2fam_joint_k12": {
+      "unmodified_fen": [
+        213415476.3949441,
+        290708650.06162924
+      ],
+      "substituted_fen": [
+        209902270.62185612,
+        278414367.7958655
+      ]
+    },
+    "M3_lofo_cap2fam_joint_k12_trim20_med": {
+      "unmodified_fen": [
+        215348810.02438134,
+        292289803.60006094
+      ],
+      "substituted_fen": [
+        209188098.90009043,
+        276903754.92107594
+      ]
+    },
+    "M4_lofo_cap2fam_decoupled_k12": {
+      "unmodified_fen": [
+        210407386.38713312,
+        290708650.06162924
+      ],
+      "substituted_fen": [
+        206459603.872289,
+        278414367.7958655
+      ]
+    },
+    "M4_lofo_cap2fam_decoupled_k12_trim20_med": {
+      "unmodified_fen": [
+        212128660.76150325,
+        291700981.32964796
+      ],
+      "substituted_fen": [
+        205942706.99481982,
+        280221224.81990874
+      ]
+    },
+    "M5_lofo_hier8_decoupled_top2_p6": {
+      "unmodified_fen": [
+        232242743.2397175,
+        303576726.54434353
+      ],
+      "substituted_fen": [
+        216021247.10928383,
+        294136507.32961637
+      ]
+    },
+    "M5_lofo_hier8_decoupled_top2_p6_trim1_med": {
+      "unmodified_fen": [
+        228671274.84743145,
+        302209840.47242504
+      ],
+      "substituted_fen": [
+        214927748.61251748,
+        292008250.67920655
+      ]
+    },
+    "M6_lofo_hier8_decoupled_top2_all8": {
+      "unmodified_fen": [
+        214438764.50757807,
+        283644548.6962992
+      ],
+      "substituted_fen": [
+        206095361.2694118,
+        263365940.92838526
+      ]
+    },
+    "M6_lofo_hier8_decoupled_top2_all8_trim20_med": {
+      "unmodified_fen": [
+        213434861.61772522,
+        282479848.6517268
+      ],
+      "substituted_fen": [
+        205676005.60041165,
+        268850542.9226807
+      ]
+    },
+    "M7_meta_consensus_m4_m5": {
+      "unmodified_fen": [
+        221055623.3450011,
+        297073021.93877316
+      ],
+      "substituted_fen": [
+        211186318.46353257,
+        286167485.4588819
+      ]
+    },
+    "M7_meta_consensus_m4_m5_m6": {
+      "unmodified_fen": [
+        218827623.3620808,
+        292527673.0325221
+      ],
+      "substituted_fen": [
+        209475511.00960642,
+        278355663.30774325
+      ]
+    }
+  },
+  "holiday_override_applied": false
+}

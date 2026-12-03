@@ -1,0 +1,1092 @@
+{
+  "final_cv5": {
+    "model_order": [
+      "w25_f2_tier_segqend_whale",
+      "w25_f1_city_segqend_whale",
+      "w2_a1_whale_eb_periodic",
+      "w25_c_sarimax_segqend_500k",
+      "w25_e_gam_segqend_500k",
+      "w2_d1_lgbm_resid_l1",
+      "w25_b_comp_segqend_simshare",
+      "w25_g1_metric_segqend_500k",
+      "w2_f1_tier_bottomup_qend",
+      "w2_f2_city_bottomup_qend",
+      "w2_a3_user_yield_eb",
+      "w2_c2_kalman_ucm_qend_yield",
+      "w2_e1_spline_gam_qend_whale",
+      "w2_d4_catboost_comp_simshare",
+      "w2_b1_comp_eb_simshare",
+      "w2_g3_metric_end2end_comp"
+    ],
+    "purchase": null,
+    "redeem": null,
+    "cap": null,
+    "lambda": null,
+    "power": 0.0,
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "beta_holiday_makeup": [
+      0.0,
+      0.0
+    ],
+    "expert_lead_secondary_weights": null,
+    "selected_top10": [
+      "w25_f2_tier_segqend_whale",
+      "w25_f1_city_segqend_whale",
+      "w2_a1_whale_eb_periodic",
+      "w25_c_sarimax_segqend_500k",
+      "w25_e_gam_segqend_500k",
+      "w2_d1_lgbm_resid_l1",
+      "w25_b_comp_segqend_simshare",
+      "w25_g1_metric_segqend_500k",
+      "w2_e1_spline_gam_qend_whale",
+      "w2_a3_user_yield_eb"
+    ],
+    "rank_weights_low_to_high": [
+      0.0,
+      0.0,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.0,
+      0.0
+    ],
+    "n_bootstraps": 0,
+    "inner_cap_lambda_fit_scores": null
+  },
+  "fold_weights": {
+    "cv5": {
+      "m201404": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_f2_city_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "m201405": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_f2_city_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "m201406": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_a3_user_yield_eb"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "m201407": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_f2_city_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "m201408": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_e1_spline_gam_qend_whale"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      }
+    },
+    "cv10": {
+      "r20140315": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_d4_catboost_comp_simshare"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140331": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_f2_city_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140415": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_f2_city_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140430": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_d4_catboost_comp_simshare"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140515": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_f1_tier_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140531": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_e1_spline_gam_qend_whale"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140615": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_d4_catboost_comp_simshare"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140630": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_a3_user_yield_eb"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140715": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140801": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_d4_catboost_comp_simshare"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      }
+    }
+  },
+  "full_cv10_stability_check": {
+    "model_order": [
+      "w25_f2_tier_segqend_whale",
+      "w25_f1_city_segqend_whale",
+      "w2_a1_whale_eb_periodic",
+      "w25_c_sarimax_segqend_500k",
+      "w25_e_gam_segqend_500k",
+      "w2_d1_lgbm_resid_l1",
+      "w25_b_comp_segqend_simshare",
+      "w25_g1_metric_segqend_500k",
+      "w2_f1_tier_bottomup_qend",
+      "w2_f2_city_bottomup_qend",
+      "w2_a3_user_yield_eb",
+      "w2_c2_kalman_ucm_qend_yield",
+      "w2_e1_spline_gam_qend_whale",
+      "w2_d4_catboost_comp_simshare",
+      "w2_b1_comp_eb_simshare",
+      "w2_g3_metric_end2end_comp"
+    ],
+    "purchase": null,
+    "redeem": null,
+    "cap": null,
+    "lambda": null,
+    "power": 0.0,
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "beta_holiday_makeup": [
+      0.0,
+      0.0
+    ],
+    "expert_lead_secondary_weights": null,
+    "selected_top10": [
+      "w25_f2_tier_segqend_whale",
+      "w25_f1_city_segqend_whale",
+      "w2_a1_whale_eb_periodic",
+      "w25_c_sarimax_segqend_500k",
+      "w25_e_gam_segqend_500k",
+      "w2_d1_lgbm_resid_l1",
+      "w25_b_comp_segqend_simshare",
+      "w25_g1_metric_segqend_500k",
+      "w2_a3_user_yield_eb",
+      "w2_d4_catboost_comp_simshare"
+    ],
+    "rank_weights_low_to_high": [
+      0.0,
+      0.0,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.0,
+      0.0
+    ],
+    "n_bootstraps": 0,
+    "inner_cap_lambda_fit_scores": null
+  },
+  "stability": {
+    "selected_pool_by_fold": {
+      "m201404": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_e1_spline_gam_qend_whale",
+        "w2_f2_city_bottomup_qend"
+      ],
+      "m201405": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_a3_user_yield_eb",
+        "w2_f2_city_bottomup_qend"
+      ],
+      "m201406": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_e1_spline_gam_qend_whale",
+        "w2_a3_user_yield_eb"
+      ],
+      "m201407": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_c2_kalman_ucm_qend_yield",
+        "w2_f2_city_bottomup_qend"
+      ],
+      "m201408": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_a3_user_yield_eb",
+        "w2_e1_spline_gam_qend_whale"
+      ]
+    }
+  }
+}

@@ -1,0 +1,227 @@
+[
+  {
+    "scheme": "cv5",
+    "fold": "m201404",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 30,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv5",
+    "fold": "m201405",
+    "held_rows": 31,
+    "all_origin_rows_poisoned": 31,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv5",
+    "fold": "m201406",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 30,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv5",
+    "fold": "m201407",
+    "held_rows": 31,
+    "all_origin_rows_poisoned": 31,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv5",
+    "fold": "m201408",
+    "held_rows": 31,
+    "all_origin_rows_poisoned": 31,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv10",
+    "fold": "r20140315",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 44,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv10",
+    "fold": "r20140331",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 59,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv10",
+    "fold": "r20140415",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 60,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv10",
+    "fold": "r20140430",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 60,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv10",
+    "fold": "r20140515",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 59,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv10",
+    "fold": "r20140531",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 59,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv10",
+    "fold": "r20140615",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 60,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv10",
+    "fold": "r20140630",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 60,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv10",
+    "fold": "r20140715",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 58,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  },
+  {
+    "scheme": "cv10",
+    "fold": "r20140801",
+    "held_rows": 30,
+    "all_origin_rows_poisoned": 43,
+    "max_error_fen": {
+      "ens_1_equal_geom_8paradigms": 0.0,
+      "ens_2_trimmed_geom_pool": 0.0,
+      "ens_3_target_simplex_geom": 0.0,
+      "ens_4_target_simplex_bagged": 0.0,
+      "ens_5_power_mean_comparison": 0.0,
+      "ens_6_regime_aware_blend": 0.0,
+      "ens_7_scale_calibration_audit": 0.0
+    }
+  }
+]

@@ -1,0 +1,436 @@
+{
+  "a1_eb_periodic_robust": {
+    "model_id": "a1_eb_periodic_robust",
+    "summary.json": "af5d35080c923c9c7e912089696a11e48e6f3d00a40f596d3737699dac392ace",
+    "oof_cv5.csv": "8b909d256f815ef47de95245a52f1870756c00137babaf2e5bb88725e8a74352",
+    "oof_cv10.csv": "eec31e5d7458bbea09bdc5b64ead2d935854972181cc7a07ff5403f38c0227a0",
+    "test_201409.csv": "d93a6025ccb1792751c2439c902e0f86242756c43a0eb2531e854720fec33969"
+  },
+  "a2_joint_huber_glm": {
+    "model_id": "a2_joint_huber_glm",
+    "summary.json": "0e55fed151cc651898399d175041bbfb5e1afe4970f9450f92874214092d6384",
+    "oof_cv5.csv": "80e34e59468fcb28d3a27670cd0c3d94ccfc37b03a1f0a6870c9e49c4486599c",
+    "oof_cv10.csv": "db1cdc7523cd6722290bb0aee1a1a7268d0c57c3125e3246a74ce7c735a7a801",
+    "test_201409.csv": "37fa74dc163320d36bd376131d4f569d69878c609b5558f26f4963f38280dc24"
+  },
+  "a3_joint_l1_quantile": {
+    "model_id": "a3_joint_l1_quantile",
+    "summary.json": "af0efe209219b72e43082f91ec508dd271640a4c4daa72715091e6ff5d8753cb",
+    "oof_cv5.csv": "2793156a891976b9536cfd87f4fcfb1f87f2fced79495dd755d90f1975923d01",
+    "oof_cv10.csv": "9c303461f71b1b15b1c5e53bf58b62aa8762e16835fb8f5b014c3dd75b0b74d4",
+    "test_201409.csv": "6238867f75a4482525fe7c9cb00eff47b6681e23e7aac4a6338df98a0eb4182c"
+  },
+  "a4_whale_capped_glm": {
+    "model_id": "a4_whale_capped_glm",
+    "summary.json": "75010d17b956838984d7f6fd97b23f062cc36ab1da70b2222638ecc99a3c13d5",
+    "oof_cv5.csv": "3a5d02c28c40dd607d8c257290bae2499a66532a2f1391719cbd58d0aec93fa4",
+    "oof_cv10.csv": "9f95b2f880000e43d08da6cd60ff193ee3584db61fd21fed0b72d743447e9e62",
+    "test_201409.csv": "8990a835609880d8e543298a8dec22dd0c08b3beef2b430f3d0e3272ae400f0f"
+  },
+  "a5_turnover_anchor_glm": {
+    "model_id": "a5_turnover_anchor_glm",
+    "summary.json": "d32dccd98d56e1c048cbc9f4d9e0139b639ae58c7f6f2ff5f918ed675e1a55dc",
+    "oof_cv5.csv": "5a029d7cbabd64ae0e8641a95d0b142d1a863d4595dca3d46e515c5a70204bc9",
+    "oof_cv10.csv": "31a2334f0da0d72b955ef88394f0c22f6be07aa3707b85c5c5323676ff388c95",
+    "test_201409.csv": "90c4a0409d070e44539d4cdcebb18c5b6f42666d99949e7406438072b7754b44"
+  },
+  "b0_naive_dow_28d": {
+    "model_id": "b0_naive_dow_28d",
+    "summary.json": "81273345edbac4929a34c567063e9d3cd6466f76380bae2516138c1ba2f7d329",
+    "oof_cv5.csv": "b1a021290719a289f70e6885d34e8e73bf58757a1b61a242b8f12fbb6f45d112",
+    "oof_cv10.csv": "ff6df8fc8ab41191eed0e173185441035aa517d35fe7abb46f3f5fbf5030b0ba",
+    "test_201409.csv": "7c1b0ff3786bb561380c9c05c2f97e339a1d686a063992c2d4c6aba69ba83bbf"
+  },
+  "b1_comp_huber_simshare": {
+    "model_id": "comp_huber_simshare",
+    "summary.json": "547af50b64543b8d61238b1c431811e85bfe479d34c5e117157e0e08882ceb1d",
+    "oof_cv5.csv": "469b0d94c27bd2328c335bc2374926da0a26b3f43a477008339ef8d28ac212e0",
+    "oof_cv10.csv": "83e373ac5e91932342c9dec937589019481e479433f7a2fac42478b85136d025",
+    "test_201409.csv": "887702353ee1e35f05cd1fbf8e94fba9972e54ab7bb075fa37e62e351a99b7f0"
+  },
+  "b1_periodic_factor_classic": {
+    "model_id": "b1_periodic_factor_classic",
+    "summary.json": "7b6f469e3d629fe19c6cd83e21588a7706a690e73b117bf346f92b0fd9fe93d3",
+    "oof_cv5.csv": "e29defebb6e193e98b72eafae9ef169fcd737e47fef3126e36b58f56cf20bcd0",
+    "oof_cv10.csv": "195d6c1a50db6fde77a23c473acae8c2a2ecc89bbfa88243f25c613753c9bdbf",
+    "test_201409.csv": "64b8edf53ada72768c472436f771ed16519422127dc15e23eeae7357772c8763"
+  },
+  "b2_comp_l1_simshare": {
+    "model_id": "comp_l1_simshare",
+    "summary.json": "89c82f53e705525066c0cbdee74b739bb793a55da86de5ae2f3141b6ccf7c7e2",
+    "oof_cv5.csv": "24b8aef286ec57b3e795848b99f0e4bda517274462aec274f25eebb95d96bbea",
+    "oof_cv10.csv": "53053e1661183173222eba5380f2ef8172e8418464a336cd62beba5cf8414822",
+    "test_201409.csv": "17b8f7931848464c3b722dbc6b555257ffa048d2ef8414053fff7ddd91999802"
+  },
+  "b2_log_ridge_calendar": {
+    "model_id": "b2_log_ridge_calendar",
+    "summary.json": "cb2614799c9477ca6b06db4a28049cd225f97ffeba68f54f6af29bbb8446a046",
+    "oof_cv5.csv": "3dcb973d05ed0c0ba179818ca847d31396a1671c967ba8f62211a98d3f30e18f",
+    "oof_cv10.csv": "c2039d604c55b0e803f1885af0f29a8665d2ed086943282b7b2d7d64cb4bc267",
+    "test_201409.csv": "ca3c49502f917c46204a2f2eb45821afe2f7aa8ed00976e93dc52748b4139f69"
+  },
+  "b3_comp_lgbm_simshare": {
+    "model_id": "comp_lgbm_simshare",
+    "summary.json": "c2da5f990d34f87196428eded17db76b60d263dae6a858e04191d11f3d799312",
+    "oof_cv5.csv": "ba92bf2978f52dac0fa3b9ac499d73483949501ed25adf1e839f96219e6ffb5d",
+    "oof_cv10.csv": "a00c6e90c8ae09e9aff50708c96babb58b93f08a4b5720c8b0654291b07d4ad9",
+    "test_201409.csv": "5d79c1c82a8a235999a55f9d6a69c28e812d153557bc055e2972741f1261e275"
+  },
+  "b4_comp_turnover_simshare": {
+    "model_id": "comp_turnover_simshare",
+    "summary.json": "d8d9d0eb4c5ebbb61a949444beb7358ee9cd2733bcc50f88d7ed564ac5d05612",
+    "oof_cv5.csv": "7ea43a22fdfbdaf9db136a34b594ef1724cce240cfdd823ecbb440dbae2df70f",
+    "oof_cv10.csv": "f8f71e7e1f257bd85bae1e91d4f566af4921e5692cf126e43cd8f55f80a3e909",
+    "test_201409.csv": "eed73432ead467108ca3882118264eddbfdd11e53c84f1b2690c9297167c3293"
+  },
+  "c1_ucm_kalman_cal": {
+    "model_id": "c1_ucm_kalman_cal",
+    "summary.json": "54d9fd8821bc4a385afba5b4516efd1179628f90ad51d380db58452356b8504a",
+    "oof_cv5.csv": "5eda1713cf161c3152ffb0865b2262529687f9692e0cefcc6aebfc6ecc6aba31",
+    "oof_cv10.csv": "46da49b9a623fc2fb37f37bb9e51d99495d8d77d428007a563250c32ff11a940",
+    "test_201409.csv": "0646bcecd8b84a7770fa4e709f17b946f65075d952e3ea182ecdf2c2818bcb24"
+  },
+  "c2_sarimax_log_exog": {
+    "model_id": "c2_sarimax_log_exog",
+    "summary.json": "002afe4b8f54c7b5618084c3f72c84d9395cd8fc3076cca24189d0308aff83c4",
+    "oof_cv5.csv": "0bf897bfb0dee020a9b2b07823edf29492b798b8b115c28d2915eb60f838d130",
+    "oof_cv10.csv": "774e9e77ea6a0dc31ee95d2ba08916cc931b686f2b21c6db336375646942d4ac",
+    "test_201409.csv": "91382bf0e5ad9994d6269b18ee4a3310a16facf9c1904d9623e0c000ef5e1ef3"
+  },
+  "c3_stl_damped_ets_cal": {
+    "model_id": "c3_stl_damped_ets_cal",
+    "summary.json": "069c5a9cac8cc38c53b76623c752f47f43c69e81f61b8bc27e805b96c8eee8c6",
+    "oof_cv5.csv": "d1d6f428d5a09cb5bb09c14c95b01faa1ce1d6e8e5465459a5cc4ed3cb6721a8",
+    "oof_cv10.csv": "89d6aad05c8814c34ae8a671f23878731d0811e34d2dafe3d7df248a81a08fec",
+    "test_201409.csv": "6ac11346b853151bb9331f3d6fbc7cdd4e670a1b5361a7dd51b729f1177efb3c"
+  },
+  "c4_harmonic_arma_turnover": {
+    "model_id": "c4_harmonic_arma_turnover",
+    "summary.json": "ce57152cc40d4a475832e4661c13328d62b252ede8b894f6329a6b3189f8f1ed",
+    "oof_cv5.csv": "95f23eb12aa00523713cdb4086c90ebc996a83df7b1bfd3828650a3e40738d77",
+    "oof_cv10.csv": "170e05a2e5aef2eae3b78be583c81b3f594c55b20674126b5d09e24f02fb0974",
+    "test_201409.csv": "0cfbae02bfe2cc7bcfe87ad85300e28fb5f4cf72ede4d3253dd9fa9ba52c3f40"
+  },
+  "d1_lgbm_l1_direct": {
+    "model_id": "d1_lgbm_l1_direct",
+    "summary.json": "9dd990f07d95b7bc466f815975010bd72a23c402dce6c9c8a7e51a6cba06bda6",
+    "oof_cv5.csv": "7165d24eb5539d18ccf6efd218d2437790c2606ddad993c2568eddc7dbed063c",
+    "oof_cv10.csv": "194870b5aa95d419860ebf56a6e6686261395e355df1312b6569bbf201b6cb81",
+    "test_201409.csv": "4689462c9deae1ae2aa78387176b6b697af1126464990f234a9d3806986ec121"
+  },
+  "d2_lgbm_quantile_ratio": {
+    "model_id": "d2_lgbm_quantile_ratio",
+    "summary.json": "add3d7d9a7d5e2b78602690237ebf2257a97287e139275a8e913452d1b20ca76",
+    "oof_cv5.csv": "bee3dc9dea33bb794fb79360168d41cd59ab32c6edbd4c06abc230beb3750ac5",
+    "oof_cv10.csv": "1fbe54f5efcf0424f2b7e3de831698b2bbd25c070f185c235839ecff91f686cc",
+    "test_201409.csv": "1af137ddbd6a4e4125cd8fd30bf6cd592c26cb60fdc3a6c1bd54118f4b8e217a"
+  },
+  "d3_catboost_mae_direct": {
+    "model_id": "d3_catboost_mae_direct",
+    "summary.json": "3d0ba3f5af2d01ab2d74cc375e230a6ce00550545f0c1b2180f423cb4dabd8ee",
+    "oof_cv5.csv": "58b8fea6b86dc2bf78eac793ba95a0a5d6402d600446f4fa85ac808cc37dde00",
+    "oof_cv10.csv": "684b3118370ebb162562c9345714df069b9c0f1020777006999c5c7af924bb87",
+    "test_201409.csv": "e58db3a24e1d941aa011aec47e89da8f0730dd5c282f4137db0910e1d4e50837"
+  },
+  "d4_xgb_huber_direct": {
+    "model_id": "d4_xgb_huber_direct",
+    "summary.json": "54d5485dacdb8a9b514a0a772a93d6ee2e2353f3b2af98fb3b40eecede97ada9",
+    "oof_cv5.csv": "d9b6eb763e75729b5bb0980dc02951168b115c50eb688d1c16e2869f5db4a367",
+    "oof_cv10.csv": "19f3aeed4ffa3ac34ac16a22c191bbad48ce36ad7f1f1482e5ebf4120bb9c3ff",
+    "test_201409.csv": "e0a34ccb5a9c24918fc0eecfb396a6de39eeff3f8231f8879d7cc7a08de24399"
+  },
+  "d5_gbdt_whale_capped_blend": {
+    "model_id": "d5_gbdt_whale_capped_blend",
+    "summary.json": "b0404cd86a3139a04c55b268ddae61280b080c40d26e8e8aa3ccd93ba0ee0355",
+    "oof_cv5.csv": "f15724aa6f85be69f2d8e9e4571a1aff403f752409cdbc2311bea01ccf54caa2",
+    "oof_cv10.csv": "524036061e94e91266d54eab4078c7885fcf32da22f80efbaa441d941c0a2b3f",
+    "test_201409.csv": "5d5f420a48e234c8ad6eb10a46b6912681879fb862e5dc2e392bfac76ae47e44"
+  },
+  "d6_lgbm_huber_single": {
+    "model_id": "d6_lgbm_huber_single",
+    "summary.json": "96a7816905644daa883698d95a5a24bb2b0ccb39a6a754b3ad345f1967b6b3d6",
+    "oof_cv5.csv": "ff4da4b67786720f0230020d78bd2c8cfb7129e7baff98dc2a62c707ab0a05b8",
+    "oof_cv10.csv": "cd089ed0f80bca5a740998e8c1d06e13359d0b117d1b3977b4e012907d3c85de",
+    "test_201409.csv": "d837139f9487d1fe852fa656315adf69c564eca507851ac63ba8f776c9b2e3f6"
+  },
+  "e1_svr_rbf_logratio": {
+    "model_id": "e1_svr_rbf_logratio",
+    "summary.json": "ea89e108fb56a051653736bb7a9bd5d94cdc57265b532355109ee4a5341716bf",
+    "oof_cv5.csv": "7a2ad6cd844508f72f08a7c973276a073b5013f41f2965e5534b9d7fd0065721",
+    "oof_cv10.csv": "59b947ebac7efb6cb5a08c48c004979895be327ec0664acccd903b35383ea78a",
+    "test_201409.csv": "1124ace0829ed99e5d49afea4ab044e99475886e69b1a99b9a8a84fd54247d8a"
+  },
+  "e2_kernel_ridge_periodic": {
+    "model_id": "e2_kernel_ridge_periodic",
+    "summary.json": "4202435e0432d3a9480d7176b4c7efbb23b18711bab00d6fed1f1a7de6beece0",
+    "oof_cv5.csv": "fea9002cb3ff107f150d70c02d3c5bc21a3711d0bdbd4dfb429f2eb6fa46d108",
+    "oof_cv10.csv": "e909a5d26accfd8d60e54489e368ad8c7432301565868566403eeff70a9caea8",
+    "test_201409.csv": "f91b3f446483ee0a1e81999c1635909b13c4e0aea9213fb5016f8bbb2a35fc6d"
+  },
+  "e3_spline_quantile_gam": {
+    "model_id": "e3_spline_quantile_gam",
+    "summary.json": "0d03f147557b5590a416f04e19ea7d924c592e324d32246f2fc9013dbbd44b82",
+    "oof_cv5.csv": "59823ce42fbc5dcdfe581c33ee1bca4e2f0e4018f5416e7604afc9f9df32b595",
+    "oof_cv10.csv": "a9a86ff55048de3bfec3b4dc60d3b1494c8a51bae71ff8e5dde4498444d0be3f",
+    "test_201409.csv": "f9484cbc113492497f9a46a3c36a6016c2813890aebb1a6ab653ac1549b69bad"
+  },
+  "e4_macro_turnover_huber": {
+    "model_id": "e4_macro_turnover_huber",
+    "summary.json": "54a17f5ee6c171a2fb076b595fd674c03f7bc3b843567d4c959424085a613f7b",
+    "oof_cv5.csv": "396f72c56c8e6043a17e324352fe7e36d08f68d4b7f4703e04f6ca4cd18a6bda",
+    "oof_cv10.csv": "663f96cf781aa98304d2cccdae50d0ee98c64b344357357487ad50cbdd226b08",
+    "test_201409.csv": "0a717e71ab2792049d1a0147f94ad2ccf33ddb19a30338e2cd6a437be84b3b58"
+  },
+  "f1_user_count_x_ticket": {
+    "model_id": "f1_user_count_x_ticket",
+    "summary.json": "3aa9e4eb1a552b8ebd1e578ad44021d00485c4d3ce3850ea3618f1ebc0ead96f",
+    "oof_cv5.csv": "2b7f90e2f76a16aba7421ea59ad6e93571ee512fff77eedf63c59ea1adfb395f",
+    "oof_cv10.csv": "e9a938c55a1285c491d926a7ad75ab1c894f1ce9f4178e2d25af8c2f43fb760d",
+    "test_201409.csv": "c8200ceb4086020e41a1c96bacadd06777a2b7b40b97feb484c5b11fc0b067a3"
+  },
+  "f2_balance_tier_bottomup": {
+    "model_id": "f2_balance_tier_bottomup",
+    "summary.json": "ed8abf69672dc58b66d298578b55dfd880179a726aa9247484e46e8488c2283a",
+    "oof_cv5.csv": "9ca4a681b7b43c5b5d747931322c0571a3cd54f48c3810ae168c2ba72c2ea0b6",
+    "oof_cv10.csv": "288b0e07981a39c35bbacde4688699f28100d040754d6edd6ee692ad0bbcc2db",
+    "test_201409.csv": "8738f14520fcc4fdbb7d5db2410c2c8530c1f2a0308ae6345117921a968c8ef7"
+  },
+  "f3_recurring_schedule_hybrid": {
+    "model_id": "f3_recurring_schedule_hybrid",
+    "summary.json": "4b389c7398b0f2964f35f8ad5454d1981d0bbc080b7e07a71d14bfaf5dd76307",
+    "oof_cv5.csv": "c388b1a3d862416556767c006211117e9ceca5e28c1fe15e0fa4b31bb05dc8cb",
+    "oof_cv10.csv": "8b24f901351f55d27f4f84c43fcfb4b5d1eb166e2e7a19b4306a7ee232368e8f",
+    "test_201409.csv": "79f3d8beab669572085669808bf1f013fd27d7090c7a584898fe5d6e89530158"
+  },
+  "f4_city_cohort_bottomup": {
+    "model_id": "f4_city_cohort_bottomup",
+    "summary.json": "ad237a259af0d03c869759f6928bd02604c2de47500ffb2828bd31136d6390d0",
+    "oof_cv5.csv": "0d45d9758a0d68638ab429135427b276be87a1fbc1399b9c4b9be1ddf9c1af34",
+    "oof_cv10.csv": "8852cb6fe281938332864e576314812d91c150d16932a4a0af7997c81e807aa1",
+    "test_201409.csv": "15e82b553125884d3f859356c864367e4ff99325bbd0ecfebc823e00b7cc23b5"
+  },
+  "g1_direct_metric_loglinear": {
+    "model_id": "g1_direct_metric_loglinear",
+    "summary.json": "0069a5a83f2828543c712452a28165baa5f5946054d26f39168f537c5fd733b2",
+    "oof_cv5.csv": "c2e09d9ff11b5517073f812d67b2fe8935c8319e0eb8f0ae76a94816c2cf28a1",
+    "oof_cv10.csv": "dbb4019be1afe45aab93aca5e60b2d0716caf55591741640bc6afa5093bbd3fe",
+    "test_201409.csv": "54bb957b378e96c20c52192801e26a5e6c5ade275c6f7174d07a6f0f4fba1438"
+  },
+  "g2_direct_metric_mlp": {
+    "model_id": "g2_direct_metric_mlp",
+    "summary.json": "3d425b1f666b0dfc8ff5df70dcb4c595fa1757d230eda777eb2a6ec7be28220c",
+    "oof_cv5.csv": "43dd8702144e7b08180c868bacba58245c5e05b54d7c571569d6f97bd1f867f1",
+    "oof_cv10.csv": "019aa69c7d691ad0ce56a1b67c6347cb1e965dbe9e7d9a6b9bbc491c86dcd6fb",
+    "test_201409.csv": "7ff25f393b6cb6db03cf37eb6c998bed3d3ca5f3d0ff4ff6aee8955e22f5025d"
+  },
+  "g3_nbeats_basis_net": {
+    "model_id": "g3_nbeats_basis_net",
+    "summary.json": "2d3e3df79ff29b912d918ad0e7ee9c49fa5a33b23a05bafe5cdf3ef3fc805d3f",
+    "oof_cv5.csv": "b86f89a175a2ae3b1f7260ff537f8907e1cd82576ff5b26fe402a71e805e87d6",
+    "oof_cv10.csv": "b311dcef858c472b16538e41ef6f3bdf96a9dcf4e011fe4e5afba214ed533051",
+    "test_201409.csv": "a46dd4b2cf94b9cbd32ab0d41560dbabdf32467d904823bc060a5e5a6cdeaedd"
+  },
+  "g4_bagged_sklearn_mlp_ratio": {
+    "model_id": "g4_bagged_sklearn_mlp_ratio",
+    "summary.json": "0103843148d337ee49451235cc9f1c2d47ab135c9d0c3682ea3cef4cb8a89026",
+    "oof_cv5.csv": "1fe143671781f47e74705f0cd9290a0d8fc6b7d336093ff6bfc7cf9bcee89e03",
+    "oof_cv10.csv": "2bcf3b35021c21effc2ec8bf1214b1b3ed1e043c48257bfe9eb90d73a1273bd1",
+    "test_201409.csv": "89185a27aa9419d471ea1960d6be2aa2ba01bbd1b54492cb51ccb4eb62014be1"
+  },
+  "w25_a_unified_eb_500k": {
+    "model_id": "w25_a_unified_eb_500k",
+    "summary.json": "7be0c6b486166250415bcab75824bca97dbd54737b7ff67626fe9c11126ec46c",
+    "oof_cv5.csv": "6ef856a55d33a488e330cd9d33975a158e050cc1a5a6d9ac031942b91d553df3",
+    "oof_cv10.csv": "1dc416217cf74f27d373e97f7854eb1653f169c8c9e2fec3b024d8ee0a1796c9",
+    "test_201409.csv": "c1cd709b087794e4b347128ca1fd714b561e4a4e09fd0d88bad363cb71b47c8c"
+  },
+  "w25_b_comp_segqend_simshare": {
+    "model_id": "w25_b_comp_segqend_simshare",
+    "summary.json": "420ef297e9f01b105c78788f6f87e431b299c055c53121c83085ff3b8b1d0fe8",
+    "oof_cv5.csv": "b6ee1138f3a04311fb3833ef25c96fba009f5cc29f8d1595eb80fe1315042269",
+    "oof_cv10.csv": "5f1bfdc7d549dd91ecee16ea0e5becb34ebe6acfeb2887bae89f512b1fbf3365",
+    "test_201409.csv": "b630b67a165c2fbc87d5c9cb750221de57ee0725139f4be4870966d79074fb56"
+  },
+  "w25_c_sarimax_segqend_500k": {
+    "model_id": "w25_c_sarimax_segqend_500k",
+    "summary.json": "4e085bc9d1e1fe1a7bb428618e0aa4e31c8449722f739931d0a64949e4989ed1",
+    "oof_cv5.csv": "aa54eed884a18cb350cc18917397baa220c4fb3fb7ef821b5657fbcd8b39fbc7",
+    "oof_cv10.csv": "f0e63a6171085764f1f0d5b954f477a3b3a6030ba2be6c49d95e8dab5b2caf86",
+    "test_201409.csv": "e65609e3e427a6da2b34b53d4a39f01ec97ed1ab32d34bb41b404cba468bac5b"
+  },
+  "w25_e_gam_segqend_500k": {
+    "model_id": "w25_e_gam_segqend_500k",
+    "summary.json": "1eacdd214fdc258c4175aba8df4630f358a9621dbae824647845243f95b465d2",
+    "oof_cv5.csv": "dd7c7c9e2ae88cf1e3ffd4b28dbe0b3cedc227f44eea565cd59921712c3c0ff8",
+    "oof_cv10.csv": "bf6b8fcb28de8a3e5e08896c405137e1352994d6826763805e09f1eb010203b7",
+    "test_201409.csv": "4cd14db44bcd75ff59a591b0e89a90cb255ab1b20aee56f07836013180207e3f"
+  },
+  "w25_f1_city_segqend_whale": {
+    "model_id": "w25_f1_city_segqend_whale",
+    "summary.json": "a4b455d85d1ea440ca2f61682b260cd1140ad6e3dbf5f9ff8c6d15cdb348d42b",
+    "oof_cv5.csv": "3371f17a3d2a775b02a24632e4499cae3a475a39445c3e265811fa92158f99b1",
+    "oof_cv10.csv": "14aa624e1394bd3490c3073fba057f3e6b411fbad2c38d17cc921ce77f1729c8",
+    "test_201409.csv": "657ee5d3ef57c170853040a607775cdeb1dd72fa91295cf90ad30aae4962d1c7"
+  },
+  "w25_f2_tier_segqend_whale": {
+    "model_id": "w25_f2_tier_segqend_whale",
+    "summary.json": "78d74d2b963299b9cf872900f2554ebe120dcaaa6a5e74aea23244f153589080",
+    "oof_cv5.csv": "69a767990019e46d883ad9f696be5d443714c73a2035e980d566ceb98c82d6c8",
+    "oof_cv10.csv": "6e6e51cbc60644fe7077d600b46d47a1e77d50471d52639c952e769b8ee959ec",
+    "test_201409.csv": "ce6190750105568f975e8eea886ca90f6a5b6317d47eb5aaab6343cb90de45cf"
+  },
+  "w25_g1_metric_segqend_500k": {
+    "model_id": "w25_g1_metric_segqend_500k",
+    "summary.json": "7f1b32c3d9dbba2fd6726a976ca49ed719ec18e3008ee78b2d784e0e323ec1f5",
+    "oof_cv5.csv": "a160d0f2082feb8a5603367a75744a5d396ef926e9672f8e0e7c7f930748f960",
+    "oof_cv10.csv": "8c7fd1bbf71ed48b1000a2515d88107ac2315633f0e87c8bb68cc5f8fdd31c68",
+    "test_201409.csv": "35171d927e394166b18d8e7b70e66a28451e38adf32aebb68370ac8b15aa6c1d"
+  },
+  "w2_a1_whale_eb_periodic": {
+    "model_id": "w2_a1_whale_eb_periodic",
+    "summary.json": "253bd4df601ec612f075c8b91f7931390af3c03c1d036717fcbaff29034867d8",
+    "oof_cv5.csv": "4385f4c2fc5255742c3923718c8d1013324c155109c1102cae7da4c232ef702a",
+    "oof_cv10.csv": "385ddfef0ba5e107ab88b4a6a6bce6801a4ac9eda95e331238932d3d4dfdba27",
+    "test_201409.csv": "40e6604e520974120008d9bd7c497a029eb3fb5e3216e891685c224203c1bda4"
+  },
+  "w2_a2_holiday_qend_eb": {
+    "model_id": "w2_a2_holiday_qend_eb",
+    "summary.json": "ae93cf7a65b484b20d3c433f0a9d4132c778908b94aa5bff60aed86b2bcf7bf4",
+    "oof_cv5.csv": "383148b2da7df30211cafe4ba85144bd16cbd5d865146ce24186ec8882ee02c7",
+    "oof_cv10.csv": "cd985b8fd812e1b9621edd23cf5924eac5857c90559eee046c92de44a0346e02",
+    "test_201409.csv": "e6cdef20aadf38c18fa646707ca0cb1aeddd95f8727774a8c15019be3e459393"
+  },
+  "w2_a3_user_yield_eb": {
+    "model_id": "w2_a3_user_yield_eb",
+    "summary.json": "4dd91d76c6934707b7aa787336486ed86570bf02b5e4cbe938c36c6c6243cd3c",
+    "oof_cv5.csv": "a6077b16aa84d2fbd620a796fb1bcbcac7ccdbfc0454b2467cf004d697aef7be",
+    "oof_cv10.csv": "010308f3792dd893e945ba13a3e295d3855c9a7f768b0402614982b6037752c7",
+    "test_201409.csv": "0c1ca83ef402af06f48f97ab9983c0adb96a3f49f9fb91d55b12bdd11d26b3ed"
+  },
+  "w2_a4_whale_huber_qend_glm": {
+    "model_id": "w2_a4_whale_huber_qend_glm",
+    "summary.json": "e3a2b3a3748bc4a390896087b645a0769b079ba12129b28ba588fbd0e999faf1",
+    "oof_cv5.csv": "77f4510ecc7deef3a1f30caa35ce62023770baa5da3ca66426b9ff24ad845c9b",
+    "oof_cv10.csv": "04bcc6e14ad4cee4e138d34baa0c5526864c18846769b7a925d4f71aee2c2af2",
+    "test_201409.csv": "3c975791223b478f28316f470263f3c84bcd2a415980779a80183f93f26bbcef"
+  },
+  "w2_b1_comp_eb_simshare": {
+    "model_id": "w2_b1_comp_eb_simshare",
+    "summary.json": "81bcd99ed5d78ce5060079268b557c8f6d634cc40c4bb2b8b58af5d32af4d49b",
+    "oof_cv5.csv": "fce63e427ed51152ac81e1f0c65c18d10eb775398869c8caa11480440cd96c48",
+    "oof_cv10.csv": "26a31f3020cf5027b90a2ebba9f518abea0284737e8ed46611d8bc2e6ef9c221",
+    "test_201409.csv": "72fe0d36c964a36d842a82fc451da214f3f20ae71c650aa3ce04bfc5c91ddeae"
+  },
+  "w2_b2_comp_huber_qend_simshare": {
+    "model_id": "w2_b2_comp_huber_qend_simshare",
+    "summary.json": "5b1b04dd4bdd40ce9fed17ca609e2849d0af4df4d0c4fcd6ebcdd295f0a6ce7c",
+    "oof_cv5.csv": "30d5c0f6e66fdfbf201880ef7e3ec524e3df33d1550759eba6da696d4405db06",
+    "oof_cv10.csv": "830834f8097714a27f385f989cb8dfcb08294c9e8de38c20a0eb2815412d3d1f",
+    "test_201409.csv": "647a0e073ef5cd3fa649b51f3514781ab010c1a69350384dee594bdefa14af0f"
+  },
+  "w2_b3_comp_l1_qend_simshare": {
+    "model_id": "w2_b3_comp_l1_qend_simshare",
+    "summary.json": "59caa8dfd077343a7627b0894ee542c4bc3ffb9ba54d9e6b74078b9763b0e1d8",
+    "oof_cv5.csv": "fa5fbfc21565b9dd18a2b07963a4f21595726a44d9e07a90ec7ad3fcb5554830",
+    "oof_cv10.csv": "0b93444b9b441b22520222e35a348cdf5b067a3c83c6af7d256b9d8b14a1772a",
+    "test_201409.csv": "7de6ecf33cd406d24df9cc5c9e43fc6c26f5a750fd325b5ef555eef9620c4a65"
+  },
+  "w2_b4_comp_lgbm_resid_simshare": {
+    "model_id": "w2_b4_comp_lgbm_resid_simshare",
+    "summary.json": "111838f1646834ce590f6f3130a53d99a3357b2581594f6cbee76be5dd41322f",
+    "oof_cv5.csv": "4c80960a66737e5c6256f917cde8eda03a879b6d2cf155cb97de3e0e0a7681ab",
+    "oof_cv10.csv": "8d7e9d5490b3c5d5183a4655153426b2d56151de06490292ae9212836afb6669",
+    "test_201409.csv": "31f6c2cb97f9ea722e996ed9b65ec5f61b5b90b94b1f1d9acf501611b9badea5"
+  },
+  "w2_c1_sarimax_qend_yield": {
+    "model_id": "w2_c1_sarimax_qend_yield",
+    "summary.json": "51cc00ccab4eaa3642dbef2ba41f0ebefbab631d9cf171fae3557b6560751a9f",
+    "oof_cv5.csv": "8300144a1143e551cc72820090e623f714231cb133bf1f8cda1a784e15e61bac",
+    "oof_cv10.csv": "793aca5777930d4ed8b33e4e63de81c4d4ae0e99047322cabb7981cd39d603eb",
+    "test_201409.csv": "153c0833c30cfb49bc3fcc61b9273b1cfb70f35ecd1653db68330e0a6228ac36"
+  },
+  "w2_c2_kalman_ucm_qend_yield": {
+    "model_id": "w2_c2_kalman_ucm_qend_yield",
+    "summary.json": "8b79e84e7698d8b8fcbf62c36056d002190788cc9bbb7d219547f8bc29e08229",
+    "oof_cv5.csv": "089f5c5c07b06c898483e7efdeaab2851d4d9501ed2259f33aea2fb3821d5a2f",
+    "oof_cv10.csv": "73b89e9c9482a314c179848266cd022189ac109aea779e3c711d86df8b0644a3",
+    "test_201409.csv": "8900c8653f96d5642b1187de2dcc253148570d07850fed8535c322649efc9558"
+  },
+  "w2_d1_lgbm_resid_l1": {
+    "model_id": "w2_d1_lgbm_resid_l1",
+    "summary.json": "0f2ca762d8dca74856fbcf3571b9599e420fccb123b8c953de012f4917d69a31",
+    "oof_cv5.csv": "2b4056dccaa0168bc58f45dcf8fd4d4d86e829ea72f6df71589a318f2308d705",
+    "oof_cv10.csv": "8444f87411037d93dd0ecd1edba54685736cdd99b5e3e46d04505fcdbc660114",
+    "test_201409.csv": "326e5e410487c8afe15ab8b77799b679e12989a04a776256d57ad0b984aa7b1c"
+  },
+  "w2_d2_catboost_resid_mae": {
+    "model_id": "w2_d2_catboost_resid_mae",
+    "summary.json": "c0cb863c5492aa800f24c4b43ecef82d85b0cd0a002b38aae12c853ac796012b",
+    "oof_cv5.csv": "df52969aa41525049ca05ab44a3075abb32e32ef085d29530d27997c3c144876",
+    "oof_cv10.csv": "6060fbfe1913727922f77376b92240759a8f6c1983b8551de98d5a138ced44d2",
+    "test_201409.csv": "ffd584e60f6a5c69ddb469231a1bf699d88b9f0e6fbf6eb1f95746016662bedc"
+  },
+  "w2_d3_xgb_resid_huber": {
+    "model_id": "w2_d3_xgb_resid_huber",
+    "summary.json": "91088339092399a94377a7553d171963d77c7213f6f2f176b8d41b967dd48acd",
+    "oof_cv5.csv": "117b0863e723fefadc6ab21a6a229fe8fb67582c9cf9eaffc4a5060b632d6111",
+    "oof_cv10.csv": "4fe1079cd0f241c25319f03644ff332015dd93078984f4a42dc40922990708b2",
+    "test_201409.csv": "ede9025617c9e5b1005226b036465e98b7335ae8d8db2d56d9e3197dc1150d8d"
+  },
+  "w2_d4_catboost_comp_simshare": {
+    "model_id": "w2_d4_catboost_comp_simshare",
+    "summary.json": "efe32477e773bff27ddab37e71ebe0f49c61edc1bc9db75ccebbe221ec0ad4d3",
+    "oof_cv5.csv": "ccf87863bb4949f85a7188900748e8099188efe71f740c236cf9392395cf6575",
+    "oof_cv10.csv": "d26f80c480db248900bb16a79dcc196b91a7b49b38dcf51cdbb4f0f66918beec",
+    "test_201409.csv": "218bd591573cc3136005803bad9e546b2cea0755c1b8bd104b9adcf3da928e20"
+  },
+  "w2_e1_spline_gam_qend_whale": {
+    "model_id": "w2_e1_spline_gam_qend_whale",
+    "summary.json": "efbe2ac46f084aa85f21f40230679742003203aa2ed15ef75f7085cbc2b1df75",
+    "oof_cv5.csv": "cc3f17ee057d32eedf1f345292c024a0119155f59f508ab95f59acbbe9dbcdc4",
+    "oof_cv10.csv": "ab26c7efc133a46e9df6dd264aea9e260e465965c6c8cbb16d3b3127cc710605",
+    "test_201409.csv": "4c8127902a4a6981c29ab5fca9d8b98e052b35d0362e4cd9daf5aafcf9d97179"
+  },
+  "w2_f1_tier_bottomup_qend": {
+    "model_id": "w2_f1_tier_bottomup_qend",
+    "summary.json": "226f19e1a129fa2f6a306defcd895af7ff85be37d0fa48a4387393e03b7510cd",
+    "oof_cv5.csv": "7a872f4a6d2fd52c8b3f2d04e2db6592fd9ee659998ca4b765022073d5bfb370",
+    "oof_cv10.csv": "e1ac2e30a25aec61d2266a9f11d289456bb5bdb81ea173d8cc7d1aa12584b501",
+    "test_201409.csv": "7aa0eed20d6172ab0c65e0eacfdbf3349cd05fa31414cff52eaa11861ca5a447"
+  },
+  "w2_f2_city_bottomup_qend": {
+    "model_id": "w2_f2_city_bottomup_qend",
+    "summary.json": "3e078c60137c2367b8a3bd4051b120b98b99a48e7bd5bd740a78a9e2ad183dfd",
+    "oof_cv5.csv": "39c7d5b32aa0297b19bc77d6af16dbd3a50c84a094fb74b047ecb30596fa8652",
+    "oof_cv10.csv": "c254c5425f9120bb19cfb04eefd840abeec95735cbc8543cdb3397f032e6d761",
+    "test_201409.csv": "8b097c759fa83127bfc3f3e810e7638e95a5f6d3c0df00868435a58ae7e79cd4"
+  },
+  "w2_g1_metric_loglinear_v2": {
+    "model_id": "w2_g1_metric_loglinear_v2",
+    "summary.json": "1416d1768d1d1d212d9cbb9f8b08761539fbd6ee6f5a83566a710bf51b9069d3",
+    "oof_cv5.csv": "9a5310c594ac6eeec8385b7753592295bcb425cf8a92792da735deffe3e8d573",
+    "oof_cv10.csv": "0bf53c1dd59aa37795de45ba3846067188ec6cc0f78ee987190df61da1f9bab6",
+    "test_201409.csv": "2a846a56ecf03607204eb0b8788ccefd990bd2a5b6ec884d9f4b461a733e68a3"
+  },
+  "w2_g2_metric_residual_mlp_v2": {
+    "model_id": "w2_g2_metric_residual_mlp_v2",
+    "summary.json": "6e3bdf02da508e93a387f9e68f32cc072605ab144c4fcd6c69babe908c9ce407",
+    "oof_cv5.csv": "3e71a5b3657230dbeaef06e57133c14d360d1a699cdbb00c80a23b964e7e21c2",
+    "oof_cv10.csv": "3b52ed5e13cb841e9a4508375352947e75f1fbf92d599c0256f30b49f804e978",
+    "test_201409.csv": "e58d2d1ce2fafd924e8d40fac25d800c91b10ab3f439489cfd3c4a843944f3c7"
+  },
+  "w2_g3_metric_end2end_comp": {
+    "model_id": "w2_g3_metric_end2end_comp",
+    "summary.json": "a6fa73c8cf0a81e204346f0dc4c7c3f5044b2213ef1d6a18cc7cfb4e3c4e83a8",
+    "oof_cv5.csv": "9483969772d750d94db70e97b7a634838679dfd5525c2e1e39af4a1b0cefea80",
+    "oof_cv10.csv": "7422f2dd911bb83cad44ddf004bf1efe6a2cd1d544ac953ac564a967bcac6536",
+    "test_201409.csv": "bab9e5a3a094e63a6e3f1e1e5816fa5f4ac79f2089aeafd8098024d9fb4f1b17"
+  },
+  "w2_g4_metric_nbeats_v2": {
+    "model_id": "w2_g4_metric_nbeats_v2",
+    "summary.json": "3ea9712449614e542957d1579fabbb504f88a02ea405f7fe94bcca8c48e61e58",
+    "oof_cv5.csv": "04abd380682c1b2619d08a312e6d81af3236969fa369d420fccf7c6630fdb2ba",
+    "oof_cv10.csv": "04b3dce733565f3c11b53129175adbc96964ecf8c83f1c04b33d9931c303ce62",
+    "test_201409.csv": "7f31ecfebc9276b198665fb2eb9ff2bf34a3481472648e4bc780cdd29ac89967"
+  }
+}

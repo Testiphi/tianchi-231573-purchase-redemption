@@ -1,0 +1,4145 @@
+{
+  "final_cv5": {
+    "model_order": [
+      "w25_f2_tier_segqend_whale",
+      "w25_f1_city_segqend_whale",
+      "w2_a1_whale_eb_periodic",
+      "w25_c_sarimax_segqend_500k",
+      "w25_e_gam_segqend_500k",
+      "w2_d1_lgbm_resid_l1",
+      "w25_b_comp_segqend_simshare",
+      "w25_g1_metric_segqend_500k",
+      "w2_f1_tier_bottomup_qend",
+      "w2_f2_city_bottomup_qend",
+      "w2_a3_user_yield_eb",
+      "w2_c2_kalman_ucm_qend_yield",
+      "w2_e1_spline_gam_qend_whale",
+      "w2_d4_catboost_comp_simshare",
+      "w2_b1_comp_eb_simshare",
+      "w2_g3_metric_end2end_comp"
+    ],
+    "purchase": null,
+    "redeem": null,
+    "cap": null,
+    "lambda": null,
+    "power": 0.0,
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "beta_holiday_makeup": [
+      0.0,
+      0.0
+    ],
+    "expert_lead_secondary_weights": null,
+    "selected_top10": [
+      "w25_f2_tier_segqend_whale",
+      "w25_f1_city_segqend_whale",
+      "w2_a1_whale_eb_periodic",
+      "w25_c_sarimax_segqend_500k",
+      "w25_e_gam_segqend_500k",
+      "w2_d1_lgbm_resid_l1",
+      "w25_b_comp_segqend_simshare",
+      "w25_g1_metric_segqend_500k",
+      "w2_e1_spline_gam_qend_whale",
+      "w2_a3_user_yield_eb"
+    ],
+    "rank_weights_low_to_high": [
+      0.0,
+      0.0,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.0,
+      0.0
+    ],
+    "n_bootstraps": 0,
+    "inner_cap_lambda_fit_scores": null,
+    "effective_september_weights": {
+      "model_order": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_f1_tier_bottomup_qend",
+        "w2_f2_city_bottomup_qend",
+        "w2_a3_user_yield_eb",
+        "w2_c2_kalman_ucm_qend_yield",
+        "w2_e1_spline_gam_qend_whale",
+        "w2_d4_catboost_comp_simshare",
+        "w2_b1_comp_eb_simshare",
+        "w2_g3_metric_end2end_comp"
+      ],
+      "daily_denominator": 12,
+      "days": [
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-01",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-02",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-03",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-04",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-05",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-06",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-07",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-08",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-09",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-10",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-11",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-12",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-13",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-14",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-15",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-16",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-17",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-18",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-19",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-20",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-21",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-22",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-23",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-24",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-25",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-26",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-27",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-28",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-29",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w25_f2_tier_segqend_whale",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w25_f1_city_segqend_whale",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w2_a1_whale_eb_periodic",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w25_c_sarimax_segqend_500k",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w25_e_gam_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w2_d1_lgbm_resid_l1",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w25_b_comp_segqend_simshare",
+          "purchase_weight_units_of_12": 4,
+          "redeem_weight_units_of_12": 4
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w25_g1_metric_segqend_500k",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w2_f1_tier_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w2_f2_city_bottomup_qend",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w2_a3_user_yield_eb",
+          "purchase_weight_units_of_12": 1,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w2_c2_kalman_ucm_qend_yield",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w2_e1_spline_gam_qend_whale",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 1
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w2_d4_catboost_comp_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w2_b1_comp_eb_simshare",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        },
+        {
+          "report_date": "2014-09-30",
+          "model_id": "w2_g3_metric_end2end_comp",
+          "purchase_weight_units_of_12": 0,
+          "redeem_weight_units_of_12": 0
+        }
+      ],
+      "mean_weight_denominator": 360,
+      "purchase_numerators": [
+        56,
+        52,
+        37,
+        33,
+        35,
+        13,
+        6,
+        42,
+        0,
+        0,
+        47,
+        0,
+        39,
+        0,
+        0,
+        0
+      ],
+      "redeem_numerators": [
+        58,
+        44,
+        32,
+        43,
+        22,
+        19,
+        33,
+        29,
+        0,
+        0,
+        40,
+        0,
+        40,
+        0,
+        0,
+        0
+      ],
+      "ties": "stable ordering within the selected model list"
+    }
+  },
+  "fold_weights": {
+    "cv5": {
+      "m201404": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_f2_city_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "m201405": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_f2_city_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "m201406": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_a3_user_yield_eb"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "m201407": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_f2_city_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "m201408": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_e1_spline_gam_qend_whale"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      }
+    },
+    "cv10": {
+      "r20140315": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_d4_catboost_comp_simshare"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140331": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_f2_city_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140415": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_f2_city_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140430": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_d4_catboost_comp_simshare"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140515": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_f1_tier_bottomup_qend"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140531": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_e1_spline_gam_qend_whale"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140615": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_d4_catboost_comp_simshare"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140630": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_a3_user_yield_eb"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140715": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      },
+      "r20140801": {
+        "model_order": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_f1_tier_bottomup_qend",
+          "w2_f2_city_bottomup_qend",
+          "w2_a3_user_yield_eb",
+          "w2_c2_kalman_ucm_qend_yield",
+          "w2_e1_spline_gam_qend_whale",
+          "w2_d4_catboost_comp_simshare",
+          "w2_b1_comp_eb_simshare",
+          "w2_g3_metric_end2end_comp"
+        ],
+        "purchase": null,
+        "redeem": null,
+        "cap": null,
+        "lambda": null,
+        "power": 0.0,
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "beta_holiday_makeup": [
+          0.0,
+          0.0
+        ],
+        "expert_lead_secondary_weights": null,
+        "selected_top10": [
+          "w25_f2_tier_segqend_whale",
+          "w25_f1_city_segqend_whale",
+          "w2_a1_whale_eb_periodic",
+          "w25_c_sarimax_segqend_500k",
+          "w25_e_gam_segqend_500k",
+          "w2_d1_lgbm_resid_l1",
+          "w25_b_comp_segqend_simshare",
+          "w25_g1_metric_segqend_500k",
+          "w2_a3_user_yield_eb",
+          "w2_d4_catboost_comp_simshare"
+        ],
+        "rank_weights_low_to_high": [
+          0.0,
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.3333333333333333,
+          0.3333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.0,
+          0.0
+        ],
+        "n_bootstraps": 0,
+        "inner_cap_lambda_fit_scores": null
+      }
+    }
+  },
+  "full_cv10_stability_check": {
+    "model_order": [
+      "w25_f2_tier_segqend_whale",
+      "w25_f1_city_segqend_whale",
+      "w2_a1_whale_eb_periodic",
+      "w25_c_sarimax_segqend_500k",
+      "w25_e_gam_segqend_500k",
+      "w2_d1_lgbm_resid_l1",
+      "w25_b_comp_segqend_simshare",
+      "w25_g1_metric_segqend_500k",
+      "w2_f1_tier_bottomup_qend",
+      "w2_f2_city_bottomup_qend",
+      "w2_a3_user_yield_eb",
+      "w2_c2_kalman_ucm_qend_yield",
+      "w2_e1_spline_gam_qend_whale",
+      "w2_d4_catboost_comp_simshare",
+      "w2_b1_comp_eb_simshare",
+      "w2_g3_metric_end2end_comp"
+    ],
+    "purchase": null,
+    "redeem": null,
+    "cap": null,
+    "lambda": null,
+    "power": 0.0,
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "beta_holiday_makeup": [
+      0.0,
+      0.0
+    ],
+    "expert_lead_secondary_weights": null,
+    "selected_top10": [
+      "w25_f2_tier_segqend_whale",
+      "w25_f1_city_segqend_whale",
+      "w2_a1_whale_eb_periodic",
+      "w25_c_sarimax_segqend_500k",
+      "w25_e_gam_segqend_500k",
+      "w2_d1_lgbm_resid_l1",
+      "w25_b_comp_segqend_simshare",
+      "w25_g1_metric_segqend_500k",
+      "w2_a3_user_yield_eb",
+      "w2_d4_catboost_comp_simshare"
+    ],
+    "rank_weights_low_to_high": [
+      0.0,
+      0.0,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.0,
+      0.0
+    ],
+    "n_bootstraps": 0,
+    "inner_cap_lambda_fit_scores": null
+  },
+  "stability": {
+    "selected_pool_by_fold": {
+      "m201404": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_e1_spline_gam_qend_whale",
+        "w2_f2_city_bottomup_qend"
+      ],
+      "m201405": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_a3_user_yield_eb",
+        "w2_f2_city_bottomup_qend"
+      ],
+      "m201406": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_e1_spline_gam_qend_whale",
+        "w2_a3_user_yield_eb"
+      ],
+      "m201407": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_c2_kalman_ucm_qend_yield",
+        "w2_f2_city_bottomup_qend"
+      ],
+      "m201408": [
+        "w25_f2_tier_segqend_whale",
+        "w25_f1_city_segqend_whale",
+        "w2_a1_whale_eb_periodic",
+        "w25_c_sarimax_segqend_500k",
+        "w25_e_gam_segqend_500k",
+        "w2_d1_lgbm_resid_l1",
+        "w25_b_comp_segqend_simshare",
+        "w25_g1_metric_segqend_500k",
+        "w2_a3_user_yield_eb",
+        "w2_e1_spline_gam_qend_whale"
+      ]
+    },
+    "purchase": {
+      "full_september_mean": [
+        0.15555555555555556,
+        0.14444444444444443,
+        0.10277777777777777,
+        0.09166666666666666,
+        0.09722222222222222,
+        0.03611111111111111,
+        0.016666666666666666,
+        0.11666666666666667,
+        0.0,
+        0.0,
+        0.13055555555555556,
+        0.0,
+        0.10833333333333334,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cv5_mean": [
+        0.12833333333333335,
+        0.1722222222222222,
+        0.11611111111111112,
+        0.11666666666666665,
+        0.08666666666666666,
+        0.037222222222222226,
+        0.013333333333333332,
+        0.10111111111111111,
+        0.0,
+        0.05888888888888889,
+        0.075,
+        0.02777777777777778,
+        0.06666666666666668,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_abs_full_minus_cv5_mean": 0.05888888888888889,
+      "l1_full_minus_cv5_mean": 0.3077777777777778,
+      "max_abs_any_fold_minus_full": 0.1388888888888889,
+      "max_abs_full_cv5_minus_full_cv10": 0.1638888888888889,
+      "mean_abs_fold_forecast_change_pct": 0.6270580124420013,
+      "max_abs_fold_forecast_change_pct": 6.062101455340874,
+      "within_5pp_max_and_20pp_l1": false
+    },
+    "redeem": {
+      "full_september_mean": [
+        0.16111111111111112,
+        0.12222222222222222,
+        0.08888888888888889,
+        0.11944444444444445,
+        0.06111111111111111,
+        0.05277777777777778,
+        0.09166666666666666,
+        0.08055555555555556,
+        0.0,
+        0.0,
+        0.1111111111111111,
+        0.0,
+        0.1111111111111111,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cv5_mean": [
+        0.15166666666666667,
+        0.14222222222222222,
+        0.09388888888888888,
+        0.095,
+        0.06999999999999999,
+        0.05833333333333333,
+        0.08722222222222223,
+        0.06999999999999999,
+        0.0,
+        0.08277777777777777,
+        0.06444444444444444,
+        0.016666666666666666,
+        0.06777777777777778,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_abs_full_minus_cv5_mean": 0.08277777777777777,
+      "l1_full_minus_cv5_mean": 0.27777777777777773,
+      "max_abs_any_fold_minus_full": 0.16111111111111112,
+      "max_abs_full_cv5_minus_full_cv10": 0.1111111111111111,
+      "mean_abs_fold_forecast_change_pct": 0.7947103057285507,
+      "max_abs_fold_forecast_change_pct": 12.124184588098474,
+      "within_5pp_max_and_20pp_l1": false
+    }
+  },
+  "champion": "ens_2_trimmed_geom_pool",
+  "fit_grid_cap_lambda": [
+    [
+      0.25,
+      24.0
+    ],
+    [
+      0.35,
+      24.0
+    ],
+    [
+      0.25,
+      6.0
+    ],
+    [
+      0.35,
+      6.0
+    ]
+  ],
+  "near_tie_points": 0.2,
+  "bootstrap_replicates": 60,
+  "bootstrap_block_days": 7
+}

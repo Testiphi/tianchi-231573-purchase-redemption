@@ -1,0 +1,21 @@
+{
+  "cv5_max_replay_error_fen": 2.6226043701171875e-06,
+  "cv10_max_replay_error_fen": 3.2782554626464844e-06,
+  "sep_max_replay_error_fen": 1.430511474609375e-06,
+  "source_hashes_verified": 248,
+  "source_models": 62,
+  "mean_metrics_recomputed_for_summaries": 8,
+  "slices_per_scheme": 7,
+  "submission_lines": 30,
+  "ascending_exact_dates": true,
+  "positive_integer_fen": true,
+  "no_header_or_index": true,
+  "forecast_equals_official_and_aum_reconciled": true,
+  "leaderboard": {
+    "position_by_repository_sort": 2,
+    "entries": 77,
+    "cv5_linear_rank_with_ties": 1,
+    "first_model": "ens_2_trimmed_geom_pool",
+    "first_cv5_linear": 165.80931281109798
+  }
+}

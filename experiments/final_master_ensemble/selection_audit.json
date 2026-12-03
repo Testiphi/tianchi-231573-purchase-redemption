@@ -1,0 +1,2768 @@
+{
+  "cv5": {
+    "m201404": {
+      "chosen": "M1_hier8_zero_param_median",
+      "blocked_folds": {
+        "cv5": [
+          "m201404"
+        ],
+        "cv10": [
+          "r20140315",
+          "r20140331",
+          "r20140415"
+        ]
+      },
+      "near": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M1_hier8_zero_param_median",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 143.51284564627247,
+          "M1_hier8_zero_param_median": 144.58146520061672,
+          "M2_hier8_zero_param_trim20_med": 144.39713970532588,
+          "M3_lofo_cap2fam_joint_k12": 143.86592517505312,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 143.6457688957185,
+          "M4_lofo_cap2fam_decoupled_k12": 142.57647229553868,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 142.6184950461773,
+          "M5_lofo_hier8_decoupled_top2_p6": 143.06931708180647,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 142.84412740424392,
+          "M6_lofo_hier8_decoupled_top2_all8": 144.62000746101813,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 144.22592297026947,
+          "M7_meta_consensus_m4_m5": 142.86733886566088,
+          "M7_meta_consensus_m4_m5_m6": 143.57989965825325
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 140.92131370944693,
+          "M1_hier8_zero_param_median": 142.872812602476,
+          "M2_hier8_zero_param_trim20_med": 142.921781092591,
+          "M3_lofo_cap2fam_joint_k12": 142.27822120700344,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 142.00091380969636,
+          "M4_lofo_cap2fam_decoupled_k12": 141.24065779308984,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 141.3725854513251,
+          "M5_lofo_hier8_decoupled_top2_p6": 141.03274027199694,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 141.10284985096442,
+          "M6_lofo_hier8_decoupled_top2_all8": 142.77672188408138,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 142.62485729125348,
+          "M7_meta_consensus_m4_m5": 141.13290729178388,
+          "M7_meta_consensus_m4_m5_m6": 141.69406711722914
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201405": {
+            "train_folds": [
+              "m201406",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201406": {
+            "train_folds": [
+              "m201405",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 93,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201405",
+              "m201406",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201405",
+              "m201406",
+              "m201407"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140430": {
+            "train_folds": [
+              "r20140531",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140515": {
+            "train_folds": [
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140430",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140615": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140715": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "m201405": {
+      "chosen": "M5_lofo_hier8_decoupled_top2_p6",
+      "blocked_folds": {
+        "cv5": [
+          "m201405"
+        ],
+        "cv10": [
+          "r20140415",
+          "r20140430",
+          "r20140515"
+        ]
+      },
+      "near": [
+        "M5_lofo_hier8_decoupled_top2_p6"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M5_lofo_hier8_decoupled_top2_p6"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M5_lofo_hier8_decoupled_top2_p6",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 140.82538710240343,
+          "M1_hier8_zero_param_median": 141.10073213559068,
+          "M2_hier8_zero_param_trim20_med": 141.01387066103246,
+          "M3_lofo_cap2fam_joint_k12": 140.6499457047367,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 140.411147419724,
+          "M4_lofo_cap2fam_decoupled_k12": 140.83263418252818,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 140.54716228703919,
+          "M5_lofo_hier8_decoupled_top2_p6": 141.6546696759946,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 141.32434659236418,
+          "M6_lofo_hier8_decoupled_top2_all8": 141.2890296952235,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 141.0299987034862,
+          "M7_meta_consensus_m4_m5": 141.39355000944346,
+          "M7_meta_consensus_m4_m5_m6": 141.41847892619134
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 135.6677204314174,
+          "M1_hier8_zero_param_median": 135.97274814822126,
+          "M2_hier8_zero_param_trim20_med": 135.7938507135795,
+          "M3_lofo_cap2fam_joint_k12": 135.68824067181546,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 135.48674250805712,
+          "M4_lofo_cap2fam_decoupled_k12": 136.16724860010157,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 136.0011850991721,
+          "M5_lofo_hier8_decoupled_top2_p6": 136.6253307148954,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 136.51356926944467,
+          "M6_lofo_hier8_decoupled_top2_all8": 136.01877319008125,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 136.07250675096185,
+          "M7_meta_consensus_m4_m5": 136.50053989855036,
+          "M7_meta_consensus_m4_m5_m6": 136.4380463063594
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201406",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201406": {
+            "train_folds": [
+              "m201404",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201404",
+              "m201406",
+              "m201408"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201404",
+              "m201406",
+              "m201407"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140531",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140531",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140615": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140715": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140615"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "m201406": {
+      "chosen": "M3_lofo_cap2fam_joint_k12",
+      "blocked_folds": {
+        "cv5": [
+          "m201406"
+        ],
+        "cv10": [
+          "r20140515",
+          "r20140531",
+          "r20140615"
+        ]
+      },
+      "near": [
+        "M3_lofo_cap2fam_joint_k12"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M3_lofo_cap2fam_joint_k12"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M3_lofo_cap2fam_joint_k12",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 151.93401103626593,
+          "M1_hier8_zero_param_median": 151.4307759820117,
+          "M2_hier8_zero_param_trim20_med": 151.06769260197487,
+          "M3_lofo_cap2fam_joint_k12": 151.7511593322773,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 151.40576640948404,
+          "M4_lofo_cap2fam_decoupled_k12": 151.4761206714965,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 151.07655272739115,
+          "M5_lofo_hier8_decoupled_top2_p6": 151.2147575620469,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 150.86819594800392,
+          "M6_lofo_hier8_decoupled_top2_all8": 150.3134438122547,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 150.2871860612936,
+          "M7_meta_consensus_m4_m5": 151.33095736379124,
+          "M7_meta_consensus_m4_m5_m6": 151.25497839452103
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 143.7638465608373,
+          "M1_hier8_zero_param_median": 144.54355230533105,
+          "M2_hier8_zero_param_trim20_med": 144.29207924873077,
+          "M3_lofo_cap2fam_joint_k12": 144.9910220055907,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 144.71098855036138,
+          "M4_lofo_cap2fam_decoupled_k12": 144.2474884296147,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 144.1098004907327,
+          "M5_lofo_hier8_decoupled_top2_p6": 144.35778955699132,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 144.16271740603975,
+          "M6_lofo_hier8_decoupled_top2_all8": 144.204124172676,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 143.75579351908013,
+          "M7_meta_consensus_m4_m5": 144.4776653008453,
+          "M7_meta_consensus_m4_m5_m6": 144.49239372527347
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201405",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 93,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201405": {
+            "train_folds": [
+              "m201404",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201407"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140430",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140415": {
+            "train_folds": [
+              "r20140315",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140430": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140715": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "m201407": {
+      "chosen": "M1_hier8_zero_param_median",
+      "blocked_folds": {
+        "cv5": [
+          "m201407"
+        ],
+        "cv10": [
+          "r20140615",
+          "r20140630",
+          "r20140715"
+        ]
+      },
+      "near": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M1_hier8_zero_param_median"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M1_hier8_zero_param_median",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 145.13032138943257,
+          "M1_hier8_zero_param_median": 146.0615344136501,
+          "M2_hier8_zero_param_trim20_med": 145.92868325429123,
+          "M3_lofo_cap2fam_joint_k12": 146.80803746486365,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 146.1351870571931,
+          "M4_lofo_cap2fam_decoupled_k12": 145.91048759400456,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 145.55274112638725,
+          "M5_lofo_hier8_decoupled_top2_p6": 145.52593905688704,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 145.0783794808008,
+          "M6_lofo_hier8_decoupled_top2_all8": 145.90431099777956,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 145.5538331533141,
+          "M7_meta_consensus_m4_m5": 145.77670746585903,
+          "M7_meta_consensus_m4_m5_m6": 145.86694730592825
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 142.03803494987054,
+          "M1_hier8_zero_param_median": 143.0064891586266,
+          "M2_hier8_zero_param_trim20_med": 142.9445801168527,
+          "M3_lofo_cap2fam_joint_k12": 141.32759322603047,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 141.42658191570249,
+          "M4_lofo_cap2fam_decoupled_k12": 142.53219263653241,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 142.2547310064815,
+          "M5_lofo_hier8_decoupled_top2_p6": 142.71775490102522,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 142.23482566066644,
+          "M6_lofo_hier8_decoupled_top2_all8": 142.9251579539312,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 142.60820838809894,
+          "M7_meta_consensus_m4_m5": 142.66999320403156,
+          "M7_meta_consensus_m4_m5_m6": 142.8797793787622
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201405",
+              "m201406",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201405": {
+            "train_folds": [
+              "m201404",
+              "m201406",
+              "m201408"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201406": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201406"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140415": {
+            "train_folds": [
+              "r20140315",
+              "r20140515",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140430": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140515": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531"
+            ],
+            "train_rows": 180,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          }
+        }
+      }
+    },
+    "m201408": {
+      "chosen": "M6_lofo_hier8_decoupled_top2_all8",
+      "blocked_folds": {
+        "cv5": [
+          "m201408"
+        ],
+        "cv10": [
+          "r20140715",
+          "r20140801"
+        ]
+      },
+      "near": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8",
+        "M6_lofo_hier8_decoupled_top2_all8_trim20_med"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8",
+        "M6_lofo_hier8_decoupled_top2_all8_trim20_med"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M6_lofo_hier8_decoupled_top2_all8",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 144.77680961753066,
+          "M1_hier8_zero_param_median": 145.36543210276722,
+          "M2_hier8_zero_param_trim20_med": 145.28170445556444,
+          "M3_lofo_cap2fam_joint_k12": 143.36871947200038,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 143.49149331343995,
+          "M4_lofo_cap2fam_decoupled_k12": 143.90662515291407,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 143.90154974267583,
+          "M5_lofo_hier8_decoupled_top2_p6": 143.86032143565123,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 143.6899721734952,
+          "M6_lofo_hier8_decoupled_top2_all8": 145.56631607194274,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 145.57378271237562,
+          "M7_meta_consensus_m4_m5": 143.97448831905356,
+          "M7_meta_consensus_m4_m5_m6": 144.64459491765618
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 139.72477929082956,
+          "M1_hier8_zero_param_median": 140.72103716645861,
+          "M2_hier8_zero_param_trim20_med": 140.80717830542775,
+          "M3_lofo_cap2fam_joint_k12": 139.62512098875857,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 139.71487097080234,
+          "M4_lofo_cap2fam_decoupled_k12": 140.48858609671515,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 140.3800739389932,
+          "M5_lofo_hier8_decoupled_top2_p6": 140.39914818527797,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 140.20791740273347,
+          "M6_lofo_hier8_decoupled_top2_all8": 140.79395882772255,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 140.7629293478707,
+          "M7_meta_consensus_m4_m5": 140.4995676839472,
+          "M7_meta_consensus_m4_m5_m6": 140.65082013317365
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201405",
+              "m201406",
+              "m201407"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201405": {
+            "train_folds": [
+              "m201404",
+              "m201406",
+              "m201407"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201406": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201407"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201406"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 180,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140415": {
+            "train_folds": [
+              "r20140315",
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140430": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140515": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140615": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140515"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531"
+            ],
+            "train_rows": 180,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "outer_composite": 144.8955550574569,
+    "pre_long_holiday_1_rows": 0
+  },
+  "cv10": {
+    "r20140315": {
+      "chosen": "M1_hier8_zero_param_median",
+      "blocked_folds": {
+        "cv5": [
+          "m201404"
+        ],
+        "cv10": [
+          "r20140315",
+          "r20140331"
+        ]
+      },
+      "near": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M1_hier8_zero_param_median",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 143.51284564627247,
+          "M1_hier8_zero_param_median": 144.58146520061672,
+          "M2_hier8_zero_param_trim20_med": 144.39713970532588,
+          "M3_lofo_cap2fam_joint_k12": 143.86592517505312,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 143.6457688957185,
+          "M4_lofo_cap2fam_decoupled_k12": 142.57647229553868,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 142.6184950461773,
+          "M5_lofo_hier8_decoupled_top2_p6": 143.06931708180647,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 142.84412740424392,
+          "M6_lofo_hier8_decoupled_top2_all8": 144.62000746101813,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 144.22592297026947,
+          "M7_meta_consensus_m4_m5": 142.86733886566088,
+          "M7_meta_consensus_m4_m5_m6": 143.57989965825325
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 142.42525763902307,
+          "M1_hier8_zero_param_median": 143.90884925846095,
+          "M2_hier8_zero_param_trim20_med": 144.04410184519847,
+          "M3_lofo_cap2fam_joint_k12": 143.80501800178098,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 143.56682611047938,
+          "M4_lofo_cap2fam_decoupled_k12": 143.667531417202,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 143.53579680842626,
+          "M5_lofo_hier8_decoupled_top2_p6": 142.91751065462591,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 142.99082709623036,
+          "M6_lofo_hier8_decoupled_top2_all8": 143.5994206502787,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 143.60882677684492,
+          "M7_meta_consensus_m4_m5": 143.3407964646898,
+          "M7_meta_consensus_m4_m5_m6": 143.47214313051393
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201405": {
+            "train_folds": [
+              "m201406",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201406": {
+            "train_folds": [
+              "m201405",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 93,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201405",
+              "m201406",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201405",
+              "m201406",
+              "m201407"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140415": {
+            "train_folds": [
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 180,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140430": {
+            "train_folds": [
+              "r20140531",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140515": {
+            "train_folds": [
+              "r20140415",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140615": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140715": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 180,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "r20140331": {
+      "chosen": "M1_hier8_zero_param_median",
+      "blocked_folds": {
+        "cv5": [
+          "m201404"
+        ],
+        "cv10": [
+          "r20140315",
+          "r20140331",
+          "r20140415"
+        ]
+      },
+      "near": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M1_hier8_zero_param_median",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 143.51284564627247,
+          "M1_hier8_zero_param_median": 144.58146520061672,
+          "M2_hier8_zero_param_trim20_med": 144.39713970532588,
+          "M3_lofo_cap2fam_joint_k12": 143.86592517505312,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 143.6457688957185,
+          "M4_lofo_cap2fam_decoupled_k12": 142.57647229553868,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 142.6184950461773,
+          "M5_lofo_hier8_decoupled_top2_p6": 143.06931708180647,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 142.84412740424392,
+          "M6_lofo_hier8_decoupled_top2_all8": 144.62000746101813,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 144.22592297026947,
+          "M7_meta_consensus_m4_m5": 142.86733886566088,
+          "M7_meta_consensus_m4_m5_m6": 143.57989965825325
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 140.92131370944693,
+          "M1_hier8_zero_param_median": 142.872812602476,
+          "M2_hier8_zero_param_trim20_med": 142.921781092591,
+          "M3_lofo_cap2fam_joint_k12": 142.27822120700344,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 142.00091380969636,
+          "M4_lofo_cap2fam_decoupled_k12": 141.24065779308984,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 141.3725854513251,
+          "M5_lofo_hier8_decoupled_top2_p6": 141.03274027199694,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 141.10284985096442,
+          "M6_lofo_hier8_decoupled_top2_all8": 142.77672188408138,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 142.62485729125348,
+          "M7_meta_consensus_m4_m5": 141.13290729178388,
+          "M7_meta_consensus_m4_m5_m6": 141.69406711722914
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201405": {
+            "train_folds": [
+              "m201406",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201406": {
+            "train_folds": [
+              "m201405",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 93,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201405",
+              "m201406",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201405",
+              "m201406",
+              "m201407"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140430": {
+            "train_folds": [
+              "r20140531",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140515": {
+            "train_folds": [
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140430",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140615": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140715": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "r20140415": {
+      "chosen": "M1_hier8_zero_param_median",
+      "blocked_folds": {
+        "cv5": [
+          "m201404",
+          "m201405"
+        ],
+        "cv10": [
+          "r20140331",
+          "r20140415",
+          "r20140430"
+        ]
+      },
+      "near": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M1_hier8_zero_param_median"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M1_hier8_zero_param_median",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 136.55761534248396,
+          "M1_hier8_zero_param_median": 138.0629498367311,
+          "M2_hier8_zero_param_trim20_med": 137.9849835957482,
+          "M3_lofo_cap2fam_joint_k12": 136.57081226279678,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 136.39617475754227,
+          "M4_lofo_cap2fam_decoupled_k12": 135.61963660006137,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 135.61465931809425,
+          "M5_lofo_hier8_decoupled_top2_p6": 135.78446812175397,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 135.6072845729695,
+          "M6_lofo_hier8_decoupled_top2_all8": 137.29993173124345,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 137.16241511498882,
+          "M7_meta_consensus_m4_m5": 135.70718246070146,
+          "M7_meta_consensus_m4_m5_m6": 136.3914751654674
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 135.06087711680797,
+          "M1_hier8_zero_param_median": 136.34162493168952,
+          "M2_hier8_zero_param_trim20_med": 136.2564096523001,
+          "M3_lofo_cap2fam_joint_k12": 134.83672503992653,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 134.74353347065875,
+          "M4_lofo_cap2fam_decoupled_k12": 135.94081406270843,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 135.73910998476543,
+          "M5_lofo_hier8_decoupled_top2_p6": 134.42709217353791,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 134.50978219867562,
+          "M6_lofo_hier8_decoupled_top2_all8": 135.84708975506052,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 135.90204365126587,
+          "M7_meta_consensus_m4_m5": 135.23719174289914,
+          "M7_meta_consensus_m4_m5_m6": 135.45767867128035
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201406": {
+            "train_folds": [
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 62,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201406",
+              "m201408"
+            ],
+            "train_rows": 61,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201406",
+              "m201407"
+            ],
+            "train_rows": 61,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 180,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "r20140515": {
+            "train_folds": [
+              "r20140315",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140315",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140615": {
+            "train_folds": [
+              "r20140315",
+              "r20140515",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140315",
+              "r20140515",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140715": {
+            "train_folds": [
+              "r20140315",
+              "r20140515",
+              "r20140531",
+              "r20140615"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140315",
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "r20140430": {
+      "chosen": "M5_lofo_hier8_decoupled_top2_p6",
+      "blocked_folds": {
+        "cv5": [
+          "m201405"
+        ],
+        "cv10": [
+          "r20140415",
+          "r20140430",
+          "r20140515"
+        ]
+      },
+      "near": [
+        "M5_lofo_hier8_decoupled_top2_p6"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M5_lofo_hier8_decoupled_top2_p6"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M5_lofo_hier8_decoupled_top2_p6",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 140.82538710240343,
+          "M1_hier8_zero_param_median": 141.10073213559068,
+          "M2_hier8_zero_param_trim20_med": 141.01387066103246,
+          "M3_lofo_cap2fam_joint_k12": 140.6499457047367,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 140.411147419724,
+          "M4_lofo_cap2fam_decoupled_k12": 140.83263418252818,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 140.54716228703919,
+          "M5_lofo_hier8_decoupled_top2_p6": 141.6546696759946,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 141.32434659236418,
+          "M6_lofo_hier8_decoupled_top2_all8": 141.2890296952235,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 141.0299987034862,
+          "M7_meta_consensus_m4_m5": 141.39355000944346,
+          "M7_meta_consensus_m4_m5_m6": 141.41847892619134
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 135.6677204314174,
+          "M1_hier8_zero_param_median": 135.97274814822126,
+          "M2_hier8_zero_param_trim20_med": 135.7938507135795,
+          "M3_lofo_cap2fam_joint_k12": 135.68824067181546,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 135.48674250805712,
+          "M4_lofo_cap2fam_decoupled_k12": 136.16724860010157,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 136.0011850991721,
+          "M5_lofo_hier8_decoupled_top2_p6": 136.6253307148954,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 136.51356926944467,
+          "M6_lofo_hier8_decoupled_top2_all8": 136.01877319008125,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 136.07250675096185,
+          "M7_meta_consensus_m4_m5": 136.50053989855036,
+          "M7_meta_consensus_m4_m5_m6": 136.4380463063594
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201406",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201406": {
+            "train_folds": [
+              "m201404",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201404",
+              "m201406",
+              "m201408"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201404",
+              "m201406",
+              "m201407"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140531",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140531",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140615": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140715": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140615"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "r20140515": {
+      "chosen": "M3_lofo_cap2fam_joint_k12",
+      "blocked_folds": {
+        "cv5": [
+          "m201405",
+          "m201406"
+        ],
+        "cv10": [
+          "r20140430",
+          "r20140515",
+          "r20140531"
+        ]
+      },
+      "near": [
+        "M3_lofo_cap2fam_joint_k12",
+        "M3_lofo_cap2fam_joint_k12_trim20_med"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M3_lofo_cap2fam_joint_k12",
+        "M3_lofo_cap2fam_joint_k12_trim20_med"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M3_lofo_cap2fam_joint_k12",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 147.83921178525864,
+          "M1_hier8_zero_param_median": 147.19536421192433,
+          "M2_hier8_zero_param_trim20_med": 146.87905412461356,
+          "M3_lofo_cap2fam_joint_k12": 147.49434814497783,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 147.35734920272682,
+          "M4_lofo_cap2fam_decoupled_k12": 147.52191387141562,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 147.1702565036685,
+          "M5_lofo_hier8_decoupled_top2_p6": 146.8460957505033,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 146.56636570974328,
+          "M6_lofo_hier8_decoupled_top2_all8": 146.49869981363818,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 145.90692244541495,
+          "M7_meta_consensus_m4_m5": 147.2882070522222,
+          "M7_meta_consensus_m4_m5_m6": 147.10072781238864
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 139.54875878331868,
+          "M1_hier8_zero_param_median": 140.02192956875925,
+          "M2_hier8_zero_param_trim20_med": 139.86271169117404,
+          "M3_lofo_cap2fam_joint_k12": 141.28274827941792,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 141.29912194864747,
+          "M4_lofo_cap2fam_decoupled_k12": 140.90142714486905,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 140.85710565615796,
+          "M5_lofo_hier8_decoupled_top2_p6": 140.31346652997527,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 140.28728486691222,
+          "M6_lofo_hier8_decoupled_top2_all8": 140.47404301138985,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 140.2904689776884,
+          "M7_meta_consensus_m4_m5": 140.76246182641353,
+          "M7_meta_consensus_m4_m5_m6": 140.7521729646903
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 62,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201404",
+              "m201408"
+            ],
+            "train_rows": 61,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201404",
+              "m201407"
+            ],
+            "train_rows": 61,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140415",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140415": {
+            "train_folds": [
+              "r20140315",
+              "r20140615",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140615": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140715": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140615"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "r20140531": {
+      "chosen": "M3_lofo_cap2fam_joint_k12",
+      "blocked_folds": {
+        "cv5": [
+          "m201406"
+        ],
+        "cv10": [
+          "r20140515",
+          "r20140531",
+          "r20140615"
+        ]
+      },
+      "near": [
+        "M3_lofo_cap2fam_joint_k12"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M3_lofo_cap2fam_joint_k12"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M3_lofo_cap2fam_joint_k12",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 151.93401103626593,
+          "M1_hier8_zero_param_median": 151.4307759820117,
+          "M2_hier8_zero_param_trim20_med": 151.06769260197487,
+          "M3_lofo_cap2fam_joint_k12": 151.7511593322773,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 151.40576640948404,
+          "M4_lofo_cap2fam_decoupled_k12": 151.4761206714965,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 151.07655272739115,
+          "M5_lofo_hier8_decoupled_top2_p6": 151.2147575620469,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 150.86819594800392,
+          "M6_lofo_hier8_decoupled_top2_all8": 150.3134438122547,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 150.2871860612936,
+          "M7_meta_consensus_m4_m5": 151.33095736379124,
+          "M7_meta_consensus_m4_m5_m6": 151.25497839452103
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 143.7638465608373,
+          "M1_hier8_zero_param_median": 144.54355230533105,
+          "M2_hier8_zero_param_trim20_med": 144.29207924873077,
+          "M3_lofo_cap2fam_joint_k12": 144.9910220055907,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 144.71098855036138,
+          "M4_lofo_cap2fam_decoupled_k12": 144.2474884296147,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 144.1098004907327,
+          "M5_lofo_hier8_decoupled_top2_p6": 144.35778955699132,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 144.16271740603975,
+          "M6_lofo_hier8_decoupled_top2_all8": 144.204124172676,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 143.75579351908013,
+          "M7_meta_consensus_m4_m5": 144.4776653008453,
+          "M7_meta_consensus_m4_m5_m6": 144.49239372527347
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201405",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 93,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201405": {
+            "train_folds": [
+              "m201404",
+              "m201407",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201407"
+            ],
+            "train_rows": 92,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140430",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140415": {
+            "train_folds": [
+              "r20140315",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140430": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140630",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140715": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "r20140615": {
+      "chosen": "M1_hier8_zero_param_median",
+      "blocked_folds": {
+        "cv5": [
+          "m201406",
+          "m201407"
+        ],
+        "cv10": [
+          "r20140531",
+          "r20140615",
+          "r20140630"
+        ]
+      },
+      "near": [
+        "M1_hier8_zero_param_median",
+        "M3_lofo_cap2fam_joint_k12",
+        "M5_lofo_hier8_decoupled_top2_p6"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M1_hier8_zero_param_median",
+        "M3_lofo_cap2fam_joint_k12",
+        "M5_lofo_hier8_decoupled_top2_p6"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M1_hier8_zero_param_median",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 153.21937208361763,
+          "M1_hier8_zero_param_median": 153.8097672493369,
+          "M2_hier8_zero_param_trim20_med": 153.43213758229194,
+          "M3_lofo_cap2fam_joint_k12": 154.56529352779242,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 154.09155476180348,
+          "M4_lofo_cap2fam_decoupled_k12": 153.39663719747404,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 152.8083249156313,
+          "M5_lofo_hier8_decoupled_top2_p6": 153.96179760370492,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 153.54732961028864,
+          "M6_lofo_hier8_decoupled_top2_all8": 152.83972257875152,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 152.13144045274566,
+          "M7_meta_consensus_m4_m5": 153.81698347293403,
+          "M7_meta_consensus_m4_m5_m6": 153.55521244035728
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 144.5339694075004,
+          "M1_hier8_zero_param_median": 145.763629784869,
+          "M2_hier8_zero_param_trim20_med": 145.61329357561186,
+          "M3_lofo_cap2fam_joint_k12": 144.87162209362762,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 144.9388339428704,
+          "M4_lofo_cap2fam_decoupled_k12": 145.0919734087907,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 145.19414455609504,
+          "M5_lofo_hier8_decoupled_top2_p6": 145.50996521914266,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 145.27630260935226,
+          "M6_lofo_hier8_decoupled_top2_all8": 145.28422774715915,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 144.78316461181993,
+          "M7_meta_consensus_m4_m5": 145.44187816480175,
+          "M7_meta_consensus_m4_m5_m6": 145.5532033812531
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201405",
+              "m201408"
+            ],
+            "train_rows": 62,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201405": {
+            "train_folds": [
+              "m201404",
+              "m201408"
+            ],
+            "train_rows": 61,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201404",
+              "m201405"
+            ],
+            "train_rows": 61,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140415": {
+            "train_folds": [
+              "r20140315",
+              "r20140515",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140430": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140515": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140715",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140715": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140515"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140515"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "r20140630": {
+      "chosen": "M1_hier8_zero_param_median",
+      "blocked_folds": {
+        "cv5": [
+          "m201407"
+        ],
+        "cv10": [
+          "r20140615",
+          "r20140630",
+          "r20140715"
+        ]
+      },
+      "near": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M1_hier8_zero_param_median"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M1_hier8_zero_param_median",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 145.13032138943257,
+          "M1_hier8_zero_param_median": 146.0615344136501,
+          "M2_hier8_zero_param_trim20_med": 145.92868325429123,
+          "M3_lofo_cap2fam_joint_k12": 146.80803746486365,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 146.1351870571931,
+          "M4_lofo_cap2fam_decoupled_k12": 145.91048759400456,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 145.55274112638725,
+          "M5_lofo_hier8_decoupled_top2_p6": 145.52593905688704,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 145.0783794808008,
+          "M6_lofo_hier8_decoupled_top2_all8": 145.90431099777956,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 145.5538331533141,
+          "M7_meta_consensus_m4_m5": 145.77670746585903,
+          "M7_meta_consensus_m4_m5_m6": 145.86694730592825
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 142.03803494987054,
+          "M1_hier8_zero_param_median": 143.0064891586266,
+          "M2_hier8_zero_param_trim20_med": 142.9445801168527,
+          "M3_lofo_cap2fam_joint_k12": 141.32759322603047,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 141.42658191570249,
+          "M4_lofo_cap2fam_decoupled_k12": 142.53219263653241,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 142.2547310064815,
+          "M5_lofo_hier8_decoupled_top2_p6": 142.71775490102522,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 142.23482566066644,
+          "M6_lofo_hier8_decoupled_top2_all8": 142.9251579539312,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 142.60820838809894,
+          "M7_meta_consensus_m4_m5": 142.66999320403156,
+          "M7_meta_consensus_m4_m5_m6": 142.8797793787622
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201405",
+              "m201406",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201405": {
+            "train_folds": [
+              "m201404",
+              "m201406",
+              "m201408"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201406": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201408"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201408": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201406"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140415": {
+            "train_folds": [
+              "r20140315",
+              "r20140515",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140430": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140515": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140801"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140801"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140801": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531"
+            ],
+            "train_rows": 180,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          }
+        }
+      }
+    },
+    "r20140715": {
+      "chosen": "M6_lofo_hier8_decoupled_top2_all8",
+      "blocked_folds": {
+        "cv5": [
+          "m201407",
+          "m201408"
+        ],
+        "cv10": [
+          "r20140630",
+          "r20140715",
+          "r20140801"
+        ]
+      },
+      "near": [
+        "M6_lofo_hier8_decoupled_top2_all8",
+        "M6_lofo_hier8_decoupled_top2_all8_trim20_med"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M6_lofo_hier8_decoupled_top2_all8"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M6_lofo_hier8_decoupled_top2_all8",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 144.55564534093494,
+          "M1_hier8_zero_param_median": 145.72264207701093,
+          "M2_hier8_zero_param_trim20_med": 145.7174867204113,
+          "M3_lofo_cap2fam_joint_k12": 144.122477156753,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 144.24967476861255,
+          "M4_lofo_cap2fam_decoupled_k12": 144.73237262122845,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 144.58200024009176,
+          "M5_lofo_hier8_decoupled_top2_p6": 145.4924306564849,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 145.3214784754494,
+          "M6_lofo_hier8_decoupled_top2_all8": 146.19021791021686,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 146.07854854444716,
+          "M7_meta_consensus_m4_m5": 145.2716178737874,
+          "M7_meta_consensus_m4_m5_m6": 145.7818837510226
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 139.28221442660254,
+          "M1_hier8_zero_param_median": 140.2160890245696,
+          "M2_hier8_zero_param_trim20_med": 140.33821175766573,
+          "M3_lofo_cap2fam_joint_k12": 139.41416044158893,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 139.26022942595276,
+          "M4_lofo_cap2fam_decoupled_k12": 139.82640176323196,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 139.60977716902414,
+          "M5_lofo_hier8_decoupled_top2_p6": 140.29018603094073,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 140.0345946441822,
+          "M6_lofo_hier8_decoupled_top2_all8": 140.64231553197067,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 140.6049115325173,
+          "M7_meta_consensus_m4_m5": 140.0802399945818,
+          "M7_meta_consensus_m4_m5_m6": 140.3190551610119
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201405",
+              "m201406"
+            ],
+            "train_rows": 61,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201405": {
+            "train_folds": [
+              "m201404",
+              "m201406"
+            ],
+            "train_rows": 60,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201406": {
+            "train_folds": [
+              "m201404",
+              "m201405"
+            ],
+            "train_rows": 61,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140415": {
+            "train_folds": [
+              "r20140315",
+              "r20140515",
+              "r20140531",
+              "r20140615"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140430": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140615"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140515": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140615"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430"
+            ],
+            "train_rows": 120,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140615": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140515"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "r20140801": {
+      "chosen": "M6_lofo_hier8_decoupled_top2_all8",
+      "blocked_folds": {
+        "cv5": [
+          "m201408"
+        ],
+        "cv10": [
+          "r20140715",
+          "r20140801"
+        ]
+      },
+      "near": [
+        "M1_hier8_zero_param_median",
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8",
+        "M6_lofo_hier8_decoupled_top2_all8_trim20_med"
+      ],
+      "within_physical_band": [],
+      "pareto": [
+        "M2_hier8_zero_param_trim20_med",
+        "M6_lofo_hier8_decoupled_top2_all8",
+        "M6_lofo_hier8_decoupled_top2_all8_trim20_med"
+      ],
+      "deployment_inputs_used": false,
+      "highest_avg": "M6_lofo_hier8_decoupled_top2_all8",
+      "rule": "Take strategies within 0.15 points of the highest AvgComp. Prefer an unmodified full-CV5 September 30 forecast in both prescribed bands. Remove strategies dominated on both CV composites within the retained set. Prefer higher effective family count, then smaller worst-scheme regret, then higher AvgComp, then lexical ID. Effective count is the inverse sum of squared family nomination shares, averaged over targets; it describes inputs before daily order statistics.",
+      "inner_composites": {
+        "cv5": {
+          "M0_w15_whole_fold_refit": 144.77680961753066,
+          "M1_hier8_zero_param_median": 145.36543210276722,
+          "M2_hier8_zero_param_trim20_med": 145.28170445556444,
+          "M3_lofo_cap2fam_joint_k12": 143.36871947200038,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 143.49149331343995,
+          "M4_lofo_cap2fam_decoupled_k12": 143.90662515291407,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 143.90154974267583,
+          "M5_lofo_hier8_decoupled_top2_p6": 143.86032143565123,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 143.6899721734952,
+          "M6_lofo_hier8_decoupled_top2_all8": 145.56631607194274,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 145.57378271237562,
+          "M7_meta_consensus_m4_m5": 143.97448831905356,
+          "M7_meta_consensus_m4_m5_m6": 144.64459491765618
+        },
+        "cv10": {
+          "M0_w15_whole_fold_refit": 139.72477929082956,
+          "M1_hier8_zero_param_median": 140.72103716645861,
+          "M2_hier8_zero_param_trim20_med": 140.80717830542775,
+          "M3_lofo_cap2fam_joint_k12": 139.62512098875857,
+          "M3_lofo_cap2fam_joint_k12_trim20_med": 139.71487097080234,
+          "M4_lofo_cap2fam_decoupled_k12": 140.48858609671515,
+          "M4_lofo_cap2fam_decoupled_k12_trim20_med": 140.3800739389932,
+          "M5_lofo_hier8_decoupled_top2_p6": 140.39914818527797,
+          "M5_lofo_hier8_decoupled_top2_p6_trim1_med": 140.20791740273347,
+          "M6_lofo_hier8_decoupled_top2_all8": 140.79395882772255,
+          "M6_lofo_hier8_decoupled_top2_all8_trim20_med": 140.7629293478707,
+          "M7_meta_consensus_m4_m5": 140.4995676839472,
+          "M7_meta_consensus_m4_m5_m6": 140.65082013317365
+        }
+      },
+      "inner_splits": {
+        "cv5": {
+          "m201404": {
+            "train_folds": [
+              "m201405",
+              "m201406",
+              "m201407"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201405": {
+            "train_folds": [
+              "m201404",
+              "m201406",
+              "m201407"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          },
+          "m201406": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201407"
+            ],
+            "train_rows": 92,
+            "validation_rows": 30,
+            "purged_other_rows": 0
+          },
+          "m201407": {
+            "train_folds": [
+              "m201404",
+              "m201405",
+              "m201406"
+            ],
+            "train_rows": 91,
+            "validation_rows": 31,
+            "purged_other_rows": 0
+          }
+        },
+        "cv10": {
+          "r20140315": {
+            "train_folds": [
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 180,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          },
+          "r20140331": {
+            "train_folds": [
+              "r20140430",
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140415": {
+            "train_folds": [
+              "r20140315",
+              "r20140515",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140430": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140531",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140515": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140615",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140531": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140630"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140615": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140515"
+            ],
+            "train_rows": 150,
+            "validation_rows": 30,
+            "purged_other_rows": 60
+          },
+          "r20140630": {
+            "train_folds": [
+              "r20140315",
+              "r20140331",
+              "r20140415",
+              "r20140430",
+              "r20140515",
+              "r20140531"
+            ],
+            "train_rows": 180,
+            "validation_rows": 30,
+            "purged_other_rows": 30
+          }
+        }
+      }
+    },
+    "outer_composite": 140.71112843815024,
+    "pre_long_holiday_1_rows": 0
+  }
+}
