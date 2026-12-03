@@ -1,0 +1,9 @@
+model,fold,observed_columns,poisoned_days,horizon_days,direct_max_abs_diff_fen,cv_max_abs_diff_fen,saved_max_abs_diff_fen
+r2_a1_unbiased_eb_noqend,m201407,62,92,31,0.0,0.0,0.0
+r2_a2_macro_yield_eb,m201407,62,92,31,0.0,0.0,0.0
+r2_a3_convex_metric_arith_glm,m201407,62,92,31,0.0,0.0,0.0
+r2_a4_adaptive_pf_holiday,m201407,62,92,31,0.0,0.0,0.0
+r2_a1_unbiased_eb_noqend,r20140615,62,107,30,0.0,0.0,0.0
+r2_a2_macro_yield_eb,r20140615,62,107,30,0.0,0.0,0.0
+r2_a3_convex_metric_arith_glm,r20140615,62,107,30,0.0,0.0,0.0
+r2_a4_adaptive_pf_holiday,r20140615,62,107,30,0.0,0.0,0.0

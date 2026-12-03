@@ -1,0 +1,24 @@
+[
+  {
+    "model": "r2_c1_sarimax_unbiased_noqend",
+    "fold": "m201407",
+    "cutoff": "2014-06-30",
+    "forecast_days": 31,
+    "perturbed_days": 92,
+    "perturbed_columns": 62,
+    "cv_max_abs_diff_fen": 0.0,
+    "exposed_max_abs_diff_fen": 0.0,
+    "max_abs_diff_fen": 0.0
+  },
+  {
+    "model": "r2_c1_sarimax_unbiased_noqend",
+    "fold": "r20140615",
+    "cutoff": "2014-06-15",
+    "forecast_days": 30,
+    "perturbed_days": 107,
+    "perturbed_columns": 62,
+    "cv_max_abs_diff_fen": 0.0,
+    "exposed_max_abs_diff_fen": 0.0,
+    "max_abs_diff_fen": 0.0
+  }
+]

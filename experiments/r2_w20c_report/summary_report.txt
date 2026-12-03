@@ -1,0 +1,166 @@
+W20C  |  Tianchi 231573  |  Round 2C
+CV4 = April, May, July and August. Each fold has equal weight. CV5 and CV10 overlap.
+Steep = (exp + pow2)/2. Composite averages the five repository proxies.
+wMAPE = 0.45 x purchase MAPE + 0.55 x redeem MAPE, in percent.
+Online scores were not measured for W20C. M7's reported online score was 115.6586.
+All nine model identifiers are listed in comparison.csv. Amounts below are in 10,000 yuan.
+
+Measured outcomes
+On cv4_steep, C1 leads W20C with 89.856. M7 scores 130.517, a difference of -40.661 for C1.
+On cv5_steep, C1 leads W20C with 89.011. M7 scores 124.661, a difference of -35.650 for C1.
+On cv10_steep, C1 leads W20C with 90.752. M7 scores 121.385, a difference of -30.633 for C1.
+August purchase aggregate bias spans -7.16% to -1.66% (M7 -11.45%).
+The initial implementation used a 28-day level and refit the rare-day SARIMAX. During development
+the outer diagnostics exposed incomplete DOM coverage and loss of the archived C2 precision.
+The final design uses full month-position cycles and retains the original C2 rare-day path.
+Final hyperparameter choices use only settled inner forecasts. The outer suites were seen during design.
+
+CV4
+        cv4_lin  cv4_pow15  cv4_exp  cv4_pow2  cv4_composite  cv4_steep  cv4_wmape_pct
+label                                                                                 
+M7      171.705    146.467  132.850   128.185        151.574    130.517         13.519
+w35_c1  165.305    140.241  126.297   121.923        145.424    124.110         14.468
+w35_e1  167.849    142.934  129.594   124.929        147.954    127.262         14.027
+w35_d1  165.622    139.892  126.131   121.231        145.021    123.681         14.327
+w25_g1  157.802    132.107  118.326   113.460        137.256    115.893         15.273
+C1      125.175    102.901   92.263    87.449        107.145     89.856         20.086
+E1      120.584     99.013   88.756    84.096        103.130     86.426         20.943
+D1      114.397     93.582   83.967    79.294         97.487     81.630         23.608
+G1      116.710     94.996   84.300    79.643         99.151     81.971         21.868
+
+CV5
+        cv5_lin  cv5_pow15  cv5_exp  cv5_pow2  cv5_composite  cv5_steep  cv5_wmape_pct
+label                                                                                 
+M7      166.265    140.636  127.145   122.178        145.721    124.661         14.305
+w35_c1  161.824    136.197  122.178   117.500        141.410    119.839         15.031
+w35_e1  161.523    136.163  123.016   117.991        141.161    120.503         14.889
+w35_d1  162.214    136.326  122.702   117.627        141.428    120.165         14.907
+w25_g1  155.152    129.352  115.909   110.790        134.425    113.349         15.709
+C1      123.394    101.721   91.328    86.695        105.877     89.011         20.231
+E1      118.994     98.089   88.099    83.628        102.097     85.863         21.069
+D1      115.850     95.490   85.869    81.416         99.357     83.643         22.992
+G1      117.358     96.128   85.665    81.135        100.205     83.400         21.565
+
+CV10
+        cv10_lin  cv10_pow15  cv10_exp  cv10_pow2  cv10_composite  cv10_steep  cv10_wmape_pct
+label                                                                                        
+M7       162.242     137.087   123.802    118.969         142.092     121.385          15.041
+w35_c1   156.024     131.453   118.389    113.729         136.383     116.059          15.978
+w35_e1   158.070     133.154   120.510    115.472         138.021     117.991          15.574
+w35_d1   157.881     132.904   119.818    114.954         137.852     117.386          15.743
+w25_g1   149.547     124.143   110.948    105.894         129.153     108.421          16.835
+C1       125.516     103.631    93.105     88.399         107.820      90.752          20.736
+E1       117.801      97.262    87.475     83.021         101.176      85.248          21.991
+D1       113.128      92.807    83.348     78.783          96.613      81.065          24.039
+G1       114.474      93.899    84.020     79.549          97.821      81.784          23.185
+
+August holdout. P/R bias = 100 x (sum forecast / sum truth - 1).
+Daily bias is the mean signed daily relative error reported by src.metrics.
+        aug_lin  aug_exp  aug_pow2  aug_P_bias_pct  aug_R_bias_pct  aug_P_daily_bias_pct  aug_R_daily_bias_pct
+label                                                                                                         
+M7      163.834  130.907   127.490         -11.445          -0.365                -9.674                 3.591
+w35_c1  165.093  129.681   126.450          -9.223           0.252                -7.846                 4.324
+w35_e1  162.479  127.379   123.377          -9.937           1.699                -8.245                 5.888
+w35_d1  159.519  126.038   122.467         -10.616           0.202                -8.797                 3.827
+w25_g1  152.868  119.004   115.651         -13.116          -0.879               -11.417                 2.898
+C1      149.417  115.788   112.019          -7.163           5.528                -5.031                10.081
+E1      152.979  119.992   116.666          -6.381           6.083                -4.254                10.708
+D1      144.956  109.879   105.582          -1.660           5.498                 0.325                 9.808
+G1      144.157  110.027   106.471          -2.035           6.443                 0.017                11.030
+
+September daily mean forecasts. wd = Chinese effective workday, we = ordinary weekend,
+Fri = ordinary working Friday, wdR_10+ = effective workday redemption with DOM >= 10.
+        sep_P_day  sep_R_day  sep_wdP  sep_wdR  sep_wdR_10+  sep_weP  sep_weR  sep_FriP
+label                                                                                  
+M7        244.161    290.324  275.014  334.967      347.022  163.372  173.886   222.378
+w35_c1    248.740    296.372  280.118  341.269      351.841  161.503  178.939   224.497
+w35_e1    245.904    303.891  275.929  353.172      366.879  164.202  173.302   222.296
+w35_d1    239.024    292.329  268.234  336.520      349.124  162.149  178.531   224.353
+w25_g1    251.571    293.759  285.559  340.854      350.362  169.628  174.049   239.090
+C1        256.629    254.529  285.407  282.631      279.788  185.570  185.886   250.640
+E1        257.170    253.158  286.230  281.238      280.512  186.965  186.649   250.135
+D1        252.969    251.460  282.356  277.938      280.764  180.145  188.568   260.555
+G1        250.222    253.553  278.946  279.746      278.899  181.128  189.497   264.200
+August actual comparators  P_day=255.53  R_day=250.67  wdP=287.01  wdR=279.96  wdR_10+=282.29  weP=189.42  weR=189.14  FriP=273.44
+
+Mid-Autumn holiday (Sep 6-8) mean and individual day forecasts
+        sep_mid_autumn_P  sep_mid_autumn_R  sep_day06_P  sep_day06_R  sep_day07_P  sep_day07_R  sep_day08_P  sep_day08_R
+label                                                                                                                   
+M7               152.555           157.003      151.960      148.127      147.591      156.100      158.113      166.781
+w35_c1           164.028           162.849      163.184      161.184      155.794      159.144      173.105      168.217
+w35_e1           161.894           160.146      153.537      142.454      153.818      155.996      178.328      181.987
+w35_d1           152.939           157.925      148.968      150.235      146.715      156.657      163.135      166.883
+w25_g1           138.901           147.913      136.938      136.955      136.386      126.684      143.379      180.101
+C1               164.028           162.849      163.184      161.184      155.794      159.144      173.105      168.217
+E1               161.073           158.089      164.000      167.086      169.143      161.240      150.077      145.942
+D1               158.833           162.105      150.395      161.908      161.960      160.852      164.145      163.557
+G1               154.739           168.228      145.377      170.436      157.434      167.220      161.407      167.028
+
+Sep 28 makeup Sunday and Sep 29-30 pre-National Day forecasts
+        sep_day28_P  sep_day28_R  sep_day29_P  sep_day29_R  sep_day30_P  sep_day30_R
+label                                                                               
+M7          209.209      308.205      326.391      415.844      218.828      292.528
+w35_c1      209.843      288.144      336.257      435.287      205.977      294.948
+w35_e1      206.350      325.023      332.380      435.178      212.903      269.707
+w35_d1      197.698      328.044      287.937      396.321      190.534      228.481
+w25_g1      212.609      356.700      454.190      361.952      149.507      248.879
+C1          245.270      266.994      335.832      362.654      210.983      248.377
+E1          242.225      254.918      327.202      339.469      271.821      308.358
+D1          255.283      270.530      311.415      344.998      261.825      281.389
+G1          257.196      252.760      309.121      327.658      280.977      268.580
+
+Observed CV5 rare-day precision (linear proxy, pooled slice counts)
+        cv5_statutory_holiday_n  cv5_statutory_holiday_lin  cv5_pre_holiday_workday_n  cv5_pre_holiday_workday_lin
+label                                                                                                             
+M7                            9                    169.255                          3                      190.172
+w35_c1                        9                    191.969                          3                      197.101
+w35_e1                        9                    168.087                          3                      187.331
+w35_d1                        9                    160.719                          3                      170.396
+w25_g1                        9                    104.418                          3                      139.127
+C1                            9                    191.969                          3                      197.101
+E1                            9                    153.206                          3                       78.573
+D1                            9                    152.800                          3                       93.528
+G1                            9                    133.039                          3                       80.126
+
+Inner selection and causal checks
+Each candidate is scored on three disjoint 30-day blocks ending by its outer cutoff.
+C1 and E1 fit recent-weighted symmetric Huber calendar contrasts on raw target logs.
+Their new level paths use mean(actual / exp(fitted_log)) by effective work/off day and target.
+C1 retains the original unmodified C2 point forecast on statutory holidays and pre-holiday days.
+That sparse specialist retains its historical innovation cleaning. A shrinkage adjustment on
+pre-long-holiday days uses only prior departures. No rare-day multiplier is applied to regular days.
+The explicit future feature list omits calendar quarter and month identity for all four models.
+The direct network handles horizon 31 using the same horizon basis. Seven deterministic seeds.
+The tree engine mean uses LightGBM, CatBoost and XGBoost. The chronological label purge also
+covers overlapping training blocks. Per-origin scores and C1/E1 smearing factors are in each
+experiment's inner_selection.json. Frozen tree/sequence regime inputs include recent_consume_share, active_users_growth_30d, p_turn_recent, r_turn_recent, yield_drop_30d, shibor_1m_excess.
+D1 September  macro selected=False, deployed=False.
+The stress feature pair qualifies on inner steep score with a calm-origin guard against
+positive mean redemption uplift overall or on effective workdays from DOM 10.
+D1 in August gained +0.000 inner points over the best nonmacro candidate. Deployed macro uplift over the matched ablation was R_day +0.000%, wdR_10+ +0.000%.
+D1 in September gained +0.000 inner points over the best nonmacro candidate. Deployed macro uplift over the matched ablation was R_day +0.000%, wdR_10+ +0.000%.
+Tree update active on 7/14 distinct cutoff/horizon pairs.
+Active updates gained 0.320 to 8.605 inner steep points over the anchor.
+September alpha=0.000. The inner anchor scored 87.435 and the selected path scored 87.435.
+Undamped tree update correlations with inner anchor log error were +0.140 for purchase and -0.313 for redemption.
+The September D1 file contains the arithmetic anchor. The inner steep score rejected the update.
+G1 September  macro selected=True, deployed=False.
+The stress feature pair qualifies on inner steep score with a calm-origin guard against
+positive mean redemption uplift overall or on effective workdays from DOM 10.
+G1 in August gained +0.042 inner points over the best nonmacro candidate. Deployed macro uplift over the matched ablation was R_day +0.000%, wdR_10+ +0.000%.
+G1 in September gained +0.119 inner points over the best nonmacro candidate. Deployed macro uplift over the matched ablation was R_day +0.000%, wdR_10+ +0.000%.
+September validation-selected epoch 2 for the full-history refit.
+
+Post-cutoff perturbation replay in unrounded fen, including previously missing observations.
+The CV and exposed columns measure fresh canonical and raw-panel calls, respectively.
+                         model      fold     cutoff  forecast_days  perturbed_days  perturbed_columns  cv_max_abs_diff_fen  exposed_max_abs_diff_fen  max_abs_diff_fen
+ r2_c1_sarimax_unbiased_noqend   m201407 2014-06-30             31              92                 62                  0.0                       0.0               0.0
+ r2_c1_sarimax_unbiased_noqend r20140615 2014-06-15             30             107                 62                  0.0                       0.0               0.0
+r2_e1_spline_gam_convex_noqend   m201407 2014-06-30             31              92                 62                  0.0                       0.0               0.0
+r2_e1_spline_gam_convex_noqend r20140615 2014-06-15             30             107                 62                  0.0                       0.0               0.0
+ r2_d1_gbdt_convex_resid_blend   m201407 2014-06-30             31              92                 62                  0.0                       0.0               0.0
+ r2_d1_gbdt_convex_resid_blend r20140615 2014-06-15             30             107                 62                  0.0                       0.0               0.0
+   r2_g1_seq_direct_convex_net   m201407 2014-06-30             31              92                 62                  0.0                       0.0               0.0
+   r2_g1_seq_direct_convex_net r20140615 2014-06-15             30             107                 62                  0.0                       0.0               0.0
+
+.venv\Scripts\python.exe -m src.run_r2_ts_gbdt_neural

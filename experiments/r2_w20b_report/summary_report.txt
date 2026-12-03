@@ -1,0 +1,169 @@
+Tianchi 231573 | Round 2B | local fixed-origin validation
+
+Model IDs
+B1 = r2_b1_comp_retail_vs_transfer
+F1 = r2_f1_tier_unbiased_noqend
+F2 = r2_f2_city_unbiased_noqend
+F3 = r2_f3_user_activity_retail_mix
+M7 = final_master_ensemble
+W35 tier = w35_f2_tier_prelong_champ
+W35 city = w35_f1_city_prelong_champ
+W35 comp = w35_b1_comp_segqend_500k
+
+All suite scores are equal fold means. CV4 includes Apr, May, Jul and Aug. CV10 counts each origin separately and overlaps CV5. All proxy curves and 45/55 wMAPE use src.metrics. Composite includes the cosine curve. The model design used these validation diagnostics during development. September has no observed targets.
+
+F1 leads Round 2B on non-June CV4 linear (160.10, M7 171.70). Its August purchase volume bias was -0.43% overall and -1.40% on weekends. August redemption was +7.26% and Friday purchase was -11.71%.
+
+CV4
+             lin   pow15     exp    pow2  composite  wmape_pct
+model                                                         
+B1       156.090 129.452 116.087 110.548    134.587     15.550
+F1       160.098 133.337 119.388 114.101    138.613     15.061
+F2       158.063 131.086 117.315 111.865    136.369     15.321
+F3       130.256 105.893  94.754  89.198    110.415     19.206
+M7       171.705 146.467 132.850 128.185    151.574     13.519
+W35 tier 171.069 145.837 132.338 127.608    150.891     13.597
+W35 city 168.300 143.574 129.539 125.305    148.697     13.937
+W35 comp 163.642 137.107 122.512 117.658    142.503     14.437
+
+CV5
+             lin   pow15     exp    pow2  composite  wmape_pct
+model                                                         
+B1       149.904 123.889 110.833 105.407    128.911     16.448
+F1       153.000 126.909 113.336 108.131    132.037     16.069
+F2       151.111 124.825 111.494 106.124    129.956     16.258
+F3       129.350 104.924  93.696  88.151    109.476     19.260
+M7       166.265 140.636 127.145 122.178    145.721     14.305
+W35 tier 164.134 138.803 125.902 120.787    143.733     14.561
+W35 city 161.698 136.682 123.114 118.498    141.732     14.829
+W35 comp 159.346 132.711 118.379 113.329    138.049     15.068
+
+CV10
+             lin   pow15     exp    pow2  composite  wmape_pct
+model                                                         
+B1       138.466 113.852 102.057  96.698    118.538     18.045
+F1       139.453 114.921 102.867  97.683    119.651     18.054
+F2       136.778 112.287 100.484  95.237    116.988     18.367
+F3       126.528 102.398  91.331  85.842    106.898     19.855
+M7       162.242 137.087 123.802 118.969    142.092     15.041
+W35 tier 161.072 135.704 122.655 117.594    140.665     15.143
+W35 city 157.778 132.988 119.742 115.055    137.952     15.755
+W35 comp 157.705 132.566 119.218 114.406    137.579     15.492
+
+August holdout | bias = 100 * (sum(pred)/sum(actual) - 1), WE = Saturday/Sunday
+          aug_lin  aug_exp  aug_pow2  aug_P_bias_pct  aug_R_bias_pct  aug_weP_bias_pct  aug_friP_bias_pct
+model                                                                                                    
+B1        138.666  102.720    97.795           2.655           9.539             1.000            -10.280
+F1        149.017  111.899   107.382          -0.433           7.258            -1.396            -11.711
+F2        138.587  102.220    97.156           2.700           9.905             1.163            -10.286
+F3        142.443  107.781   103.207           2.925           6.872             1.265            -10.990
+M7        163.834  130.907   127.490         -11.445          -0.365           -14.983            -20.934
+W35 tier  165.738  132.058   128.515         -12.254          -1.425           -16.430            -20.721
+W35 city  171.148  137.910   134.500         -10.450          -1.850           -15.196            -17.782
+W35 comp  153.905  119.114   115.013         -12.469          -1.689           -15.023            -22.837
+
+comparison.csv also includes mean daily relative bias for both August targets.
+
+September | 10,000 CNY/day | wd = official workday, we = Sat/Sun (includes makeup), off = official day off, Fri = calendar Friday, 10+ = DOM >= 10
+           P_day   R_day     wdP     wdR  wdR_10+     weP     weR    offP    offR    FriP
+model                                                                                    
+B1       270.905 269.590 304.568 302.650  302.298 194.091 201.325 178.333 178.674 255.972
+F1       265.145 265.157 298.121 297.527  297.342 190.256 200.679 174.462 176.139 253.344
+F2       270.916 270.153 304.569 303.487  304.140 193.436 202.326 178.369 178.482 255.867
+F3       271.503 266.591 306.355 298.664  300.569 193.417 201.755 175.662 178.390 253.055
+M7       244.161 290.324 275.014 334.967  347.022 165.703 185.233 159.316 167.555 220.683
+W35 tier 251.020 276.988 283.581 318.627  326.231 169.403 180.105 161.478 162.480 230.513
+W35 city 249.320 278.808 281.436 321.352  330.744 166.982 175.989 160.999 161.812 224.629
+W35 comp 238.836 281.841 268.761 323.986  333.652 163.039 184.232 156.543 165.942 217.941
+
+September | 10,000 CNY/day | Mid-Autumn mean and individual days
+          mid_autumnP  mid_autumnR  sep06P  sep06R  sep07P  sep07R  sep08P  sep08R
+model                                                                             
+B1            149.963      141.909 150.959 143.638 154.746 145.005 144.184 137.083
+F1            147.246      141.967 149.544 146.065 152.024 149.031 140.170 130.806
+F2            150.220      143.061 151.680 146.391 154.487 151.773 144.492 131.019
+F3            144.234      143.372 146.713 145.854 149.715 148.319 136.274 135.942
+M7            152.555      157.003 151.960 148.127 147.591 156.100 158.113 166.781
+W35 tier      150.664      147.955 154.938 147.212 148.520 156.153 148.532 140.499
+W35 city      156.679      153.735 153.570 150.199 149.053 153.132 167.415 157.874
+W35 comp      148.037      148.201 149.533 141.566 146.774 142.052 147.804 160.985
+
+September | 10,000 CNY/day | makeup Sunday and the two days before National Day
+          sep28P  sep28R  sep29P  sep29R  sep30P  sep30R
+model                                                   
+B1       270.249 318.292 383.624 362.905 269.904 293.274
+F1       266.524 327.128 376.074 357.076 263.190 286.969
+F2       265.031 321.770 389.007 368.310 267.771 293.025
+F3       278.314 322.856 411.566 360.007 269.336 297.433
+M7       209.209 308.205 326.391 415.844 218.828 292.528
+W35 tier 211.926 281.503 334.165 393.550 218.134 252.385
+W35 city 215.280 271.290 347.638 426.414 213.929 294.053
+W35 comp 199.764 307.307 289.411 381.919 193.198 233.403
+
+B1 share and F3 active-user audit | MAPE in percent | first 30 days for active_30d
+                   days  max_ledger_error_fen  share_mape_pct  active_30d_mape_pct  active_full_mape_pct
+suite fold                                                                                              
+cv5   m201404        30                     0           1.263                0.985                 0.985
+      m201405        31                     0           1.435                0.274                 0.274
+      m201406        30                     0           5.194                0.346                 0.346
+      m201407        31                     0           1.455                0.273                 0.272
+      m201408        31                     0           2.099                0.466                 0.493
+cv10  r20140315      30                     0           4.907                0.483                 0.483
+      r20140331      30                     0           1.263                0.985                 0.985
+      r20140415      30                     0           1.530                1.086                 1.086
+      r20140430      30                     0           1.384                0.274                 0.274
+      r20140515      30                     0           1.580                0.169                 0.169
+      r20140531      30                     0           5.194                0.346                 0.346
+      r20140615      30                     0          16.959                0.234                 0.234
+      r20140630      30                     0           1.487                0.273                 0.273
+      r20140715      30                     0           4.092                0.149                 0.149
+      r20140801      30                     0           1.878                0.534                 0.534
+test  test_201409    30                     0             NaN                  NaN                   NaN
+cv5   pooled        153                     0           2.277                0.469                 0.471
+cv10  pooled        300                     0           4.027                0.453                 0.453
+
+Component means | 10,000 CNY/day
+                   August actual  September B1
+purchase_bal_amt          90.860        95.666
+purchase_bank_amt        162.450       173.021
+consume_amt               67.058        75.347
+tftobal_amt               30.618        31.577
+tftocard_amt             152.988       162.666
+
+August observed retail composition | daily means in 10,000 CNY and volume share in percent
+         consume_amt  tftocard_amt  total_redeem_amt  retail_share_pct
+Friday        75.580       144.428           250.762            30.140
+Mon-Thu       71.097       185.785           289.085            24.594
+Sat/Sun       56.336       104.793           189.145            29.784
+
+Active users | August mean 12352.4, August 31 12614, September forecast mean 12845.7, September 30 13031.6.
+
+Purchase repricing ablation | enabled minus disabled, equal fold means
+                                      delta_lin  delta_composite
+model                          suite                            
+r2_b1_comp_retail_vs_transfer  cv10      34.921           30.859
+                               cv5       35.244           30.675
+r2_f1_tier_unbiased_noqend     cv10      31.173           27.746
+                               cv5       32.507           28.132
+r2_f2_city_unbiased_noqend     cv10      36.110           32.204
+                               cv5       39.384           34.693
+r2_f3_user_activity_retail_mix cv10      21.065           18.427
+                               cv5       21.480           18.103
+
+Calm-cutoff ablation | absolute maximum daily P/R change in fen
+fold                            m201408  test_201409
+model                                               
+r2_b1_comp_retail_vs_transfer     0.000        0.000
+r2_f1_tier_unbiased_noqend        0.000        0.000
+r2_f2_city_unbiased_noqend        0.000        0.000
+r2_f3_user_activity_retail_mix    0.000        0.000
+
+B1 projects retail per active user, wallet transfers at their recent level and card transfers with 500k CNY capping. Purchase channels each use a 200k CNY cap. Capped predictions recover the ratio of arithmetic raw/capped sums by day type. B1 reconciles noisy card withdrawals to damped balance growth before simulating the confirmation queue, yield credit and closing stock in integer fen. The credit amount is estimated at portfolio level with weekday confirmation factors.
+
+F1 groups historical users by opening balances (zero, up to 5k, up to 50k, and above 50k CNY). F2 uses seven static city IDs of users observed in the prefix. Each estimates and restores capped flow per member separately and projects cohort membership. Both sum cohorts and constrain redemption with the portfolio balance trend. F3 forecasts purchase, retail and transfer per active user independently; transfer uses the cutoff account size. All four fit DOW with a 52-day half-life. DOM and payday use April-onward evidence, with ridge shrinkage. Special-day analogues are normalized against local levels and sparse pre-long-holiday adjustments are shrunk and bounded.
+
+Only the purchase side adapts to sustained fund-yield changes. The strength depends on the trailing 28-day log change in the 7-day rate, with a 2% relative deadband. B1 yield inputs also drive the interest ledger. The family has no calendar quarter premium or SHIBOR redemption uplift.
+
+Largest CV10 share error: r20140615, 16.96% MAPE. Exact accounting checks the simulated cash ledger; forecast principal and yield still carry error.
+
+Replay | 8 model/origin comparisons, max 0.00 fen. Fresh date-filtered raw scanners read temporary poisoned CSV copies. Every observed panel column and all 17 non-date raw fields (including user_id and null categories) changed after each origin. Canonical split, direct over-wide input, flipped quarter flag and saved OOF were checked. Ledger identities include both target sums, opening/closing continuity, pending purchases, eligible principal and rounded interest. See the accompanying CSVs for daily paths and fold evidence.

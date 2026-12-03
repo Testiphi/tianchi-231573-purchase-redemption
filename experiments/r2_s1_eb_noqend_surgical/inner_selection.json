@@ -1,0 +1,3370 @@
+{
+  "m201404": {
+    "cutoff": "2014-03-31",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ]
+    ],
+    "pure": 48.76879200902145,
+    "selected": 48.76879200902145,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 48.76879200902145,
+        "score": 48.94943670187624,
+        "fold_scores": [
+          48.94943670187624
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 48.76879200902145,
+        "score": 49.8008917919163,
+        "fold_scores": [
+          49.8008917919163
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 48.76879200902145,
+        "score": 44.6985109864788,
+        "fold_scores": [
+          44.6985109864788
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 48.76879200902145,
+        "score": 48.986067480268,
+        "fold_scores": [
+          48.986067480268
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 48.76879200902145,
+        "score": 48.142698389695084,
+        "fold_scores": [
+          48.142698389695084
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 48.76879200902145,
+        "score": 47.48386241159944,
+        "fold_scores": [
+          47.48386241159944
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 48.76879200902145,
+        "score": 49.11868082446885,
+        "fold_scores": [
+          49.11868082446885
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 48.76879200902145,
+        "score": 51.473294527218044,
+        "fold_scores": [
+          51.473294527218044
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "m201405": {
+    "cutoff": "2014-04-30",
+    "policy": {
+      "full_month": true,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ],
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ]
+    ],
+    "pure": 88.0396760521273,
+    "selected": 88.54423728816747,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 88.0396760521273,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": true
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 88.54423728816747,
+        "score": 87.88729245634406,
+        "fold_scores": [
+          48.94943670187624,
+          126.82514821081186
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 88.54423728816747,
+        "score": 87.67599773966185,
+        "fold_scores": [
+          49.8008917919163,
+          125.55110368740742
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 88.54423728816747,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 88.54423728816747,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 88.54423728816747,
+        "score": 84.52739959700246,
+        "fold_scores": [
+          44.6985109864788,
+          124.35628820752612
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 88.54423728816747,
+        "score": 88.59710747262609,
+        "fold_scores": [
+          48.986067480268,
+          128.2081474649842
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 88.54423728816747,
+        "score": 87.70524687617913,
+        "fold_scores": [
+          48.142698389695084,
+          127.26779536266316
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 88.54423728816747,
+        "score": 86.14498228453631,
+        "fold_scores": [
+          47.48386241159944,
+          124.80610215747319
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 88.54423728816747,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 88.54423728816747,
+        "score": 88.32636890009246,
+        "fold_scores": [
+          49.11868082446885,
+          127.53405697571606
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 88.54423728816747,
+        "score": 88.94977796497733,
+        "fold_scores": [
+          51.473294527218044,
+          126.4262614027366
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 88.54423728816747,
+        "score": 88.36565381525713,
+        "fold_scores": [
+          48.76879200902145,
+          127.96251562149283
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 88.54423728816747,
+        "score": 87.19076713295314,
+        "fold_scores": [
+          48.76879200902145,
+          125.61274225688484
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "m201406": {
+    "cutoff": "2014-05-31",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ],
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ],
+      [
+        "2014-04-30",
+        "2014-05-31"
+      ]
+    ],
+    "pure": 102.89912731026693,
+    "selected": 102.89912731026693,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 102.89912731026693,
+        "score": 102.6283781282837,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135,
+          130.79665980851618
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 102.89912731026693,
+        "score": 102.5844122278808,
+        "fold_scores": [
+          48.94943670187624,
+          125.81316901537866,
+          132.99063096638753
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 102.89912731026693,
+        "score": 102.26149211550478,
+        "fold_scores": [
+          49.8008917919163,
+          124.53247842050516,
+          132.45110613409287
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 102.89912731026693,
+        "score": 102.66286955451274,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.90925655928362
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 102.89912731026693,
+        "score": 102.3646164487014,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.0144972418496
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 102.89912731026693,
+        "score": 99.95421848861763,
+        "fold_scores": [
+          44.6985109864788,
+          127.03021266576017,
+          128.13393181361386
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 102.89912731026693,
+        "score": 102.89857836793374,
+        "fold_scores": [
+          48.986067480268,
+          127.08480145988449,
+          132.6248661636487
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 102.89912731026693,
+        "score": 102.7916130775554,
+        "fold_scores": [
+          48.142698389695084,
+          127.67556193450741,
+          132.55657890846368
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 102.89912731026693,
+        "score": 102.33427796403565,
+        "fold_scores": [
+          47.48386241159944,
+          128.03147423558687,
+          131.48749724492063
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 102.89912731026693,
+        "score": 102.89912731026693,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          132.61802982654618
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 102.89912731026693,
+        "score": 102.86636242550593,
+        "fold_scores": [
+          49.11868082446885,
+          126.55401297960486,
+          132.92639347244403
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 102.89912731026693,
+        "score": 103.46290340033931,
+        "fold_scores": [
+          51.473294527218044,
+          125.8144400952034,
+          133.1009755785965
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 102.89912731026693,
+        "score": 103.54552031793473,
+        "fold_scores": [
+          48.76879200902145,
+          126.9533931494125,
+          134.91437579537023
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 102.89912731026693,
+        "score": 102.06649173655198,
+        "fold_scores": [
+          48.76879200902145,
+          124.60361978480454,
+          132.8270634158299
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "m201407": {
+    "cutoff": "2014-06-30",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ],
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ],
+      [
+        "2014-04-30",
+        "2014-05-31"
+      ],
+      [
+        "2014-05-31",
+        "2014-06-30"
+      ]
+    ],
+    "pure": 98.78902790054414,
+    "selected": 98.78902790054414,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 98.78902790054414,
+        "score": 98.59817033978572,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135,
+          130.79665980851618,
+          86.50754697429181
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 98.78902790054414,
+        "score": 98.55859014169602,
+        "fold_scores": [
+          48.94943670187624,
+          125.81316901537866,
+          132.99063096638753,
+          86.48112388314169
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 98.78902790054414,
+        "score": 98.28984846689852,
+        "fold_scores": [
+          49.8008917919163,
+          124.53247842050516,
+          132.45110613409287,
+          86.37491752107971
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 98.78902790054414,
+        "score": 98.56366214184686,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.90925655928362,
+          86.2660399038492
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 98.78902790054414,
+        "score": 98.29868411182797,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.0144972418496,
+          86.10088710120765
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 98.78902790054414,
+        "score": 96.78736533948307,
+        "fold_scores": [
+          44.6985109864788,
+          127.03021266576017,
+          128.13393181361386,
+          87.2868058920794
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 98.78902790054414,
+        "score": 98.79254834441744,
+        "fold_scores": [
+          48.986067480268,
+          127.08480145988449,
+          132.6248661636487,
+          86.47445827386855
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 98.78902790054414,
+        "score": 98.70633738322395,
+        "fold_scores": [
+          48.142698389695084,
+          127.67556193450741,
+          132.55657890846368,
+          86.4505103002296
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 98.78902790054414,
+        "score": 98.3866329881345,
+        "fold_scores": [
+          47.48386241159944,
+          128.03147423558687,
+          131.48749724492063,
+          86.54369806043105
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 98.78902790054414,
+        "score": 98.78902790054414,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          132.61802982654618,
+          86.45872967137572
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 98.78902790054414,
+        "score": 98.7791390429259,
+        "fold_scores": [
+          49.11868082446885,
+          126.55401297960486,
+          132.92639347244403,
+          86.51746889518586
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 98.78902790054414,
+        "score": 99.29515492092874,
+        "fold_scores": [
+          51.473294527218044,
+          125.8144400952034,
+          133.1009755785965,
+          86.79190948269702
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 98.78902790054414,
+        "score": 99.27382265629498,
+        "fold_scores": [
+          48.76879200902145,
+          126.9533931494125,
+          134.91437579537023,
+          86.45872967137572
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 98.78902790054414,
+        "score": 98.16455122025792,
+        "fold_scores": [
+          48.76879200902145,
+          124.60361978480454,
+          132.8270634158299,
+          86.45872967137572
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "m201408": {
+    "cutoff": "2014-07-31",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ],
+      [
+        "2014-04-30",
+        "2014-05-31"
+      ],
+      [
+        "2014-05-31",
+        "2014-06-30"
+      ],
+      [
+        "2014-06-30",
+        "2014-07-31"
+      ]
+    ],
+    "pure": 117.0426229531666,
+    "selected": 117.0426229531666,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 117.0426229531666,
+        "score": 115.89451609098296,
+        "fold_scores": [
+          128.3196825673135,
+          130.79665980851618,
+          86.50754697429181,
+          117.95417501381037
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 117.0426229531666,
+        "score": 116.64087878790268,
+        "fold_scores": [
+          125.81316901537866,
+          132.99063096638753,
+          86.48112388314169,
+          121.2785912867028
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 117.0426229531666,
+        "score": 116.21900875499117,
+        "fold_scores": [
+          124.53247842050516,
+          132.45110613409287,
+          86.37491752107971,
+          121.5175329442869
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 117.0426229531666,
+        "score": 116.76912808095057,
+        "fold_scores": [
+          127.31056009523317,
+          131.90925655928362,
+          86.2660399038492,
+          121.59065576543631
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 117.0426229531666,
+        "score": 116.4623896559545,
+        "fold_scores": [
+          127.31056009523317,
+          131.0144972418496,
+          86.10088710120765,
+          121.42361418552757
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 117.0426229531666,
+        "score": 115.6619087679569,
+        "fold_scores": [
+          127.03021266576017,
+          128.13393181361386,
+          87.2868058920794,
+          120.1966847003741
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 117.0426229531666,
+        "score": 117.09344405287919,
+        "fold_scores": [
+          127.08480145988449,
+          132.6248661636487,
+          86.47445827386855,
+          122.18965031411504
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 117.0426229531666,
+        "score": 116.90764704579874,
+        "fold_scores": [
+          127.67556193450741,
+          132.55657890846368,
+          86.4505103002296,
+          120.94793703999426
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 117.0426229531666,
+        "score": 116.61263218502518,
+        "fold_scores": [
+          128.03147423558687,
+          131.48749724492063,
+          86.54369806043105,
+          120.38785919916214
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 117.0426229531666,
+        "score": 117.0426229531666,
+        "fold_scores": [
+          127.31056009523317,
+          132.61802982654618,
+          86.45872967137572,
+          121.78317221951129
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 117.0426229531666,
+        "score": 117.83409598230969,
+        "fold_scores": [
+          126.55401297960486,
+          132.92639347244403,
+          86.51746889518586,
+          125.33850858200398
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 117.0426229531666,
+        "score": 117.89082264483262,
+        "fold_scores": [
+          125.8144400952034,
+          133.1009755785965,
+          86.79190948269702,
+          125.85596542283362
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 117.0426229531666,
+        "score": 117.52741770891744,
+        "fold_scores": [
+          126.9533931494125,
+          134.91437579537023,
+          86.45872967137572,
+          121.78317221951129
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 117.0426229531666,
+        "score": 116.41814627288038,
+        "fold_scores": [
+          124.60361978480454,
+          132.8270634158299,
+          86.45872967137572,
+          121.78317221951129
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "r20140315": {
+    "cutoff": "2014-03-15",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [],
+    "pure": null,
+    "selected": null,
+    "stages": []
+  },
+  "r20140331": {
+    "cutoff": "2014-03-31",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ]
+    ],
+    "pure": 48.76879200902145,
+    "selected": 48.76879200902145,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 48.76879200902145,
+        "score": 48.94943670187624,
+        "fold_scores": [
+          48.94943670187624
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 48.76879200902145,
+        "score": 49.8008917919163,
+        "fold_scores": [
+          49.8008917919163
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 48.76879200902145,
+        "score": 44.6985109864788,
+        "fold_scores": [
+          44.6985109864788
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 48.76879200902145,
+        "score": 48.986067480268,
+        "fold_scores": [
+          48.986067480268
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 48.76879200902145,
+        "score": 48.142698389695084,
+        "fold_scores": [
+          48.142698389695084
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 48.76879200902145,
+        "score": 47.48386241159944,
+        "fold_scores": [
+          47.48386241159944
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 48.76879200902145,
+        "score": 49.11868082446885,
+        "fold_scores": [
+          49.11868082446885
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 48.76879200902145,
+        "score": 51.473294527218044,
+        "fold_scores": [
+          51.473294527218044
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "r20140415": {
+    "cutoff": "2014-04-15",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ]
+    ],
+    "pure": 48.76879200902145,
+    "selected": 48.76879200902145,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 48.76879200902145,
+        "score": 48.94943670187624,
+        "fold_scores": [
+          48.94943670187624
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 48.76879200902145,
+        "score": 49.8008917919163,
+        "fold_scores": [
+          49.8008917919163
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 48.76879200902145,
+        "score": 44.6985109864788,
+        "fold_scores": [
+          44.6985109864788
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 48.76879200902145,
+        "score": 48.986067480268,
+        "fold_scores": [
+          48.986067480268
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 48.76879200902145,
+        "score": 48.142698389695084,
+        "fold_scores": [
+          48.142698389695084
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 48.76879200902145,
+        "score": 47.48386241159944,
+        "fold_scores": [
+          47.48386241159944
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 48.76879200902145,
+        "score": 49.11868082446885,
+        "fold_scores": [
+          49.11868082446885
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 48.76879200902145,
+        "score": 51.473294527218044,
+        "fold_scores": [
+          51.473294527218044
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 48.76879200902145,
+        "score": 48.76879200902145,
+        "fold_scores": [
+          48.76879200902145
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "r20140430": {
+    "cutoff": "2014-04-30",
+    "policy": {
+      "full_month": true,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ],
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ]
+    ],
+    "pure": 88.0396760521273,
+    "selected": 88.54423728816747,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 88.0396760521273,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": true
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 88.54423728816747,
+        "score": 87.88729245634406,
+        "fold_scores": [
+          48.94943670187624,
+          126.82514821081186
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 88.54423728816747,
+        "score": 87.67599773966185,
+        "fold_scores": [
+          49.8008917919163,
+          125.55110368740742
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 88.54423728816747,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 88.54423728816747,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 88.54423728816747,
+        "score": 84.52739959700246,
+        "fold_scores": [
+          44.6985109864788,
+          124.35628820752612
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 88.54423728816747,
+        "score": 88.59710747262609,
+        "fold_scores": [
+          48.986067480268,
+          128.2081474649842
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 88.54423728816747,
+        "score": 87.70524687617913,
+        "fold_scores": [
+          48.142698389695084,
+          127.26779536266316
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 88.54423728816747,
+        "score": 86.14498228453631,
+        "fold_scores": [
+          47.48386241159944,
+          124.80610215747319
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 88.54423728816747,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 88.54423728816747,
+        "score": 88.32636890009246,
+        "fold_scores": [
+          49.11868082446885,
+          127.53405697571606
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 88.54423728816747,
+        "score": 88.94977796497733,
+        "fold_scores": [
+          51.473294527218044,
+          126.4262614027366
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 88.54423728816747,
+        "score": 88.36565381525713,
+        "fold_scores": [
+          48.76879200902145,
+          127.96251562149283
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 88.54423728816747,
+        "score": 87.19076713295314,
+        "fold_scores": [
+          48.76879200902145,
+          125.61274225688484
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "r20140515": {
+    "cutoff": "2014-05-15",
+    "policy": {
+      "full_month": true,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ],
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ]
+    ],
+    "pure": 88.0396760521273,
+    "selected": 88.54423728816747,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 88.0396760521273,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": true
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 88.54423728816747,
+        "score": 87.88729245634406,
+        "fold_scores": [
+          48.94943670187624,
+          126.82514821081186
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 88.54423728816747,
+        "score": 87.67599773966185,
+        "fold_scores": [
+          49.8008917919163,
+          125.55110368740742
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 88.54423728816747,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 88.54423728816747,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 88.54423728816747,
+        "score": 84.52739959700246,
+        "fold_scores": [
+          44.6985109864788,
+          124.35628820752612
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 88.54423728816747,
+        "score": 88.59710747262609,
+        "fold_scores": [
+          48.986067480268,
+          128.2081474649842
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 88.54423728816747,
+        "score": 87.70524687617913,
+        "fold_scores": [
+          48.142698389695084,
+          127.26779536266316
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 88.54423728816747,
+        "score": 86.14498228453631,
+        "fold_scores": [
+          47.48386241159944,
+          124.80610215747319
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 88.54423728816747,
+        "score": 88.54423728816747,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 88.54423728816747,
+        "score": 88.32636890009246,
+        "fold_scores": [
+          49.11868082446885,
+          127.53405697571606
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 88.54423728816747,
+        "score": 88.94977796497733,
+        "fold_scores": [
+          51.473294527218044,
+          126.4262614027366
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 88.54423728816747,
+        "score": 88.36565381525713,
+        "fold_scores": [
+          48.76879200902145,
+          127.96251562149283
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 88.54423728816747,
+        "score": 87.19076713295314,
+        "fold_scores": [
+          48.76879200902145,
+          125.61274225688484
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "r20140531": {
+    "cutoff": "2014-05-31",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ],
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ],
+      [
+        "2014-04-30",
+        "2014-05-31"
+      ]
+    ],
+    "pure": 102.89912731026693,
+    "selected": 102.89912731026693,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 102.89912731026693,
+        "score": 102.6283781282837,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135,
+          130.79665980851618
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 102.89912731026693,
+        "score": 102.5844122278808,
+        "fold_scores": [
+          48.94943670187624,
+          125.81316901537866,
+          132.99063096638753
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 102.89912731026693,
+        "score": 102.26149211550478,
+        "fold_scores": [
+          49.8008917919163,
+          124.53247842050516,
+          132.45110613409287
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 102.89912731026693,
+        "score": 102.66286955451274,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.90925655928362
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 102.89912731026693,
+        "score": 102.3646164487014,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.0144972418496
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 102.89912731026693,
+        "score": 99.95421848861763,
+        "fold_scores": [
+          44.6985109864788,
+          127.03021266576017,
+          128.13393181361386
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 102.89912731026693,
+        "score": 102.89857836793374,
+        "fold_scores": [
+          48.986067480268,
+          127.08480145988449,
+          132.6248661636487
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 102.89912731026693,
+        "score": 102.7916130775554,
+        "fold_scores": [
+          48.142698389695084,
+          127.67556193450741,
+          132.55657890846368
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 102.89912731026693,
+        "score": 102.33427796403565,
+        "fold_scores": [
+          47.48386241159944,
+          128.03147423558687,
+          131.48749724492063
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 102.89912731026693,
+        "score": 102.89912731026693,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          132.61802982654618
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 102.89912731026693,
+        "score": 102.86636242550593,
+        "fold_scores": [
+          49.11868082446885,
+          126.55401297960486,
+          132.92639347244403
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 102.89912731026693,
+        "score": 103.46290340033931,
+        "fold_scores": [
+          51.473294527218044,
+          125.8144400952034,
+          133.1009755785965
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 102.89912731026693,
+        "score": 103.54552031793473,
+        "fold_scores": [
+          48.76879200902145,
+          126.9533931494125,
+          134.91437579537023
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 102.89912731026693,
+        "score": 102.06649173655198,
+        "fold_scores": [
+          48.76879200902145,
+          124.60361978480454,
+          132.8270634158299
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "r20140615": {
+    "cutoff": "2014-06-15",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ],
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ],
+      [
+        "2014-04-30",
+        "2014-05-31"
+      ]
+    ],
+    "pure": 102.89912731026693,
+    "selected": 102.89912731026693,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 102.89912731026693,
+        "score": 102.6283781282837,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135,
+          130.79665980851618
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 102.89912731026693,
+        "score": 102.5844122278808,
+        "fold_scores": [
+          48.94943670187624,
+          125.81316901537866,
+          132.99063096638753
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 102.89912731026693,
+        "score": 102.26149211550478,
+        "fold_scores": [
+          49.8008917919163,
+          124.53247842050516,
+          132.45110613409287
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 102.89912731026693,
+        "score": 102.66286955451274,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.90925655928362
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 102.89912731026693,
+        "score": 102.3646164487014,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.0144972418496
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 102.89912731026693,
+        "score": 99.95421848861763,
+        "fold_scores": [
+          44.6985109864788,
+          127.03021266576017,
+          128.13393181361386
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 102.89912731026693,
+        "score": 102.89857836793374,
+        "fold_scores": [
+          48.986067480268,
+          127.08480145988449,
+          132.6248661636487
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 102.89912731026693,
+        "score": 102.7916130775554,
+        "fold_scores": [
+          48.142698389695084,
+          127.67556193450741,
+          132.55657890846368
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 102.89912731026693,
+        "score": 102.33427796403565,
+        "fold_scores": [
+          47.48386241159944,
+          128.03147423558687,
+          131.48749724492063
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 102.89912731026693,
+        "score": 102.89912731026693,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          132.61802982654618
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 102.89912731026693,
+        "score": 102.86636242550593,
+        "fold_scores": [
+          49.11868082446885,
+          126.55401297960486,
+          132.92639347244403
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 102.89912731026693,
+        "score": 103.46290340033931,
+        "fold_scores": [
+          51.473294527218044,
+          125.8144400952034,
+          133.1009755785965
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 102.89912731026693,
+        "score": 103.54552031793473,
+        "fold_scores": [
+          48.76879200902145,
+          126.9533931494125,
+          134.91437579537023
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 102.89912731026693,
+        "score": 102.06649173655198,
+        "fold_scores": [
+          48.76879200902145,
+          124.60361978480454,
+          132.8270634158299
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "r20140630": {
+    "cutoff": "2014-06-30",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ],
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ],
+      [
+        "2014-04-30",
+        "2014-05-31"
+      ],
+      [
+        "2014-05-31",
+        "2014-06-30"
+      ]
+    ],
+    "pure": 98.78902790054414,
+    "selected": 98.78902790054414,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 98.78902790054414,
+        "score": 98.59817033978572,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135,
+          130.79665980851618,
+          86.50754697429181
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 98.78902790054414,
+        "score": 98.55859014169602,
+        "fold_scores": [
+          48.94943670187624,
+          125.81316901537866,
+          132.99063096638753,
+          86.48112388314169
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 98.78902790054414,
+        "score": 98.28984846689852,
+        "fold_scores": [
+          49.8008917919163,
+          124.53247842050516,
+          132.45110613409287,
+          86.37491752107971
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 98.78902790054414,
+        "score": 98.56366214184686,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.90925655928362,
+          86.2660399038492
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 98.78902790054414,
+        "score": 98.29868411182797,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.0144972418496,
+          86.10088710120765
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 98.78902790054414,
+        "score": 96.78736533948307,
+        "fold_scores": [
+          44.6985109864788,
+          127.03021266576017,
+          128.13393181361386,
+          87.2868058920794
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 98.78902790054414,
+        "score": 98.79254834441744,
+        "fold_scores": [
+          48.986067480268,
+          127.08480145988449,
+          132.6248661636487,
+          86.47445827386855
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 98.78902790054414,
+        "score": 98.70633738322395,
+        "fold_scores": [
+          48.142698389695084,
+          127.67556193450741,
+          132.55657890846368,
+          86.4505103002296
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 98.78902790054414,
+        "score": 98.3866329881345,
+        "fold_scores": [
+          47.48386241159944,
+          128.03147423558687,
+          131.48749724492063,
+          86.54369806043105
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 98.78902790054414,
+        "score": 98.78902790054414,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          132.61802982654618,
+          86.45872967137572
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 98.78902790054414,
+        "score": 98.7791390429259,
+        "fold_scores": [
+          49.11868082446885,
+          126.55401297960486,
+          132.92639347244403,
+          86.51746889518586
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 98.78902790054414,
+        "score": 99.29515492092874,
+        "fold_scores": [
+          51.473294527218044,
+          125.8144400952034,
+          133.1009755785965,
+          86.79190948269702
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 98.78902790054414,
+        "score": 99.27382265629498,
+        "fold_scores": [
+          48.76879200902145,
+          126.9533931494125,
+          134.91437579537023,
+          86.45872967137572
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 98.78902790054414,
+        "score": 98.16455122025792,
+        "fold_scores": [
+          48.76879200902145,
+          124.60361978480454,
+          132.8270634158299,
+          86.45872967137572
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "r20140715": {
+    "cutoff": "2014-07-15",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-15",
+        "2014-03-31"
+      ],
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ],
+      [
+        "2014-04-30",
+        "2014-05-31"
+      ],
+      [
+        "2014-05-31",
+        "2014-06-30"
+      ]
+    ],
+    "pure": 98.78902790054414,
+    "selected": 98.78902790054414,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 98.78902790054414,
+        "score": 98.59817033978572,
+        "fold_scores": [
+          48.76879200902145,
+          128.3196825673135,
+          130.79665980851618,
+          86.50754697429181
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 98.78902790054414,
+        "score": 98.55859014169602,
+        "fold_scores": [
+          48.94943670187624,
+          125.81316901537866,
+          132.99063096638753,
+          86.48112388314169
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 98.78902790054414,
+        "score": 98.28984846689852,
+        "fold_scores": [
+          49.8008917919163,
+          124.53247842050516,
+          132.45110613409287,
+          86.37491752107971
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 98.78902790054414,
+        "score": 98.56366214184686,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.90925655928362,
+          86.2660399038492
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 98.78902790054414,
+        "score": 98.29868411182797,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          131.0144972418496,
+          86.10088710120765
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 98.78902790054414,
+        "score": 96.78736533948307,
+        "fold_scores": [
+          44.6985109864788,
+          127.03021266576017,
+          128.13393181361386,
+          87.2868058920794
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 98.78902790054414,
+        "score": 98.79254834441744,
+        "fold_scores": [
+          48.986067480268,
+          127.08480145988449,
+          132.6248661636487,
+          86.47445827386855
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 98.78902790054414,
+        "score": 98.70633738322395,
+        "fold_scores": [
+          48.142698389695084,
+          127.67556193450741,
+          132.55657890846368,
+          86.4505103002296
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 98.78902790054414,
+        "score": 98.3866329881345,
+        "fold_scores": [
+          47.48386241159944,
+          128.03147423558687,
+          131.48749724492063,
+          86.54369806043105
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 98.78902790054414,
+        "score": 98.78902790054414,
+        "fold_scores": [
+          48.76879200902145,
+          127.31056009523317,
+          132.61802982654618,
+          86.45872967137572
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 98.78902790054414,
+        "score": 98.7791390429259,
+        "fold_scores": [
+          49.11868082446885,
+          126.55401297960486,
+          132.92639347244403,
+          86.51746889518586
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 98.78902790054414,
+        "score": 99.29515492092874,
+        "fold_scores": [
+          51.473294527218044,
+          125.8144400952034,
+          133.1009755785965,
+          86.79190948269702
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 98.78902790054414,
+        "score": 99.27382265629498,
+        "fold_scores": [
+          48.76879200902145,
+          126.9533931494125,
+          134.91437579537023,
+          86.45872967137572
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 98.78902790054414,
+        "score": 98.16455122025792,
+        "fold_scores": [
+          48.76879200902145,
+          124.60361978480454,
+          132.8270634158299,
+          86.45872967137572
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "r20140801": {
+    "cutoff": "2014-08-01",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": null,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-03-31",
+        "2014-04-30"
+      ],
+      [
+        "2014-04-30",
+        "2014-05-31"
+      ],
+      [
+        "2014-05-31",
+        "2014-06-30"
+      ],
+      [
+        "2014-06-30",
+        "2014-07-31"
+      ]
+    ],
+    "pure": 117.0426229531666,
+    "selected": 117.0426229531666,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 117.0426229531666,
+        "score": 115.89451609098296,
+        "fold_scores": [
+          128.3196825673135,
+          130.79665980851618,
+          86.50754697429181,
+          117.95417501381037
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 117.0426229531666,
+        "score": 116.64087878790268,
+        "fold_scores": [
+          125.81316901537866,
+          132.99063096638753,
+          86.48112388314169,
+          121.2785912867028
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 117.0426229531666,
+        "score": 116.21900875499117,
+        "fold_scores": [
+          124.53247842050516,
+          132.45110613409287,
+          86.37491752107971,
+          121.5175329442869
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 117.0426229531666,
+        "score": 116.76912808095057,
+        "fold_scores": [
+          127.31056009523317,
+          131.90925655928362,
+          86.2660399038492,
+          121.59065576543631
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 117.0426229531666,
+        "score": 116.4623896559545,
+        "fold_scores": [
+          127.31056009523317,
+          131.0144972418496,
+          86.10088710120765,
+          121.42361418552757
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 117.0426229531666,
+        "score": 115.6619087679569,
+        "fold_scores": [
+          127.03021266576017,
+          128.13393181361386,
+          87.2868058920794,
+          120.1966847003741
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 117.0426229531666,
+        "score": 117.09344405287919,
+        "fold_scores": [
+          127.08480145988449,
+          132.6248661636487,
+          86.47445827386855,
+          122.18965031411504
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 117.0426229531666,
+        "score": 116.90764704579874,
+        "fold_scores": [
+          127.67556193450741,
+          132.55657890846368,
+          86.4505103002296,
+          120.94793703999426
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 117.0426229531666,
+        "score": 116.61263218502518,
+        "fold_scores": [
+          128.03147423558687,
+          131.48749724492063,
+          86.54369806043105,
+          120.38785919916214
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 117.0426229531666,
+        "score": 117.0426229531666,
+        "fold_scores": [
+          127.31056009523317,
+          132.61802982654618,
+          86.45872967137572,
+          121.78317221951129
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 117.0426229531666,
+        "score": 117.83409598230969,
+        "fold_scores": [
+          126.55401297960486,
+          132.92639347244403,
+          86.51746889518586,
+          125.33850858200398
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 117.0426229531666,
+        "score": 117.89082264483262,
+        "fold_scores": [
+          125.8144400952034,
+          133.1009755785965,
+          86.79190948269702,
+          125.85596542283362
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 117.0426229531666,
+        "score": 117.52741770891744,
+        "fold_scores": [
+          126.9533931494125,
+          134.91437579537023,
+          86.45872967137572,
+          121.78317221951129
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 117.0426229531666,
+        "score": 116.41814627288038,
+        "fold_scores": [
+          124.60361978480454,
+          132.8270634158299,
+          86.45872967137572,
+          121.78317221951129
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  },
+  "test_201409": {
+    "cutoff": "2014-08-31",
+    "policy": {
+      "full_month": false,
+      "dow_weight": 0.0,
+      "late_dom": 0.0,
+      "retail_floor": false,
+      "qp": null,
+      "qr": 0.52,
+      "alpha": null,
+      "departure": 0.0
+    },
+    "spans": [
+      [
+        "2014-04-30",
+        "2014-05-31"
+      ],
+      [
+        "2014-05-31",
+        "2014-06-30"
+      ],
+      [
+        "2014-06-30",
+        "2014-07-31"
+      ],
+      [
+        "2014-07-31",
+        "2014-08-31"
+      ]
+    ],
+    "pure": 117.07047860717933,
+    "selected": 118.6350275789357,
+    "stages": [
+      {
+        "stage": "full_month",
+        "value": true,
+        "base": 117.07047860717933,
+        "score": 115.72084934824912,
+        "fold_scores": [
+          130.79665980851618,
+          86.50754697429181,
+          117.95417501381037,
+          127.6250155963781
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.35,
+        "base": 117.07047860717933,
+        "score": 116.69743084006222,
+        "fold_scores": [
+          132.99063096638753,
+          86.48112388314169,
+          121.2785912867028,
+          126.03937722401692
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "dow_weight",
+        "value": 0.75,
+        "base": 117.07047860717933,
+        "score": 116.1320571505581,
+        "fold_scores": [
+          132.45110613409287,
+          86.37491752107971,
+          121.5175329442869,
+          124.18467200277291
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 0.5,
+        "base": 117.07047860717933,
+        "score": 116.80531198945035,
+        "fold_scores": [
+          131.90925655928362,
+          86.2660399038492,
+          121.59065576543631,
+          127.4552957292322
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "late_dom",
+        "value": 1.0,
+        "base": 117.07047860717933,
+        "score": 116.51044090418779,
+        "fold_scores": [
+          131.0144972418496,
+          86.10088710120765,
+          121.42361418552757,
+          127.50276508816634
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "retail_floor",
+        "value": true,
+        "base": 117.07047860717933,
+        "score": 114.83746683277657,
+        "fold_scores": [
+          128.13393181361386,
+          87.2868058920794,
+          120.1966847003741,
+          123.73244492503893
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.5,
+        "base": 117.07047860717933,
+        "score": 117.15246609933413,
+        "fold_scores": [
+          132.6248661636487,
+          86.47445827386855,
+          122.18965031411504,
+          127.32088964570428
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.54,
+        "base": 117.07047860717933,
+        "score": 116.7562627988168,
+        "fold_scores": [
+          132.55657890846368,
+          86.4505103002296,
+          120.94793703999426,
+          127.07002494657965
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qp",
+        "value": 0.58,
+        "base": 117.07047860717933,
+        "score": 116.00961474468771,
+        "fold_scores": [
+          131.48749724492063,
+          86.54369806043105,
+          120.38785919916214,
+          125.619404474237
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.45,
+        "base": 117.07047860717933,
+        "score": 117.07047860717933,
+        "fold_scores": [
+          132.61802982654618,
+          86.45872967137572,
+          121.78317221951129,
+          127.42198271128413
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.49,
+        "base": 117.07047860717933,
+        "score": 118.21890956025513,
+        "fold_scores": [
+          132.92639347244403,
+          86.51746889518586,
+          125.33850858200398,
+          128.09326729138658
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": false
+      },
+      {
+        "stage": "qr",
+        "value": 0.52,
+        "base": 117.07047860717933,
+        "score": 118.6350275789357,
+        "fold_scores": [
+          133.1009755785965,
+          86.79190948269702,
+          125.85596542283362,
+          128.79125983161572
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": null,
+        "accepted": true
+      },
+      {
+        "stage": "departure",
+        "value": 0.5,
+        "base": 118.6350275789357,
+        "score": 119.20911407114173,
+        "fold_scores": [
+          135.39732154742057,
+          86.79190948269702,
+          125.85596542283362,
+          128.79125983161572
+        ],
+        "winner": true,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      },
+      {
+        "stage": "departure",
+        "value": 1.0,
+        "base": 118.6350275789357,
+        "score": 118.68728597625665,
+        "fold_scores": [
+          133.31000916788022,
+          86.79190948269702,
+          125.85596542283362,
+          128.79125983161572
+        ],
+        "winner": false,
+        "winner_jan30_P_steep_gain": -145.63664547224514,
+        "accepted": false
+      }
+    ]
+  }
+}

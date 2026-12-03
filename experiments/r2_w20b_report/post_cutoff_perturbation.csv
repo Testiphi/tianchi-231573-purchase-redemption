@@ -1,0 +1,9 @@
+model,suite,fold,cutoff,raw_rows_changed,raw_fields_changed,panel_rows_changed,panel_fields_changed,max_purchase_diff_fen,max_redeem_diff_fen,max_abs_diff_fen,quarter_flag_flip_max_diff_fen,saved_oof_match
+r2_b1_comp_retail_vs_transfer,cv5,m201407,2014-06-30,751808,17,92,62,0.0,0.0,0.0,0.0,True
+r2_f1_tier_unbiased_noqend,cv5,m201407,2014-06-30,751808,17,92,62,0.0,0.0,0.0,0.0,True
+r2_f2_city_unbiased_noqend,cv5,m201407,2014-06-30,751808,17,92,62,0.0,0.0,0.0,0.0,True
+r2_f3_user_activity_retail_mix,cv5,m201407,2014-06-30,751808,17,92,62,0.0,0.0,0.0,0.0,True
+r2_b1_comp_retail_vs_transfer,cv10,r20140615,2014-06-15,925157,17,107,62,0.0,0.0,0.0,0.0,True
+r2_f1_tier_unbiased_noqend,cv10,r20140615,2014-06-15,925157,17,107,62,0.0,0.0,0.0,0.0,True
+r2_f2_city_unbiased_noqend,cv10,r20140615,2014-06-15,925157,17,107,62,0.0,0.0,0.0,0.0,True
+r2_f3_user_activity_retail_mix,cv10,r20140615,2014-06-15,925157,17,107,62,0.0,0.0,0.0,0.0,True

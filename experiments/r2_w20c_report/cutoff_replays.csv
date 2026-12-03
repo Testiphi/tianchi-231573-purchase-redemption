@@ -1,0 +1,9 @@
+model,fold,cutoff,forecast_days,perturbed_days,perturbed_columns,cv_max_abs_diff_fen,exposed_max_abs_diff_fen,max_abs_diff_fen
+r2_c1_sarimax_unbiased_noqend,m201407,2014-06-30,31,92,62,0.0,0.0,0.0
+r2_c1_sarimax_unbiased_noqend,r20140615,2014-06-15,30,107,62,0.0,0.0,0.0
+r2_e1_spline_gam_convex_noqend,m201407,2014-06-30,31,92,62,0.0,0.0,0.0
+r2_e1_spline_gam_convex_noqend,r20140615,2014-06-15,30,107,62,0.0,0.0,0.0
+r2_d1_gbdt_convex_resid_blend,m201407,2014-06-30,31,92,62,0.0,0.0,0.0
+r2_d1_gbdt_convex_resid_blend,r20140615,2014-06-15,30,107,62,0.0,0.0,0.0
+r2_g1_seq_direct_convex_net,m201407,2014-06-30,31,92,62,0.0,0.0,0.0
+r2_g1_seq_direct_convex_net,r20140615,2014-06-15,30,107,62,0.0,0.0,0.0

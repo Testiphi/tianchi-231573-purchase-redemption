@@ -1,0 +1,169 @@
+Tianchi 231573 | Round 2A W20A | fixed-origin backtests
+r2_a4_adaptive_pf_holiday leads Round 2A on non-June CV4 at 100.69 steep points. M7 scores 130.52 on the same folds.
+All four August monthly biases are within 1.73%. September workday redemption from day 10 ranges from 276.42 to 282.33 in 10,000 yuan/day.
+All 8 pairs reproduce the persisted forecast to 0.00 fen.
+
+All amounts below are 10,000 yuan/day (1,000,000 fen). Bias is percent of monthly true sum.
+Each suite equally weights folds. wMAPE is 45/55 target-weighted mean daily APE in percent.
+Steep = (exp + pow2)/2. Composite = canonical mean of lin, pow15, exp, pow2 and cos.
+The competition does not disclose the interior score curve. September results are forecasts.
+August and the requested September bands informed development. No untouched test score is available.
+Classic PF uses the March-start arithmetic weekday x DOM-base formula. Unseen DOMs at the first
+mid-March cutoff use the prefix mean. Partial final months count only elapsed DOM opportunities.
+The published full-month formula is generate_base in https://zg104.github.io/eda1.
+Online scores 115.6586 (M7) and 135.51 (Classic PF) are user-supplied historical references.
+Classic PF backtest values are from local reconstruction.
+A3 chooses the largest ridge penalty within one paired standard error on settled inner folds.
+The matched control fixes A3's selected half-life and ridge. Independent controls retune both.
+
+CV4 (Apr, May, Jul, Aug)
+                                 lin  pow15    exp   pow2  composite  steep  wmape_pct
+model                                                                                 
+r2_a1_unbiased_eb_noqend      138.71 114.08 101.84  96.74     118.86  99.29      18.26
+r2_a2_macro_yield_eb          139.54 114.56 102.36  97.07     119.36  99.71      18.08
+r2_a3_convex_metric_arith_glm 138.10 113.73 101.94  96.70     118.37  99.32      18.28
+r2_a4_adaptive_pf_holiday     139.38 115.28 103.12  98.25     120.00 100.69      18.44
+final_master_ensemble         171.70 146.47 132.85 128.18     151.57 130.52      13.52
+w35_a1_eb_half_fb_500k        168.97 143.40 129.71 124.86     148.50 127.28      13.88
+classic_pf_from_201403        110.29  90.43  81.27  76.78      94.15  79.02      29.86
+
+CV5
+                                 lin  pow15    exp   pow2  composite  steep  wmape_pct
+model                                                                                 
+r2_a1_unbiased_eb_noqend      136.68 112.89 100.97  96.09     117.53  98.53      18.50
+r2_a2_macro_yield_eb          137.17 113.13 101.21  96.21     117.78  98.71      18.41
+r2_a3_convex_metric_arith_glm 136.20 112.39 100.78  95.70     116.94  98.24      18.50
+r2_a4_adaptive_pf_holiday     137.46 114.15 102.45  97.67     118.68 100.06      18.62
+final_master_ensemble         166.26 140.64 127.14 122.18     145.72 124.66      14.31
+w35_a1_eb_half_fb_500k        164.20 138.30 124.66 119.60     143.41 122.13      14.60
+classic_pf_from_201403        110.60  90.69  81.64  77.07      94.39  79.35      28.79
+
+CV10
+                                 lin  pow15    exp   pow2  composite  steep  wmape_pct
+model                                                                                 
+r2_a1_unbiased_eb_noqend      132.60 108.24  96.46  91.21     112.90  93.83      19.13
+r2_a2_macro_yield_eb          133.38 108.78  96.91  91.63     113.50  94.27      19.02
+r2_a3_convex_metric_arith_glm 132.75 108.59  96.93  91.72     113.20  94.33      19.08
+r2_a4_adaptive_pf_holiday     134.16 110.54  98.95  93.97     115.10  96.46      19.26
+final_master_ensemble         162.24 137.09 123.80 118.97     142.09 121.39      15.04
+w35_a1_eb_half_fb_500k        159.72 134.70 121.56 116.72     139.67 119.14      15.43
+classic_pf_from_201403        109.71  89.62  80.68  75.99      93.33  78.34      28.15
+
+AUG
+                                 lin  pow15    exp   pow2  composite  steep  wmape_pct  P_bias_pct  R_bias_pct  P_mean_daily_relative_bias_pct  R_mean_daily_relative_bias_pct
+model                                                                                                                                                                         
+r2_a1_unbiased_eb_noqend      159.12 137.12 124.54 120.91     141.70 122.72      15.51       -0.58        1.32                            1.76                            5.40
+r2_a2_macro_yield_eb          158.70 136.01 123.13 119.33     140.75 121.23      15.43       -0.65       -0.05                            1.68                            4.02
+r2_a3_convex_metric_arith_glm 158.95 137.59 126.02 122.15     141.87 124.09      15.39       -0.61        1.18                            1.66                            5.17
+r2_a4_adaptive_pf_holiday     157.10 134.24 121.28 117.36     138.96 119.32      15.97       -1.54        1.73                            0.53                            5.95
+final_master_ensemble         163.83 142.87 130.91 127.49     147.27 129.20      15.00      -11.45       -0.37                           -9.67                            3.59
+w35_a1_eb_half_fb_500k        163.28 141.59 129.25 125.59     146.09 127.42      14.92      -10.02       -0.96                           -8.22                            2.64
+classic_pf_from_201403        126.23 104.86  94.86  90.17     108.90  92.52      21.16        8.61       11.42                           10.38                           15.68
+
+wd = official workday including makeup. wd10 = those workdays on DOM 10 through 30.
+we = normal weekends. off = all official non-workdays. Fri = ordinary working Fridays.
+all_fri includes the holiday eve. civil_weekend includes holiday weekends and the makeup Sunday.
+
+September daily means
+                               P_day  R_day    wdP    wdR  wdP_10+  wdR_10+    weP    weR   FriP   FriR
+model                                                                                                  
+r2_a1_unbiased_eb_noqend      256.07 251.53 286.22 280.24   280.50   282.31 182.25 184.95 247.53 252.92
+r2_a2_macro_yield_eb          256.03 246.31 286.17 274.41   280.45   276.42 182.22 181.09 247.49 247.65
+r2_a3_convex_metric_arith_glm 256.11 251.25 286.49 279.98   279.59   282.33 180.67 184.73 245.41 254.37
+r2_a4_adaptive_pf_holiday     257.32 253.34 287.99 282.78   283.02   281.73 180.21 185.24 249.97 245.76
+final_master_ensemble         244.16 290.32 275.01 334.97   264.54   347.02 163.37 173.89 222.38 314.81
+w35_a1_eb_half_fb_500k        242.75 296.09 272.32 343.37   262.15   357.26 165.70 171.69 221.08 323.50
+classic_pf_from_201403        281.49 278.22 306.30 304.52   293.25   310.19 188.39 196.83 238.71 271.05
+
+September daily means
+                               mid_autumn_P  mid_autumn_R  d06_P  d06_R  d07_P  d07_R  d08_P  d08_R  d09_P  d09_R
+model                                                                                                            
+r2_a1_unbiased_eb_noqend             158.01        152.01 158.59 152.03 157.52 151.50 157.91 152.50 295.80 308.84
+r2_a2_macro_yield_eb                 157.98        148.87 158.57 148.89 157.50 148.37 157.89 149.35 295.76 302.45
+r2_a3_convex_metric_arith_glm        159.09        151.42 159.67 151.44 158.60 150.91 158.99 151.91 295.67 309.38
+r2_a4_adaptive_pf_holiday            160.92        151.01 161.47 151.01 159.95 149.10 161.33 152.90 302.86 305.01
+final_master_ensemble                152.55        157.00 151.96 148.13 147.59 156.10 158.11 166.78 289.03 333.90
+w35_a1_eb_half_fb_500k               154.28        156.78 149.94 148.00 148.75 155.98 164.14 166.35 288.64 333.29
+classic_pf_from_201403               254.73        221.09 218.50 168.89 192.80 171.03 352.88 323.33 355.19 286.98
+
+September daily means
+                               d28_P  d28_R  d29_P  d29_R  d30_P  d30_R  off_P  off_R  civil_weekend_P  civil_weekend_R  all_fri_P  all_fri_R
+model                                                                                                                                        
+r2_a1_unbiased_eb_noqend      249.02 291.70 308.89 342.08 243.08 249.98 173.16 172.60           184.55           190.00     241.23     251.62
+r2_a2_macro_yield_eb          248.98 285.59 308.85 334.91 243.04 244.74 173.13 169.01           184.52           186.04     241.19     246.39
+r2_a3_convex_metric_arith_glm 249.05 291.84 321.69 348.81 242.79 250.08 172.58 172.24           183.83           189.73     239.38     252.84
+r2_a4_adaptive_pf_holiday     253.49 289.49 308.41 332.27 246.25 248.89 172.97 172.40           184.49           189.48     244.72     246.42
+final_master_ensemble         209.21 308.21 326.39 415.84 218.83 292.53 159.32 167.55           165.70           185.23     220.68     297.91
+w35_a1_eb_half_fb_500k        199.32 325.32 317.89 447.00 206.94 287.40 161.41 166.10           165.81           185.97     218.71     304.63
+classic_pf_from_201403        180.99 249.23 295.38 351.56 297.56 345.43 213.27 205.92           191.78           196.66     251.78     266.01
+
+Requested diagnostic bands (August uses the stricter 4% threshold for both sides)
+r2_a1_unbiased_eb_noqend | all bands met
+r2_a2_macro_yield_eb | sep_d30_R 244.74 vs [245, 290]
+r2_a3_convex_metric_arith_glm | all bands met
+r2_a4_adaptive_pf_holiday | all bands met
+
+GLM matched and independently tuned controls | positive deltas favor direct steep score
+                                           exp   pow2  A3_minus_control_exp  A3_minus_control_pow2  A3_minus_control_steep
+protocol                  control suite                                                                                   
+matched_A3_settings       l1      cv4   101.07  95.91                  0.87                   0.79                    0.83
+                                  cv5    99.87  94.84                  0.91                   0.87                    0.89
+                                  cv10   97.08  91.91                 -0.15                  -0.19                   -0.17
+                                  aug   121.93 117.71                  4.09                   4.44                    4.27
+independently_inner_tuned l1      cv4   101.28  96.10                  0.66                   0.59                    0.63
+                                  cv5   100.34  95.18                  0.44                   0.53                    0.49
+                                  cv10   96.91  91.65                  0.02                   0.07                    0.05
+                                  aug   121.93 117.71                  4.09                   4.44                    4.27
+matched_A3_settings       huber   cv4   101.55  96.35                  0.39                   0.35                    0.37
+                                  cv5   100.42  95.40                  0.36                   0.31                    0.33
+                                  cv10   97.10  91.87                 -0.16                  -0.15                   -0.16
+                                  aug   122.46 118.18                  3.56                   3.97                    3.77
+independently_inner_tuned huber   cv4   102.08  96.88                 -0.14                  -0.19                   -0.16
+                                  cv5   100.73  95.67                  0.05                   0.03                    0.04
+                                  cv10   96.72  91.46                  0.21                   0.26                    0.23
+                                  aug   122.87 118.58                  3.16                   3.57                    3.36
+Direct steep beats the control in 18/24 paired curve/suite/protocol cells.
+matched_A3_settings | steep-score shortfalls relative to controls = l1 on cv10 (-0.17), huber on cv10 (-0.16)
+independently_inner_tuned | steep-score shortfalls relative to controls = huber on cv4 (-0.16)
+
+Incremental macro-model steep score (includes origin-local momentum and half-life selection)
+model    r2_a1_unbiased_eb_noqend  r2_a2_macro_yield_eb  A2_minus_A1
+fold                                                                
+m201404                     58.82                 60.18         1.36
+m201405                    115.29                119.60         4.31
+m201406                     95.49                 94.68        -0.80
+m201407                    100.33                 97.85        -2.48
+m201408                    122.72                121.23        -1.50
+
+Macro inputs are percentage points, stress/shift are fractional multipliers
+            yield_drop_30d_pp  shibor_1m_excess_pp  redemption_stress_at_origin  users_momentum  consume_share_momentum  applied_purchase_shift
+2014-03-31               0.64                 0.53                         0.03            0.15                   -0.02                    0.00
+2014-04-30               0.32                 0.00                         0.02            0.09                    0.05                    0.00
+2014-05-31               0.36                 0.00                         0.02            0.06                   -0.01                    0.00
+2014-06-30               0.44                 0.91                         0.17            0.05                   -0.04                   -0.00
+2014-07-31               0.05                 0.39                         0.06            0.03                    0.03                   -0.00
+2014-03-15               0.72                 0.00                         0.01            0.23                   -0.05                    0.00
+2014-04-15               0.30                 0.00                         0.01            0.12                    0.06                    0.00
+2014-05-15               0.40                 0.00                         0.03            0.06                   -0.00                    0.00
+2014-06-15               0.13                 0.03                         0.01            0.05                    0.02                    0.00
+2014-07-15               0.56                 0.00                         0.01            0.04                    0.01                   -0.00
+2014-08-01               0.05                 0.30                         0.04            0.03                    0.03                   -0.00
+2014-08-31               0.03                 0.00                         0.00            0.04                    0.10                   -0.00
+August 31 yield drop 0.0250 pp, SHIBOR excess 0.0000 pp, origin redemption uplift 0.0635%.
+
+Post-cutoff perturbation replay | unrounded fen
+                                         observed_columns  poisoned_days  horizon_days  direct_max_abs_diff_fen  cv_max_abs_diff_fen  saved_max_abs_diff_fen
+model                         fold                                                                                                                          
+r2_a1_unbiased_eb_noqend      m201407                  62             92            31                     0.00                 0.00                    0.00
+r2_a2_macro_yield_eb          m201407                  62             92            31                     0.00                 0.00                    0.00
+r2_a3_convex_metric_arith_glm m201407                  62             92            31                     0.00                 0.00                    0.00
+r2_a4_adaptive_pf_holiday     m201407                  62             92            31                     0.00                 0.00                    0.00
+r2_a1_unbiased_eb_noqend      r20140615                62            107            30                     0.00                 0.00                    0.00
+r2_a2_macro_yield_eb          r20140615                62            107            30                     0.00                 0.00                    0.00
+r2_a3_convex_metric_arith_glm r20140615                62            107            30                     0.00                 0.00                    0.00
+r2_a4_adaptive_pf_holiday     r20140615                62            107            30                     0.00                 0.00                    0.00
+Poisoned panel columns = tBalance, yBalance, total_purchase_amt, direct_purchase_amt, purchase_bal_amt, purchase_bank_amt, total_redeem_amt, consume_amt, transfer_amt, tftobal_amt, tftocard_amt, share_amt, category1, category2, category3, category4, net_flow, active_users, nonzero_bal_users, purchase_users, redeem_users, consume_users, tftocard_users, new_users, new_users_purchase, new_users_redeem, top1_purchase, top5_purchase, top1_redeem, top5_redeem, purchase_cap_100k, purchase_cap_200k, purchase_cap_500k, redeem_cap_100k, redeem_cap_200k, redeem_cap_500k, tier0_bal, tier0_purchase, tier0_redeem, tier0_users, tier1_bal, tier1_purchase, tier1_redeem, tier1_users, tier2_bal, tier2_purchase, tier2_redeem, tier2_users, tier3_bal, tier3_purchase, tier3_redeem, tier3_users, mfd_daily_yield, mfd_7daily_yield, Interest_O_N, Interest_1_W, Interest_2_W, Interest_1_M, Interest_3_M, Interest_6_M, Interest_9_M, Interest_1_Y
+
+Maximum absolute central-difference gradient errors = {'steep': 6.112579192807388e-10, 'l1': 5.226755486753554e-11, 'huber': 2.9210529828294085e-11}
+Both signs of 0.30 and larger errors give exactly zero reward and slope.
+Per-origin tuning blocks, candidate scores and fitted elasticities are in fit_audit.json.
