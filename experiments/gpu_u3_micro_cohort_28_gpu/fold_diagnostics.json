@@ -1,0 +1,278 @@
+{
+  "2014-03-31": {
+    "cohorts": 28,
+    "cohort_days": 7672,
+    "training_cohort_days": 5880,
+    "first_target": "2013-08-04",
+    "last_target_end": "2014-03-01",
+    "calibration_origin": "2014-03-01",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      0.686098932588757,
+      0.9920581243457667
+    ],
+    "cutoff": "2014-03-31",
+    "raw_prefix_rows": 1105297,
+    "capped_30d_fen": [
+      10043336109.157717,
+      10562520927.828794
+    ],
+    "raw_30d_fen": [
+      10456143656.90208,
+      10635390585.954935
+    ]
+  },
+  "2014-04-30": {
+    "cohorts": 28,
+    "cohort_days": 8512,
+    "training_cohort_days": 6720,
+    "first_target": "2013-08-04",
+    "last_target_end": "2014-03-31",
+    "calibration_origin": "2014-03-31",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      0.7977611899315431,
+      0.7644333018564932
+    ],
+    "cutoff": "2014-04-30",
+    "raw_prefix_rows": 1410176,
+    "capped_30d_fen": [
+      7051827657.72186,
+      6186863461.075154
+    ],
+    "raw_30d_fen": [
+      7253118891.654358,
+      6221899219.078473
+    ]
+  },
+  "2014-05-31": {
+    "cohorts": 28,
+    "cohort_days": 9380,
+    "training_cohort_days": 7560,
+    "first_target": "2013-08-05",
+    "last_target_end": "2014-05-01",
+    "calibration_origin": "2014-05-01",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      1.2205133909580006,
+      1.2244069107840445
+    ],
+    "cutoff": "2014-05-31",
+    "raw_prefix_rows": 1746267,
+    "capped_30d_fen": [
+      6585487322.9959955,
+      7287557523.314516
+    ],
+    "raw_30d_fen": [
+      6687560187.463824,
+      7312391715.764311
+    ]
+  },
+  "2014-06-30": {
+    "cohorts": 28,
+    "cohort_days": 10220,
+    "training_cohort_days": 8400,
+    "first_target": "2013-08-05",
+    "last_target_end": "2014-05-31",
+    "calibration_origin": "2014-05-31",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      1.1342499168518558,
+      1.245142817884795
+    ],
+    "cutoff": "2014-06-30",
+    "raw_prefix_rows": 2088613,
+    "capped_30d_fen": [
+      7563684132.640921,
+      9279005992.924313
+    ],
+    "raw_30d_fen": [
+      7655751959.771547,
+      9301113089.92444
+    ]
+  },
+  "2014-07-31": {
+    "cohorts": 28,
+    "cohort_days": 11088,
+    "training_cohort_days": 9240,
+    "first_target": "2013-08-06",
+    "last_target_end": "2014-07-01",
+    "calibration_origin": "2014-07-01",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      1.041604084053257,
+      1.0419629757849709
+    ],
+    "cutoff": "2014-07-31",
+    "raw_prefix_rows": 2457498,
+    "capped_30d_fen": [
+      6257606513.753632,
+      7071822326.581638
+    ],
+    "raw_30d_fen": [
+      6337030627.27565,
+      7099508612.922402
+    ]
+  },
+  "2014-03-15": {
+    "cohorts": 28,
+    "cohort_days": 7224,
+    "training_cohort_days": 5040,
+    "first_target": "2013-08-18",
+    "last_target_end": "2014-02-13",
+    "calibration_origin": "2014-02-13",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      0.8066450939441575,
+      0.9798246644748001
+    ],
+    "cutoff": "2014-03-15",
+    "raw_prefix_rows": 954541,
+    "capped_30d_fen": [
+      13024357307.894867,
+      10116962927.95467
+    ],
+    "raw_30d_fen": [
+      13628739140.291628,
+      10174200808.090885
+    ]
+  },
+  "2014-04-15": {
+    "cohorts": 28,
+    "cohort_days": 8092,
+    "training_cohort_days": 5880,
+    "first_target": "2013-08-19",
+    "last_target_end": "2014-03-16",
+    "calibration_origin": "2014-03-16",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      0.7046811340554366,
+      0.8150762735084279
+    ],
+    "cutoff": "2014-04-15",
+    "raw_prefix_rows": 1254927,
+    "capped_30d_fen": [
+      7462625674.461004,
+      9210670930.955479
+    ],
+    "raw_30d_fen": [
+      7734879228.355802,
+      9281671212.835983
+    ]
+  },
+  "2014-05-15": {
+    "cohorts": 28,
+    "cohort_days": 8932,
+    "training_cohort_days": 6720,
+    "first_target": "2013-08-19",
+    "last_target_end": "2014-04-15",
+    "calibration_origin": "2014-04-15",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      1.0730348044616853,
+      0.9505301619671195
+    ],
+    "cutoff": "2014-05-15",
+    "raw_prefix_rows": 1570191,
+    "capped_30d_fen": [
+      6821170547.35527,
+      7022661270.820455
+    ],
+    "raw_30d_fen": [
+      6964673962.797519,
+      7055329153.853903
+    ]
+  },
+  "2014-06-15": {
+    "cohorts": 28,
+    "cohort_days": 9800,
+    "training_cohort_days": 7560,
+    "first_target": "2013-08-20",
+    "last_target_end": "2014-05-16",
+    "calibration_origin": "2014-05-16",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      1.0944786676525806,
+      1.0380697345146002
+    ],
+    "cutoff": "2014-06-15",
+    "raw_prefix_rows": 1915264,
+    "capped_30d_fen": [
+      7401562786.707871,
+      7898569650.828471
+    ],
+    "raw_30d_fen": [
+      7503544245.955979,
+      7916983805.11628
+    ]
+  },
+  "2014-07-15": {
+    "cohorts": 28,
+    "cohort_days": 10640,
+    "training_cohort_days": 8400,
+    "first_target": "2013-08-20",
+    "last_target_end": "2014-06-15",
+    "calibration_origin": "2014-06-15",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      1.0452783371257042,
+      1.2004113133386773
+    ],
+    "cutoff": "2014-07-15",
+    "raw_prefix_rows": 2265365,
+    "capped_30d_fen": [
+      6495992406.383801,
+      8519058036.689231
+    ],
+    "raw_30d_fen": [
+      6566229812.300082,
+      8528615088.137226
+    ]
+  },
+  "2014-08-01": {
+    "cohorts": 28,
+    "cohort_days": 11116,
+    "training_cohort_days": 9240,
+    "first_target": "2013-08-07",
+    "last_target_end": "2014-07-02",
+    "calibration_origin": "2014-07-02",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      1.0297118677662602,
+      1.064991709552242
+    ],
+    "cutoff": "2014-08-01",
+    "raw_prefix_rows": 2469609,
+    "capped_30d_fen": [
+      6215982336.814699,
+      7000593059.815641
+    ],
+    "raw_30d_fen": [
+      6296354132.024898,
+      7028000482.55033
+    ]
+  },
+  "2014-08-31": {
+    "cohorts": 28,
+    "cohort_days": 11956,
+    "training_cohort_days": 10080,
+    "first_target": "2013-08-07",
+    "last_target_end": "2014-08-01",
+    "calibration_origin": "2014-08-01",
+    "daily_cohort_sums_reconciled": true,
+    "log_to_level_correction": [
+      1.149335052147437,
+      1.0843469317327812
+    ],
+    "cutoff": "2014-08-31",
+    "raw_prefix_rows": 2840421,
+    "capped_30d_fen": [
+      7087656210.905325,
+      8526974810.861628
+    ],
+    "raw_30d_fen": [
+      7185109155.924266,
+      8560247554.293166
+    ]
+  }
+}

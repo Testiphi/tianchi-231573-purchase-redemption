@@ -1,0 +1,777 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU, 610.47, 8188 MiB",
+  "python": "E:\\hzz\\work\\\u5929\u6c60\u8d5b\u9898\\.venv\\Scripts\\python.exe",
+  "xgboost": "3.4.1",
+  "catboost": "1.2.10",
+  "total_seconds": 113.59954749996541,
+  "under_240_seconds": true,
+  "data_ready_seconds": 5.033221899997443,
+  "evaluation_seconds": {
+    "gpu_u1_user_horizon_xgb_cuda": 48.67647159995977,
+    "gpu_u2_user_horizon_cb_gpu": 30.638302099949215,
+    "gpu_u3_micro_cohort_28_gpu": 16.521584099973552
+  },
+  "gpu_fits": {
+    "gpu_u1_user_horizon_xgb_cuda": [
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 81494,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-03-31"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 80100,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-03-31"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 107278,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-04-30"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 105662,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-04-30"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 119310,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-05-31"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 117620,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-05-31"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 128214,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-06-30"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 126526,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-06-30"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 138104,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-07-31"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 136508,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-07-31"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 64026,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-03-15"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 62896,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-03-15"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 100190,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-04-15"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 98592,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-04-15"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 113002,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-05-15"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 111272,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-05-15"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 124058,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-06-15"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 122320,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-06-15"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 134480,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-07-15"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 132880,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-07-15"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 138104,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-08-01"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 136508,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-08-01"
+      },
+      {
+        "fit": "xgb_user_0",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 145878,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-08-31"
+      },
+      {
+        "fit": "xgb_user_1",
+        "engine": "xgb",
+        "seed": 407,
+        "rows": 144422,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-08-31"
+      }
+    ],
+    "gpu_u2_user_horizon_cb_gpu": [
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 81494,
+        "task_type": "GPU",
+        "cutoff": "2014-03-31"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 80100,
+        "task_type": "GPU",
+        "cutoff": "2014-03-31"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 107278,
+        "task_type": "GPU",
+        "cutoff": "2014-04-30"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 105662,
+        "task_type": "GPU",
+        "cutoff": "2014-04-30"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 119310,
+        "task_type": "GPU",
+        "cutoff": "2014-05-31"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 117620,
+        "task_type": "GPU",
+        "cutoff": "2014-05-31"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 128214,
+        "task_type": "GPU",
+        "cutoff": "2014-06-30"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 126526,
+        "task_type": "GPU",
+        "cutoff": "2014-06-30"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 138104,
+        "task_type": "GPU",
+        "cutoff": "2014-07-31"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 136508,
+        "task_type": "GPU",
+        "cutoff": "2014-07-31"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 64026,
+        "task_type": "GPU",
+        "cutoff": "2014-03-15"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 62896,
+        "task_type": "GPU",
+        "cutoff": "2014-03-15"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 100190,
+        "task_type": "GPU",
+        "cutoff": "2014-04-15"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 98592,
+        "task_type": "GPU",
+        "cutoff": "2014-04-15"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 113002,
+        "task_type": "GPU",
+        "cutoff": "2014-05-15"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 111272,
+        "task_type": "GPU",
+        "cutoff": "2014-05-15"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 124058,
+        "task_type": "GPU",
+        "cutoff": "2014-06-15"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 122320,
+        "task_type": "GPU",
+        "cutoff": "2014-06-15"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 134480,
+        "task_type": "GPU",
+        "cutoff": "2014-07-15"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 132880,
+        "task_type": "GPU",
+        "cutoff": "2014-07-15"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 138104,
+        "task_type": "GPU",
+        "cutoff": "2014-08-01"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 136508,
+        "task_type": "GPU",
+        "cutoff": "2014-08-01"
+      },
+      {
+        "fit": "cb_user_0",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 145878,
+        "task_type": "GPU",
+        "cutoff": "2014-08-31"
+      },
+      {
+        "fit": "cb_user_1",
+        "engine": "cb",
+        "seed": 407,
+        "rows": 144422,
+        "task_type": "GPU",
+        "cutoff": "2014-08-31"
+      }
+    ],
+    "gpu_u3_micro_cohort_28_gpu": [
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 11760,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-03-31"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 11760,
+        "task_type": "GPU",
+        "cutoff": "2014-03-31"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 13440,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-04-30"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 13440,
+        "task_type": "GPU",
+        "cutoff": "2014-04-30"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 15120,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-05-31"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 15120,
+        "task_type": "GPU",
+        "cutoff": "2014-05-31"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 16800,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-06-30"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 16800,
+        "task_type": "GPU",
+        "cutoff": "2014-06-30"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 18480,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-07-31"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 18480,
+        "task_type": "GPU",
+        "cutoff": "2014-07-31"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 10080,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-03-15"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 10080,
+        "task_type": "GPU",
+        "cutoff": "2014-03-15"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 11760,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-04-15"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 11760,
+        "task_type": "GPU",
+        "cutoff": "2014-04-15"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 13440,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-05-15"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 13440,
+        "task_type": "GPU",
+        "cutoff": "2014-05-15"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 15120,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-06-15"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 15120,
+        "task_type": "GPU",
+        "cutoff": "2014-06-15"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 16800,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-07-15"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 16800,
+        "task_type": "GPU",
+        "cutoff": "2014-07-15"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 18480,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-08-01"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 18480,
+        "task_type": "GPU",
+        "cutoff": "2014-08-01"
+      },
+      {
+        "fit": "cohort_xgb",
+        "engine": "xgb",
+        "seed": 173,
+        "rows": 20160,
+        "device": "cuda:0",
+        "updater": "grow_gpu_hist",
+        "cutoff": "2014-08-31"
+      },
+      {
+        "fit": "cohort_cb",
+        "engine": "cb",
+        "seed": 173,
+        "rows": 20160,
+        "task_type": "GPU",
+        "cutoff": "2014-08-31"
+      }
+    ]
+  },
+  "perturbation": {
+    "gpu_u1_user_horizon_xgb_cuda": {
+      "mutated_raw_rows": 382923,
+      "mutated_fields": [
+        "user_id",
+        "tBalance",
+        "yBalance",
+        "direct_purchase_amt",
+        "total_redeem_amt",
+        "total_purchase_amt",
+        "consume_amt",
+        "tftocard_amt",
+        "purchase_bank_amt",
+        "share_amt",
+        "purchase_bal_amt",
+        "tftobal_amt"
+      ],
+      "days": 31,
+      "cutoff": "2014-07-31",
+      "max_purchase_diff_fen": 0.0,
+      "max_redeem_diff_fen": 0.0,
+      "complete_component_path_equal": true,
+      "independent_gpu_refit": true,
+      "replay_gpu_fits": [
+        {
+          "fit": "xgb_user_0",
+          "engine": "xgb",
+          "seed": 173,
+          "rows": 138104,
+          "device": "cuda:0",
+          "updater": "grow_gpu_hist"
+        },
+        {
+          "fit": "xgb_user_1",
+          "engine": "xgb",
+          "seed": 407,
+          "rows": 136508,
+          "device": "cuda:0",
+          "updater": "grow_gpu_hist"
+        }
+      ],
+      "training_design_label_weight_sha256": {
+        "xgb_user_0": "abfa7462b5d7c8565e7fa0ea272c9ac09707004d0ae108d338f71daff2d6e9cf",
+        "xgb_user_1": "a2090e7d4bd18df908e1df84cd4768aaa818d01973fd5a9ef773d07c0a759e42"
+      },
+      "predictions_sha256": "9693d121efd56b9da8f4f2ca68b93a1500c29724333b17849486c089aa940700"
+    },
+    "gpu_u2_user_horizon_cb_gpu": {
+      "mutated_raw_rows": 382923,
+      "mutated_fields": [
+        "user_id",
+        "tBalance",
+        "yBalance",
+        "direct_purchase_amt",
+        "total_redeem_amt",
+        "total_purchase_amt",
+        "consume_amt",
+        "tftocard_amt",
+        "purchase_bank_amt",
+        "share_amt",
+        "purchase_bal_amt",
+        "tftobal_amt"
+      ],
+      "days": 31,
+      "cutoff": "2014-07-31",
+      "max_purchase_diff_fen": 0.0,
+      "max_redeem_diff_fen": 0.0,
+      "complete_component_path_equal": true,
+      "independent_gpu_refit": true,
+      "replay_gpu_fits": [
+        {
+          "fit": "cb_user_0",
+          "engine": "cb",
+          "seed": 173,
+          "rows": 138104,
+          "task_type": "GPU"
+        },
+        {
+          "fit": "cb_user_1",
+          "engine": "cb",
+          "seed": 407,
+          "rows": 136508,
+          "task_type": "GPU"
+        }
+      ],
+      "training_design_label_weight_sha256": {
+        "cb_user_0": "e76b42ef92d32a27f72328a0c4786ab9eb272c77816c79ae8979d53e0a0b53c4",
+        "cb_user_1": "b1bc2b09ac928406522fabb716212ef0e036f9500ec1ec1a9edc273f2efef27e"
+      },
+      "predictions_sha256": "45ea05ec301064456ce7938434d3d2807c0b98044d45b3409d263c4b0f3729d7"
+    },
+    "gpu_u3_micro_cohort_28_gpu": {
+      "mutated_raw_rows": 382923,
+      "mutated_fields": [
+        "user_id",
+        "tBalance",
+        "yBalance",
+        "direct_purchase_amt",
+        "total_redeem_amt",
+        "total_purchase_amt",
+        "consume_amt",
+        "tftocard_amt",
+        "purchase_bank_amt",
+        "share_amt",
+        "purchase_bal_amt",
+        "tftobal_amt"
+      ],
+      "days": 31,
+      "cutoff": "2014-07-31",
+      "max_purchase_diff_fen": 0.0,
+      "max_redeem_diff_fen": 0.0,
+      "complete_component_path_equal": true,
+      "independent_gpu_refit": true,
+      "replay_gpu_fits": [
+        {
+          "fit": "cohort_xgb",
+          "engine": "xgb",
+          "seed": 173,
+          "rows": 18480,
+          "device": "cuda:0",
+          "updater": "grow_gpu_hist"
+        },
+        {
+          "fit": "cohort_cb",
+          "engine": "cb",
+          "seed": 173,
+          "rows": 18480,
+          "task_type": "GPU"
+        }
+      ],
+      "training_design_label_weight_sha256": {
+        "cohort_xgb": "2cf6db4296d0513e492bec3afed58c0646bc87be3793113181f9fd31e31d897c",
+        "cohort_cb": "2cf6db4296d0513e492bec3afed58c0646bc87be3793113181f9fd31e31d897c"
+      },
+      "predictions_sha256": "82470e2ac05b4e408a004920bc6b1d1d77527ca376a67f7b362036fda8ab4537"
+    }
+  },
+  "paired_test": "Fresh raw prefixes, features, targets, GPU fits, calibration and predictions. Equal training hashes and exact equality of every output column are required.",
+  "fold_counts": {
+    "cv5": 5,
+    "cv10": 10,
+    "september": 1
+  }
+}

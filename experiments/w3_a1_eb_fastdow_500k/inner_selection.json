@@ -1,0 +1,389 @@
+{
+  "m201404": {
+    "cutoff": "2014-03-31",
+    "half_life": 65,
+    "scores": {
+      "56": 116.91585549247428,
+      "45": 116.90099792096106,
+      "65": 116.92369743382305
+    },
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-03-29",
+        "days": 14,
+        "ordinary_days": 14
+      }
+    ]
+  },
+  "m201405": {
+    "cutoff": "2014-04-30",
+    "half_life": 45,
+    "scores": {
+      "56": 144.748050955418,
+      "45": 144.770331072602,
+      "65": 144.73265516809087
+    },
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-04-26",
+        "days": 14,
+        "ordinary_days": 14
+      }
+    ]
+  },
+  "m201406": {
+    "cutoff": "2014-05-31",
+    "half_life": 65,
+    "scores": {
+      "56": 157.74646659871652,
+      "45": 157.6868711735745,
+      "65": 157.7712727144217
+    },
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-05-24",
+        "days": 14,
+        "ordinary_days": 14
+      }
+    ]
+  },
+  "m201407": {
+    "cutoff": "2014-06-30",
+    "half_life": 65,
+    "scores": {
+      "56": 162.6012481972023,
+      "45": 162.59073622828635,
+      "65": 162.60315703538504
+    },
+    "blocks": [
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-06-21",
+        "days": 14,
+        "ordinary_days": 14
+      }
+    ]
+  },
+  "m201408": {
+    "cutoff": "2014-07-31",
+    "half_life": 65,
+    "scores": {
+      "56": 159.75245691480623,
+      "45": 159.27380353046635,
+      "65": 159.90531634312077
+    },
+    "blocks": [
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-07-05",
+        "days": 28,
+        "ordinary_days": 28
+      },
+      {
+        "origin": "2014-07-05",
+        "observed_through": "2014-07-19",
+        "days": 14,
+        "ordinary_days": 14
+      }
+    ]
+  },
+  "2014-03-15_30d": {
+    "cutoff": "2014-03-15",
+    "half_life": 56,
+    "scores": {},
+    "blocks": []
+  },
+  "2014-03-31_30d": {
+    "cutoff": "2014-03-31",
+    "half_life": 65,
+    "scores": {
+      "56": 116.91585549247428,
+      "45": 116.90099792096106,
+      "65": 116.92369743382305
+    },
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-03-29",
+        "days": 14,
+        "ordinary_days": 14
+      }
+    ]
+  },
+  "2014-04-15_30d": {
+    "cutoff": "2014-04-15",
+    "half_life": 45,
+    "scores": {
+      "56": 130.02869095705057,
+      "45": 130.05785708982143,
+      "65": 130.0115518511219
+    },
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "days": 28,
+        "ordinary_days": 23
+      }
+    ]
+  },
+  "2014-04-30_30d": {
+    "cutoff": "2014-04-30",
+    "half_life": 45,
+    "scores": {
+      "56": 144.748050955418,
+      "45": 144.770331072602,
+      "65": 144.73265516809087
+    },
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-04-26",
+        "days": 14,
+        "ordinary_days": 14
+      }
+    ]
+  },
+  "2014-05-15_30d": {
+    "cutoff": "2014-05-15",
+    "half_life": 65,
+    "scores": {
+      "56": 148.19649963153677,
+      "45": 148.16879177016267,
+      "65": 148.2015830537047
+    },
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "days": 28,
+        "ordinary_days": 23
+      }
+    ]
+  },
+  "2014-05-31_30d": {
+    "cutoff": "2014-05-31",
+    "half_life": 65,
+    "scores": {
+      "56": 157.74646659871652,
+      "45": 157.6868711735745,
+      "65": 157.7712727144217
+    },
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-05-24",
+        "days": 14,
+        "ordinary_days": 14
+      }
+    ]
+  },
+  "2014-06-15_30d": {
+    "cutoff": "2014-06-15",
+    "half_life": 45,
+    "scores": {
+      "56": 157.96065510641836,
+      "45": 157.97938712385013,
+      "65": 157.9477356987067
+    },
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "days": 28,
+        "ordinary_days": 23
+      }
+    ]
+  },
+  "2014-06-30_30d": {
+    "cutoff": "2014-06-30",
+    "half_life": 65,
+    "scores": {
+      "56": 162.6012481972023,
+      "45": 162.59073622828635,
+      "65": 162.60315703538504
+    },
+    "blocks": [
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-06-21",
+        "days": 14,
+        "ordinary_days": 14
+      }
+    ]
+  },
+  "2014-07-15_30d": {
+    "cutoff": "2014-07-15",
+    "half_life": 45,
+    "scores": {
+      "56": 159.49830487827484,
+      "45": 159.60163613989727,
+      "65": 159.41990695094267
+    },
+    "blocks": [
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-07-05",
+        "days": 28,
+        "ordinary_days": 28
+      }
+    ]
+  },
+  "2014-08-01_30d": {
+    "cutoff": "2014-08-01",
+    "half_life": 65,
+    "scores": {
+      "56": 159.75245691480623,
+      "45": 159.27380353046635,
+      "65": 159.90531634312077
+    },
+    "blocks": [
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "days": 28,
+        "ordinary_days": 23
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-07-05",
+        "days": 28,
+        "ordinary_days": 28
+      },
+      {
+        "origin": "2014-07-05",
+        "observed_through": "2014-07-19",
+        "days": 14,
+        "ordinary_days": 14
+      }
+    ]
+  },
+  "2014-08-31_30d": {
+    "cutoff": "2014-08-31",
+    "half_life": 65,
+    "scores": {
+      "56": 156.17564499446746,
+      "45": 155.83741217039233,
+      "65": 156.25828789073483
+    },
+    "blocks": [
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-07-05",
+        "days": 28,
+        "ordinary_days": 28
+      },
+      {
+        "origin": "2014-07-05",
+        "observed_through": "2014-08-02",
+        "days": 28,
+        "ordinary_days": 28
+      },
+      {
+        "origin": "2014-08-02",
+        "observed_through": "2014-08-30",
+        "days": 28,
+        "ordinary_days": 28
+      }
+    ]
+  }
+}

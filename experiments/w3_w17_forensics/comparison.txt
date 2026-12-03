@@ -1,0 +1,100 @@
+
+Equal fold means, August holdout and weighted MAPE (%)
+                      model  cv5_lin  cv5_comp  cv10_lin  cv10_comp  aug_lin  cv5_wmape_pct  cv5_p_median_bias_pct
+   w3_f2_tier_fastdow_asymq   163.12    142.28    161.37     140.88   163.95          14.73                  -5.77
+      w3_a1_eb_fastdow_500k   162.79    142.14    158.56     138.54   159.73          14.83                  -2.26
+w3_c1_sarimax_fastdow_asymq   160.98    140.47    154.95     135.19   163.55          15.08                   0.44
+   w3_f1_city_fastdow_asymq   160.03    139.94    156.71     136.63   168.34          14.93                  -4.99
+  w25_f2_tier_segqend_whale   163.92    143.63    160.37     140.16   166.05          14.61                  -5.48
+    w2_a1_whale_eb_periodic   161.93    141.50    156.37     136.58   161.30          14.78                  -1.50
+ w25_c_sarimax_segqend_500k   161.26    140.81    156.19     136.26   165.54          14.98                  -0.20
+  w25_f1_city_segqend_whale   161.10    141.09    157.10     137.14   167.77          14.84                  -5.46
+      w8_a1_redeem_cap_500k   162.52    142.18    157.70     138.10   160.91          14.73                  -1.50
+
+CV5 before and after, all Sundays and Mondays, signed median 100 * (pred/true - 1)
+                      model  stage  sun_r_n  sun_r_linear  sun_r_median_bias_pct  mon_p_n  mon_p_linear  mon_p_median_bias_pct
+   w3_f2_tier_fastdow_asymq parent       22        109.89                  12.78       21        155.25                 -10.82
+   w3_f2_tier_fastdow_asymq    w17       22        119.55                   9.08       21        157.79                  -9.64
+      w3_a1_eb_fastdow_500k parent       22        132.05                   5.51       21        158.85                  -4.86
+      w3_a1_eb_fastdow_500k    w17       22        134.85                   1.37       21        165.44                  -6.12
+w3_c1_sarimax_fastdow_asymq parent       22         95.69                  11.27       21        149.24                  -5.67
+w3_c1_sarimax_fastdow_asymq    w17       22         99.49                   9.83       21        155.34                  -5.70
+   w3_f1_city_fastdow_asymq parent       22         99.28                  11.05       21        150.74                  -8.40
+   w3_f1_city_fastdow_asymq    w17       22        101.45                   6.69       21        153.82                  -6.29
+
+CV5 one-change controls. Unvaried settings held fixed, each variant refits its own historical feedback.
+                      model          variant  cv5_lin  cv5_comp  cv5_wmape_pct  sun_r_linear  sun_r_median_bias_pct  mon_p_linear  mon_p_median_bias_pct
+   w3_f2_tier_fastdow_asymq             full   163.12    142.28          14.73        119.55                   9.08        157.79                  -9.64
+   w3_f2_tier_fastdow_asymq       native_dow   163.98    143.67          14.56        114.21                  10.73        156.11                 -11.18
+   w3_f2_tier_fastdow_asymq parent_quantiles   162.91    142.36          14.77        113.15                  11.60        158.56                  -9.93
+   w3_f2_tier_fastdow_asymq    pooled_whales   162.98    142.22          14.76        119.63                   9.04        156.53                  -9.44
+   w3_f2_tier_fastdow_asymq     same_eb_180d   163.69    142.84          14.67        117.90                  10.15        161.20                  -9.72
+      w3_a1_eb_fastdow_500k             full   162.79    142.14          14.83        134.85                   1.37        165.44                  -6.12
+      w3_a1_eb_fastdow_500k    full_feedback   161.34    140.70          15.01        134.85                   1.37        166.63                  -8.92
+      w3_a1_eb_fastdow_500k       native_dow   163.90    143.13          14.65        129.00                   3.07        161.84                  -5.80
+      w3_a1_eb_fastdow_500k      no_feedback   161.79    141.16          14.92        134.85                   1.37        162.87                  -2.68
+      w3_a1_eb_fastdow_500k parent_quantiles   163.01    142.34          14.80        134.85                   1.37        167.62                  -7.11
+      w3_a1_eb_fastdow_500k    pooled_whales   161.91    141.17          14.91        134.85                   1.37        163.80                  -5.90
+      w3_a1_eb_fastdow_500k     same_eb_180d   162.60    141.88          14.85        135.29                   1.36        165.26                  -5.89
+w3_c1_sarimax_fastdow_asymq             full   160.98    140.47          15.08         99.49                   9.83        155.34                  -5.70
+w3_c1_sarimax_fastdow_asymq       native_dow   160.34    139.66          15.02         97.76                   9.95        155.17                  -5.59
+w3_c1_sarimax_fastdow_asymq parent_quantiles   161.30    140.76          15.07         98.57                  10.21        156.54                  -5.78
+w3_c1_sarimax_fastdow_asymq    pooled_whales   161.57    141.21          15.04         99.09                  10.04        151.68                  -5.33
+w3_c1_sarimax_fastdow_asymq     same_eb_180d   160.97    140.53          15.10         99.56                   9.51        155.03                  -5.62
+   w3_f1_city_fastdow_asymq             full   160.03    139.94          14.93        101.45                   6.69        153.82                  -6.29
+   w3_f1_city_fastdow_asymq       native_dow   160.23    139.90          14.88        109.13                   6.67        153.74                  -8.26
+   w3_f1_city_fastdow_asymq parent_quantiles   160.37    140.19          14.99        100.21                  10.05        153.55                  -6.63
+   w3_f1_city_fastdow_asymq    pooled_whales   160.59    140.65          14.88        101.79                   6.37        151.63                  -6.36
+   w3_f1_city_fastdow_asymq     same_eb_180d   160.67    140.57          14.92        102.23                   7.29        155.08                  -6.24
+
+CV5 fold linear scores
+model    W3_F2  W3_A1  W3_C1  W3_F1  W25_F2  W2_A1  W25_C  W25_F1  W8_A1
+fold                                                                    
+m201404 167.80 174.16 162.29 165.72  167.89 166.64 158.73  160.22 171.92
+m201405 182.99 172.87 175.10 179.32  180.66 171.31 178.47  178.48 168.22
+m201406 135.73 145.46 148.31 134.94  133.46 138.05 146.30  137.77 141.77
+m201407 165.12 161.71 155.64 151.82  171.52 172.34 157.25  161.27 169.79
+m201408 163.95 159.73 163.55 168.34  166.05 161.30 165.54  167.77 160.91
+
+CV10 fold linear scores
+model      W3_F2  W3_A1  W3_C1  W3_F1  W25_F2  W2_A1  W25_C  W25_F1  W8_A1
+fold                                                                      
+r20140315 131.66 128.30 109.52 121.22  126.23 130.32 117.58  118.69 129.11
+r20140331 167.80 174.16 162.29 165.72  167.89 166.64 158.73  160.22 171.92
+r20140415 177.96 166.94 156.30 173.47  175.80 159.82 162.72  168.93 163.51
+r20140430 180.85 169.66 173.05 176.30  177.97 169.03 176.54  175.77 165.35
+r20140515 170.73 166.06 173.27 170.97  165.23 169.18 171.09  168.93 165.12
+r20140531 135.73 145.46 148.31 134.94  133.46 138.05 146.30  137.77 141.77
+r20140615 157.21 154.92 152.56 150.39  154.23 137.95 151.71  156.50 148.87
+r20140630 165.87 161.74 156.56 152.07  172.15 172.85 158.52  161.92 169.96
+r20140715 157.79 158.57 151.44 152.67  161.68 156.42 149.15  151.02 159.16
+r20140801 168.09 159.79 166.24 169.40  169.05 163.44 169.53  171.25 162.28
+
+cv5 calendar linear scores (month edges overlap other slices)
+model                       W3_F2  W3_A1  W3_C1  W3_F1  W25_F2  W2_A1  W25_C  W25_F1  W8_A1
+slice               n_days                                                                 
+makeup_workday      1      188.85 123.60 121.24 135.86  204.31 132.91 128.88  150.11 132.91
+month_start_end     30     156.82 157.98 165.14 162.27  162.12 155.41 168.67  169.68 158.65
+normal_weekend      38     157.99 155.11 142.76 148.06  158.35 154.62 138.07  146.98 153.13
+normal_workday      100    166.99 166.02 164.84 164.36  167.43 165.01 166.97  166.16 165.85
+post_holiday_return 2      199.73 174.03 145.97 170.58  185.52 169.01 149.11  167.24 186.34
+pre_holiday_workday 3      166.44 169.69 197.10 174.06  177.89 146.52 197.10  177.30 176.54
+statutory_holiday   9      132.12 159.44 191.97 160.19  137.41 167.46 191.97  161.72 159.83
+
+cv10 calendar linear scores (month edges overlap other slices)
+model                       W3_F2  W3_A1  W3_C1  W3_F1  W25_F2  W2_A1  W25_C  W25_F1  W8_A1
+slice               n_days                                                                 
+makeup_workday      2      207.78 126.44 118.93 145.28  222.45 116.68 121.19  157.83 116.68
+month_start_end     57     158.84 157.28 158.90 155.22  158.11 155.39 161.58  158.81 157.06
+normal_weekend      74     152.91 151.90 140.80 143.07  151.64 147.11 135.06  140.01 146.92
+normal_workday      197    165.55 162.19 158.15 161.38  164.07 160.07 162.25  163.18 162.27
+post_holiday_return 4      150.64 155.63 119.75 135.73  143.03 152.25 115.40  122.54 161.43
+pre_holiday_workday 6      164.99 162.05 183.37 173.09  168.25 149.32 183.37  171.62 160.39
+statutory_holiday   17     145.53 148.71 182.00 162.52  149.49 161.93 182.00  163.98 154.77
+
+August calendar linear scores (month edges overlap other slices)
+model                   W3_F2  W3_A1  W3_C1  W3_F1  W25_F2  W2_A1  W25_C  W25_F1  W8_A1
+slice           n_days                                                                 
+month_start_end 6      120.33 128.42 134.54 143.79  132.87 131.53 138.85  146.44 131.89
+normal_weekend  10     157.45 142.64 149.27 158.40  157.75 148.66 153.05  160.52 148.93
+normal_workday  21     167.05 167.86 170.34 173.07  170.00 167.32 171.49  171.23 166.62

@@ -1,0 +1,78 @@
+{
+  "comparison": "Two full runs on the original ledger, with the same estimator settings and seeds. The second run also records cutoff and backend-specific device fields.",
+  "files": [
+    {
+      "file": "gpu_u1_user_horizon_xgb_cuda/oof_cv10.csv",
+      "first_sha256": "07FAD4C1188723EE149FDE2AE019838D305D9AAAF84EAAA0F4AF3036618C12DC",
+      "second_sha256": "07FAD4C1188723EE149FDE2AE019838D305D9AAAF84EAAA0F4AF3036618C12DC",
+      "byte_identical": true
+    },
+    {
+      "file": "gpu_u1_user_horizon_xgb_cuda/oof_cv5.csv",
+      "first_sha256": "B34C0693B5DBBD8C83BA975E8BFF39E5914C04492E804C50CF30A5D17B0FF2C4",
+      "second_sha256": "B34C0693B5DBBD8C83BA975E8BFF39E5914C04492E804C50CF30A5D17B0FF2C4",
+      "byte_identical": true
+    },
+    {
+      "file": "gpu_u2_user_horizon_cb_gpu/oof_cv10.csv",
+      "first_sha256": "E98CABD9ADAF576E26F5551C00686332AC1EFCCE9024BBE46CBE51C90D5C4D1E",
+      "second_sha256": "E98CABD9ADAF576E26F5551C00686332AC1EFCCE9024BBE46CBE51C90D5C4D1E",
+      "byte_identical": true
+    },
+    {
+      "file": "gpu_u2_user_horizon_cb_gpu/oof_cv5.csv",
+      "first_sha256": "19F6FABCC0B555C57FBE387F5AC99A584B317D1344F8F9E77C9E4F3AB9C0BAA5",
+      "second_sha256": "19F6FABCC0B555C57FBE387F5AC99A584B317D1344F8F9E77C9E4F3AB9C0BAA5",
+      "byte_identical": true
+    },
+    {
+      "file": "gpu_u3_micro_cohort_28_gpu/oof_cv10.csv",
+      "first_sha256": "092DC4FC2DAF464FAD297EC51F0272D45D48C3F703F42818BD70D375825739D7",
+      "second_sha256": "092DC4FC2DAF464FAD297EC51F0272D45D48C3F703F42818BD70D375825739D7",
+      "byte_identical": true
+    },
+    {
+      "file": "gpu_u3_micro_cohort_28_gpu/oof_cv5.csv",
+      "first_sha256": "FF0A2566C917951313268B42D15541470082352B6B90947162106722D45D8CC8",
+      "second_sha256": "FF0A2566C917951313268B42D15541470082352B6B90947162106722D45D8CC8",
+      "byte_identical": true
+    },
+    {
+      "file": "gpu_u1_user_horizon_xgb_cuda/test_201409.csv",
+      "first_sha256": "D5823053AF96A039DDE49EA25398F2E3F964E525E793464D948EBD6CDD390B51",
+      "second_sha256": "D5823053AF96A039DDE49EA25398F2E3F964E525E793464D948EBD6CDD390B51",
+      "byte_identical": true
+    },
+    {
+      "file": "gpu_u2_user_horizon_cb_gpu/test_201409.csv",
+      "first_sha256": "0EFD3F2627BA73534D5D0F7A1905B58BF047442B49495BFB22B1AECA4EF7ABD0",
+      "second_sha256": "CA82977123014241D8795AFC07B7545CF133C8D7927788E8928F45546D5653FB",
+      "byte_identical": false
+    },
+    {
+      "file": "gpu_u3_micro_cohort_28_gpu/test_201409.csv",
+      "first_sha256": "19C0FCE884FBE755D48942541ED70492A2ABB3DF5B08D480E16FA701FC59E01C",
+      "second_sha256": "19C0FCE884FBE755D48942541ED70492A2ABB3DF5B08D480E16FA701FC59E01C",
+      "byte_identical": true
+    }
+  ],
+  "u2_september": {
+    "order": [
+      "purchase",
+      "redeem"
+    ],
+    "first_total_fen": [
+      7808761936,
+      9331457131
+    ],
+    "second_total_fen": [
+      7815345358,
+      9342028153
+    ],
+    "change_percent": [
+      0.08430814070088388,
+      0.11328372248404772
+    ]
+  },
+  "august_mutation": "Both runs independently refit on all mutated post-cutoff rows and passed the exact August comparison for all three models."
+}

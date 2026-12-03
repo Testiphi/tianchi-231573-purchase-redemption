@@ -8,6 +8,7 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+catboost_info/
 
 # Raw competition datasets (download from Tianchi 231573)
 Purchase Redemption Data/
