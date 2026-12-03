@@ -1,0 +1,481 @@
+{
+  "2014-03-31": {
+    "log_offsets": [
+      -0.13522243797119327,
+      -0.08060581324259772
+    ],
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-03-29",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.25,
+        "weight": 0.9516951530106196
+      }
+    ]
+  },
+  "2014-04-30": {
+    "log_offsets": [
+      -0.10454531915884131,
+      -0.0953022852747937
+    ],
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-03-29",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.25,
+        "weight": 0.45286183213195336
+      },
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.15759523613420376,
+        "weight": 0.6404433448821363
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-04-26",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09627602028288856,
+        "weight": 0.9057236642639067
+      }
+    ]
+  },
+  "2014-05-31": {
+    "log_offsets": [
+      -0.08933940358440703,
+      -0.08959292467722073
+    ],
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-03-29",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.25,
+        "weight": 0.21022410381342863
+      },
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.15759523613420376,
+        "weight": 0.29730177875068026
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-04-26",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09627602028288856,
+        "weight": 0.42044820762685725
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.12800991650312527,
+        "weight": 0.5946035575013605
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-05-24",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09631033117319486,
+        "weight": 0.8408964152537145
+      }
+    ]
+  },
+  "2014-06-30": {
+    "log_offsets": [
+      0.0018512710680699093,
+      -0.03522528161475553
+    ],
+    "blocks": [
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-04-26",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09627602028288856,
+        "weight": 0.20006926064524133
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.12800991650312527,
+        "weight": 0.28294066181845806
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-05-24",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09631033117319486,
+        "weight": 0.4001385212904827
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.07303322188634355,
+        "weight": 0.5658813236369161
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-06-21",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": 0.10858461531275229,
+        "weight": 0.8002770425809653
+      }
+    ]
+  },
+  "2014-07-31": {
+    "log_offsets": [
+      -6.763536640496423e-05,
+      -0.02888964086445987
+    ],
+    "blocks": [
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-05-24",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09631033117319486,
+        "weight": 0.18574928614211858
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.07303322188634355,
+        "weight": 0.26268915966330486
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-06-21",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": 0.10858461531275229,
+        "weight": 0.3714985722842371
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-07-05",
+        "fortnight": 2,
+        "days": 14,
+        "log_error": -0.07878005544458713,
+        "weight": 0.5253783193266097
+      },
+      {
+        "origin": "2014-07-05",
+        "observed_through": "2014-07-19",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.003634964459552307,
+        "weight": 0.7429971445684742
+      }
+    ]
+  },
+  "2014-03-15": {
+    "log_offsets": [
+      0.0,
+      0.0
+    ],
+    "blocks": []
+  },
+  "2014-04-15": {
+    "log_offsets": [
+      -0.1269776589693479,
+      -0.10910542394761359
+    ],
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-03-29",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.25,
+        "weight": 0.6564955526303958
+      },
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.15759523613420376,
+        "weight": 0.9284249141675258
+      }
+    ]
+  },
+  "2014-05-15": {
+    "log_offsets": [
+      -0.09834437042690042,
+      -0.10024024218171111
+    ],
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-03-29",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.25,
+        "weight": 0.3123918177056879
+      },
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.15759523613420376,
+        "weight": 0.44178874537376744
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-04-26",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09627602028288856,
+        "weight": 0.6247836354113758
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.12800991650312527,
+        "weight": 0.8835774907475349
+      }
+    ]
+  },
+  "2014-06-15": {
+    "log_offsets": [
+      -0.07927641647092089,
+      -0.07676168723322638
+    ],
+    "blocks": [
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-03-29",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.25,
+        "weight": 0.14501617327002037
+      },
+      {
+        "origin": "2014-03-15",
+        "observed_through": "2014-04-12",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.15759523613420376,
+        "weight": 0.2050838390019095
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-04-26",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09627602028288856,
+        "weight": 0.2900323465400407
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.12800991650312527,
+        "weight": 0.4101676780038189
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-05-24",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09631033117319486,
+        "weight": 0.5800646930800814
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.07303322188634355,
+        "weight": 0.820335356007638
+      }
+    ]
+  },
+  "2014-07-15": {
+    "log_offsets": [
+      -0.008006967536732417,
+      -0.0471801269918285
+    ],
+    "blocks": [
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-04-26",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09627602028288856,
+        "weight": 0.13801118920922653
+      },
+      {
+        "origin": "2014-04-12",
+        "observed_through": "2014-05-10",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.12800991650312527,
+        "weight": 0.19517729553892751
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-05-24",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09631033117319486,
+        "weight": 0.27602237841845306
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.07303322188634355,
+        "weight": 0.39035459107785503
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-06-21",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": 0.10858461531275229,
+        "weight": 0.5520447568369062
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-07-05",
+        "fortnight": 2,
+        "days": 14,
+        "log_error": -0.07878005544458713,
+        "weight": 0.7807091821557101
+      }
+    ]
+  },
+  "2014-08-01": {
+    "log_offsets": [
+      -0.00014201777638390062,
+      -0.0284683898651491
+    ],
+    "blocks": [
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-05-24",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.09631033117319486,
+        "weight": 0.1812074638581786
+      },
+      {
+        "origin": "2014-05-10",
+        "observed_through": "2014-06-07",
+        "fortnight": 2,
+        "days": 9,
+        "log_error": -0.07303322188634355,
+        "weight": 0.25626605299146865
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-06-21",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": 0.10858461531275229,
+        "weight": 0.36241492771635725
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-07-05",
+        "fortnight": 2,
+        "days": 14,
+        "log_error": -0.07878005544458713,
+        "weight": 0.5125321059829373
+      },
+      {
+        "origin": "2014-07-05",
+        "observed_through": "2014-07-19",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.003634964459552307,
+        "weight": 0.7248298554327144
+      }
+    ]
+  },
+  "2014-08-31": {
+    "log_offsets": [
+      0.012597702364330835,
+      0.018210245995363222
+    ],
+    "blocks": [
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-06-21",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": 0.10858461531275229,
+        "weight": 0.17245426504317563
+      },
+      {
+        "origin": "2014-06-07",
+        "observed_through": "2014-07-05",
+        "fortnight": 2,
+        "days": 14,
+        "log_error": -0.07878005544458713,
+        "weight": 0.24388716051314333
+      },
+      {
+        "origin": "2014-07-05",
+        "observed_through": "2014-07-19",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.003634964459552307,
+        "weight": 0.3449085300863512
+      },
+      {
+        "origin": "2014-07-05",
+        "observed_through": "2014-08-02",
+        "fortnight": 2,
+        "days": 14,
+        "log_error": -0.01886861142142389,
+        "weight": 0.4877743210262866
+      },
+      {
+        "origin": "2014-08-02",
+        "observed_through": "2014-08-16",
+        "fortnight": 1,
+        "days": 14,
+        "log_error": -0.0018553666247054816,
+        "weight": 0.6898170601727025
+      },
+      {
+        "origin": "2014-08-02",
+        "observed_through": "2014-08-30",
+        "fortnight": 2,
+        "days": 14,
+        "log_error": 0.07351295706996946,
+        "weight": 0.9755486420525732
+      }
+    ]
+  }
+}

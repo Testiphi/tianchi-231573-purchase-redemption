@@ -1,0 +1,191 @@
+{
+  "seconds": 17.18713029997889,
+  "raw_read_and_sort_seconds": 0.44319940003333613,
+  "raw_aggregate_seconds": 0.5726766000734642,
+  "raw_rows": 2840421,
+  "model_timings": {
+    "w25_f1_city_segqend_whale": {
+      "evaluation_seconds": 2.3208912999834865,
+      "max_forecast_seconds": 0.34228630003053695,
+      "callbacks": 16
+    },
+    "w25_f2_tier_segqend_whale": {
+      "evaluation_seconds": 2.3251343999872915,
+      "max_forecast_seconds": 0.25777590001234785,
+      "callbacks": 16
+    },
+    "w25_g1_metric_segqend_500k": {
+      "evaluation_seconds": 3.3536858999868855,
+      "max_forecast_seconds": 0.5674296000506729,
+      "callbacks": 16
+    }
+  },
+  "positive_finite_all_folds": true,
+  "cohort_sums_checked": true,
+  "tier_stock_conservation_checked": true,
+  "gradient_checks": {
+    "purchase": {
+      "parameters": 59,
+      "max_diff": 2.0511992104843557e-10
+    },
+    "redeem": {
+      "parameters": 59,
+      "max_diff": 2.0968151867584162e-10
+    }
+  },
+  "cutoff_checks": {
+    "w25_f1_city_segqend_whale": [
+      {
+        "cutoff": "2014-04-30",
+        "days": 31,
+        "max_diff_fen": 0.0,
+        "sha256": "bff2e1ac7a1817d261b25e9fb5e10514b88396800779f220538dee42161618f3",
+        "exact_all_columns": true,
+        "poisoned_panel_days": 153,
+        "poisoned_observed_columns": 62,
+        "mutated_raw_rows": 1430245,
+        "mutated_raw_fields": [
+          "user_id",
+          "direct_purchase_amt",
+          "share_amt",
+          "total_purchase_amt",
+          "total_redeem_amt",
+          "yBalance",
+          "tBalance"
+        ]
+      },
+      {
+        "cutoff": "2014-05-31",
+        "days": 30,
+        "max_diff_fen": 0.0,
+        "sha256": "c2cf00bd9efb1333f7c6acbf5b6e9bf46d88b8c0e38aebac77b85a38721046c3",
+        "exact_all_columns": true,
+        "poisoned_panel_days": 122,
+        "poisoned_observed_columns": 62,
+        "mutated_raw_rows": 1094154,
+        "mutated_raw_fields": [
+          "user_id",
+          "direct_purchase_amt",
+          "share_amt",
+          "total_purchase_amt",
+          "total_redeem_amt",
+          "yBalance",
+          "tBalance"
+        ]
+      },
+      {
+        "cutoff": "2014-07-31",
+        "days": 31,
+        "max_diff_fen": 0.0,
+        "sha256": "087be41f20a68d7a56a3cc1e29b6095ea3620cccf6d9bc15bebd0c9498b3d544",
+        "exact_all_columns": true,
+        "poisoned_panel_days": 61,
+        "poisoned_observed_columns": 62,
+        "mutated_raw_rows": 382923,
+        "mutated_raw_fields": [
+          "user_id",
+          "direct_purchase_amt",
+          "share_amt",
+          "total_purchase_amt",
+          "total_redeem_amt",
+          "yBalance",
+          "tBalance"
+        ]
+      }
+    ],
+    "w25_f2_tier_segqend_whale": [
+      {
+        "cutoff": "2014-04-30",
+        "days": 31,
+        "max_diff_fen": 0.0,
+        "sha256": "ae51e4685768dcd81d4a27689061cd4a7f1a487a67678a8fb2bb652a7cc93421",
+        "exact_all_columns": true,
+        "poisoned_panel_days": 153,
+        "poisoned_observed_columns": 62,
+        "mutated_raw_rows": 1430245,
+        "mutated_raw_fields": [
+          "user_id",
+          "direct_purchase_amt",
+          "share_amt",
+          "total_purchase_amt",
+          "total_redeem_amt",
+          "yBalance",
+          "tBalance"
+        ]
+      },
+      {
+        "cutoff": "2014-05-31",
+        "days": 30,
+        "max_diff_fen": 0.0,
+        "sha256": "f74ac892dcf6d2f5955bfe07f5c2bae260a7c89b0c4176ec44e6f54317d11332",
+        "exact_all_columns": true,
+        "poisoned_panel_days": 122,
+        "poisoned_observed_columns": 62,
+        "mutated_raw_rows": 1094154,
+        "mutated_raw_fields": [
+          "user_id",
+          "direct_purchase_amt",
+          "share_amt",
+          "total_purchase_amt",
+          "total_redeem_amt",
+          "yBalance",
+          "tBalance"
+        ]
+      },
+      {
+        "cutoff": "2014-07-31",
+        "days": 31,
+        "max_diff_fen": 0.0,
+        "sha256": "96f5a049a702a5a0a9d270d62456805a82a2a3882c9a9b2c1930e21c638f1240",
+        "exact_all_columns": true,
+        "poisoned_panel_days": 61,
+        "poisoned_observed_columns": 62,
+        "mutated_raw_rows": 382923,
+        "mutated_raw_fields": [
+          "user_id",
+          "direct_purchase_amt",
+          "share_amt",
+          "total_purchase_amt",
+          "total_redeem_amt",
+          "yBalance",
+          "tBalance"
+        ]
+      }
+    ],
+    "w25_g1_metric_segqend_500k": [
+      {
+        "cutoff": "2014-04-30",
+        "days": 31,
+        "max_diff_fen": 0.0,
+        "sha256": "8aa1b9671c70cc6aca7adc4027a60bcc8317629d48cb84341def55a727ef670d",
+        "exact_all_columns": true,
+        "poisoned_panel_days": 153,
+        "poisoned_observed_columns": 62,
+        "mutated_raw_rows": 0,
+        "mutated_raw_fields": []
+      },
+      {
+        "cutoff": "2014-05-31",
+        "days": 30,
+        "max_diff_fen": 0.0,
+        "sha256": "99f641115118d071af3d686c6b2a20d3295f04389d8f72c4cecd3ebba22ffb5a",
+        "exact_all_columns": true,
+        "poisoned_panel_days": 122,
+        "poisoned_observed_columns": 62,
+        "mutated_raw_rows": 0,
+        "mutated_raw_fields": []
+      },
+      {
+        "cutoff": "2014-07-31",
+        "days": 31,
+        "max_diff_fen": 0.0,
+        "sha256": "a8a0e5d43a73fca87cded2673f318fa2e92e4cd6a3bd9c81d3a54183a387fb68",
+        "exact_all_columns": true,
+        "poisoned_panel_days": 61,
+        "poisoned_observed_columns": 62,
+        "mutated_raw_rows": 0,
+        "mutated_raw_fields": []
+      }
+    ]
+  }
+}

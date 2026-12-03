@@ -1,0 +1,6 @@
+check,measured,operator,reference,passed
+B CV5 pooled share MAPE (%),2.341201327519114,<,2.5,True
+C CV5 statutory holiday,191.96919234654467,>,190.0,True
+C CV5 pre-holiday,197.10126691620735,>,190.0,True
+E CV5 makeup workday,138.94268823382268,>,120.0,True
+E CV5 Redeem vs E1,156.994541250106,>=,156.73335083717865,True

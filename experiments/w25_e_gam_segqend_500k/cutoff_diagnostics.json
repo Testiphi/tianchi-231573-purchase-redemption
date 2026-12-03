@@ -1,0 +1,2457 @@
+{
+  "2014-03-31_2014-04-30": {
+    "capped": {
+      "work_log_effect": 0.2297596516676973,
+      "early_log_effect": 0.1931486519547069,
+      "late_log_effect": 0.26748082069052836,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.3392789550030919,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.35539452293558327,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.0467046531027453,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.3358463174723809,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.386117279750966,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.6562924132389654,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.07628742160186874,
+          "weight": 0.5
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        -0.13522243797119327,
+        -0.08060581324259772
+      ],
+      "blocks": [
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-03-29",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.25,
+          "weight": 0.9516951530106196
+        }
+      ]
+    }
+  },
+  "2014-04-30_2014-05-31": {
+    "capped": {
+      "work_log_effect": 0.23294084584317298,
+      "early_log_effect": 0.15045308726827644,
+      "late_log_effect": 0.27115610494325315,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.35583675503481427,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.31156346547275326,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.027278572973325588,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.34124513334470663,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.3454163237127066,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.7652598546599414,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.1004860369323044,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.2515703818715558,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": -0.004629302735200014,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.27541199955796003,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.18150591401650473,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        -0.06699064469895669,
+        -0.08640823607949662
+      ],
+      "blocks": [
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-03-29",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.25,
+          "weight": 0.45286183213195336
+        },
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-04-12",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": -0.1793364451964905,
+          "weight": 0.6404433448821363
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-04-26",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.0016813841695313414,
+          "weight": 0.9057236642639067
+        }
+      ]
+    }
+  },
+  "2014-05-31_2014-06-30": {
+    "capped": {
+      "work_log_effect": 0.24723399427460224,
+      "early_log_effect": 0.14790062846381874,
+      "late_log_effect": 0.2911072295101106,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.35509036068991673,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.29805085359888395,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.03064108278164568,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.35615608966856094,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.36413106909522064,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.754050635045596,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.06524640521029035,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.2940595588870636,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": -0.016193185534433496,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.3199609294912378,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.19261930843869024,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        -0.02848834637239618,
+        -0.03295260384759821
+      ],
+      "blocks": [
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-03-29",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.25,
+          "weight": 0.21022410381342863
+        },
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-04-12",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": -0.1793364451964905,
+          "weight": 0.29730177875068026
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-04-26",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.0016813841695313414,
+          "weight": 0.42044820762685725
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-05-10",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.007500937831935062,
+          "weight": 0.5946035575013605
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-05-24",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.000726974523388435,
+          "weight": 0.8408964152537145
+        }
+      ]
+    }
+  },
+  "2014-06-30_2014-07-31": {
+    "capped": {
+      "work_log_effect": 0.24944178520995422,
+      "early_log_effect": 0.13680948923052744,
+      "late_log_effect": 0.30130231939745655,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.33971226366282625,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.2762410887091349,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.024262894864454765,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.34660499455146887,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.34544938280949467,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.7623186638929855,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.04648436717613613,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.29266978811387645,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work",
+          "n": 19,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.27239978393498276,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": -0.009037376556594978,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_1_9",
+          "n": 4,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.06556375515060608,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.31160083788689263,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_10_end",
+          "n": 15,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.3596946037705564,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.22264169147847923,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "off",
+          "n": 8,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.32453437494265813,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        0.04856814609406336,
+        0.03825180467891544
+      ],
+      "blocks": [
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-04-26",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.0016813841695313414,
+          "weight": 0.20006926064524133
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-05-10",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.007500937831935062,
+          "weight": 0.28294066181845806
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-05-24",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.000726974523388435,
+          "weight": 0.4001385212904827
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-06-07",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.07137441260305266,
+          "weight": 0.5658813236369161
+        },
+        {
+          "origin": "2014-06-07",
+          "observed_through": "2014-06-21",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.12326846949423498,
+          "weight": 0.8002770425809653
+        }
+      ]
+    }
+  },
+  "2014-07-31_2014-08-31": {
+    "capped": {
+      "work_log_effect": 0.23516847954202508,
+      "early_log_effect": 0.1292426843538259,
+      "late_log_effect": 0.2924153755520117,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.33003922112886475,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.26118055594536926,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.008662093128254611,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.34981527113127164,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.31476000172105145,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.754208793991916,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.044675641504680286,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.285529367665287,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work",
+          "n": 19,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.24195042219468377,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": -0.02224532253197964,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_1_9",
+          "n": 4,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.06638188878659435,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.3094522822498469,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_10_end",
+          "n": 15,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.35562180451079684,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.2112910380342683,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "off",
+          "n": 8,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.258543253649254,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        0.011824927949834294,
+        0.0038148584823613873
+      ],
+      "blocks": [
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-05-24",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.000726974523388435,
+          "weight": 0.18574928614211858
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-06-07",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.07137441260305266,
+          "weight": 0.26268915966330486
+        },
+        {
+          "origin": "2014-06-07",
+          "observed_through": "2014-06-21",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.12326846949423498,
+          "weight": 0.3714985722842371
+        },
+        {
+          "origin": "2014-06-07",
+          "observed_through": "2014-07-05",
+          "fortnight": 2,
+          "n": 14,
+          "log_error": -0.03881575327435982,
+          "weight": 0.5253783193266097
+        },
+        {
+          "origin": "2014-07-05",
+          "observed_through": "2014-07-19",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.025455844358488022,
+          "weight": 0.7429971445684742
+        }
+      ]
+    }
+  },
+  "2014-03-15_2014-04-14": {
+    "capped": {
+      "work_log_effect": 0.21899959053103105,
+      "early_log_effect": 0.17901071547389097,
+      "late_log_effect": 0.255529997420506,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.33020036488886007,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.3267984067042331,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.019055215245330714,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.3071816223989119,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.3879561484028251,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.7329517591214803,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.1010408065349857,
+          "weight": 0.5
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        0.0,
+        0.0
+      ],
+      "blocks": []
+    }
+  },
+  "2014-04-15_2014-05-15": {
+    "capped": {
+      "work_log_effect": 0.21584618196964864,
+      "early_log_effect": 0.17566986353696146,
+      "late_log_effect": 0.2605641213130991,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.362958027961108,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.2975385459089459,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.014964589806212736,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.36662346888673625,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.35277868294320314,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.7298860924360273,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.048331812121400475,
+          "weight": 0.5
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        -0.1312167413426417,
+        -0.119843682414582
+      ],
+      "blocks": [
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-03-29",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.25,
+          "weight": 0.6564955526303958
+        },
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-04-12",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": -0.1793364451964905,
+          "weight": 0.9284249141675258
+        }
+      ]
+    }
+  },
+  "2014-04-30_2014-05-30": {
+    "capped": {
+      "work_log_effect": 0.23294084584317298,
+      "early_log_effect": 0.15045308726827644,
+      "late_log_effect": 0.27115610494325315,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.35583675503481427,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.31156346547275326,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.027278572973325588,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.34124513334470663,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.3454163237127066,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.7652598546599414,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.1004860369323044,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.2515703818715558,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": -0.004629302735200014,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.27541199955796003,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.18150591401650473,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        -0.06699064469895669,
+        -0.08640823607949662
+      ],
+      "blocks": [
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-03-29",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.25,
+          "weight": 0.45286183213195336
+        },
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-04-12",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": -0.1793364451964905,
+          "weight": 0.6404433448821363
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-04-26",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.0016813841695313414,
+          "weight": 0.9057236642639067
+        }
+      ]
+    }
+  },
+  "2014-05-15_2014-06-14": {
+    "capped": {
+      "work_log_effect": 0.23784330986316055,
+      "early_log_effect": 0.1422826740377601,
+      "late_log_effect": 0.2741812320973718,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.3221538906130972,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.3104739130582228,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.007757404015623415,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.3245216783855014,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.3661299517280483,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.77614607248778,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.1068543473699961,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.27829437282224134,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": -0.031869174898403685,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.28377746947041516,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.1700599961671152,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        -0.0501376674038935,
+        -0.04294770140107639
+      ],
+      "blocks": [
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-03-29",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.25,
+          "weight": 0.3123918177056879
+        },
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-04-12",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": -0.1793364451964905,
+          "weight": 0.44178874537376744
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-04-26",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.0016813841695313414,
+          "weight": 0.6247836354113758
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-05-10",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.007500937831935062,
+          "weight": 0.8835774907475349
+        }
+      ]
+    }
+  },
+  "2014-06-15_2014-07-15": {
+    "capped": {
+      "work_log_effect": 0.23576662458134515,
+      "early_log_effect": 0.14015676832835122,
+      "late_log_effect": 0.27946733662657874,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.33484530671130486,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.28413389064630046,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.022629847174697737,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.3440738145660607,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.350648619916182,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.7600279296393868,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.07316780175255921,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.2799269627745602,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": -0.024582838803343776,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.29929919006059436,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.19457831848038865,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        -0.013692248087698478,
+        0.005749524652985221
+      ],
+      "blocks": [
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-03-29",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.25,
+          "weight": 0.14501617327002037
+        },
+        {
+          "origin": "2014-03-15",
+          "observed_through": "2014-04-12",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": -0.1793364451964905,
+          "weight": 0.2050838390019095
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-04-26",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.0016813841695313414,
+          "weight": 0.2900323465400407
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-05-10",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.007500937831935062,
+          "weight": 0.4101676780038189
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-05-24",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.000726974523388435,
+          "weight": 0.5800646930800814
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-06-07",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.07137441260305266,
+          "weight": 0.820335356007638
+        }
+      ]
+    }
+  },
+  "2014-06-30_2014-07-30": {
+    "capped": {
+      "work_log_effect": 0.24944178520995422,
+      "early_log_effect": 0.13680948923052744,
+      "late_log_effect": 0.30130231939745655,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.33971226366282625,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.2762410887091349,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.024262894864454765,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.34660499455146887,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.34544938280949467,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.7623186638929855,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.04648436717613613,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.29266978811387645,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work",
+          "n": 19,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.27239978393498276,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": -0.009037376556594978,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_1_9",
+          "n": 4,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.06556375515060608,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.31160083788689263,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_10_end",
+          "n": 15,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.3596946037705564,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.22264169147847923,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "off",
+          "n": 8,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.32453437494265813,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        0.04856814609406336,
+        0.03825180467891544
+      ],
+      "blocks": [
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-04-26",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.0016813841695313414,
+          "weight": 0.20006926064524133
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-05-10",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.007500937831935062,
+          "weight": 0.28294066181845806
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-05-24",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.000726974523388435,
+          "weight": 0.4001385212904827
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-06-07",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.07137441260305266,
+          "weight": 0.5658813236369161
+        },
+        {
+          "origin": "2014-06-07",
+          "observed_through": "2014-06-21",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.12326846949423498,
+          "weight": 0.8002770425809653
+        }
+      ]
+    }
+  },
+  "2014-07-15_2014-08-14": {
+    "capped": {
+      "work_log_effect": 0.2500422775423532,
+      "early_log_effect": 0.14620598892412515,
+      "late_log_effect": 0.30037289726516303,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.34660083392264607,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.26705300729287984,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.012015985197723289,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.35779879171886186,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.3354463633119966,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.7511783306793376,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.022341322575160305,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.2910805029474375,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work",
+          "n": 19,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.27724054784303576,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.010885735838648714,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_1_9",
+          "n": 4,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.08868385674630375,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.3090567495851104,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_10_end",
+          "n": 15,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.3846969330948582,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.20547263119761539,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "off",
+          "n": 8,
+          "neighbors": [
+            "2014-05"
+          ],
+          "log_contrast": 0.28729278014381876,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        0.033397227649515665,
+        0.008911785866708991
+      ],
+      "blocks": [
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-04-26",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.0016813841695313414,
+          "weight": 0.13801118920922653
+        },
+        {
+          "origin": "2014-04-12",
+          "observed_through": "2014-05-10",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.007500937831935062,
+          "weight": 0.19517729553892751
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-05-24",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.000726974523388435,
+          "weight": 0.27602237841845306
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-06-07",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.07137441260305266,
+          "weight": 0.39035459107785503
+        },
+        {
+          "origin": "2014-06-07",
+          "observed_through": "2014-06-21",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.12326846949423498,
+          "weight": 0.5520447568369062
+        },
+        {
+          "origin": "2014-06-07",
+          "observed_through": "2014-07-05",
+          "fortnight": 2,
+          "n": 14,
+          "log_error": -0.03881575327435982,
+          "weight": 0.7807091821557101
+        }
+      ]
+    }
+  },
+  "2014-08-01_2014-08-31": {
+    "capped": {
+      "work_log_effect": 0.2348984813787251,
+      "early_log_effect": 0.12855599390200495,
+      "late_log_effect": 0.2925148182191287,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.3323525662843645,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.24507368802719576,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.01938370723543592,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.35152327917305026,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.31692351255528095,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.7519168426616805,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.04175563615543609,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.2859253498057548,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work",
+          "n": 19,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.2475062078640029,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": -0.01712909392951545,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_1_9",
+          "n": 4,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.06616839515644557,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.3093153720605528,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_10_end",
+          "n": 15,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.35582422450483975,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.21143294945743563,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "off",
+          "n": 8,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.25806110190898224,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        0.01169435924375963,
+        0.003802201933461596
+      ],
+      "blocks": [
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-05-24",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.000726974523388435,
+          "weight": 0.1812074638581786
+        },
+        {
+          "origin": "2014-05-10",
+          "observed_through": "2014-06-07",
+          "fortnight": 2,
+          "n": 9,
+          "log_error": 0.07137441260305266,
+          "weight": 0.25626605299146865
+        },
+        {
+          "origin": "2014-06-07",
+          "observed_through": "2014-06-21",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.12326846949423498,
+          "weight": 0.36241492771635725
+        },
+        {
+          "origin": "2014-06-07",
+          "observed_through": "2014-07-05",
+          "fortnight": 2,
+          "n": 14,
+          "log_error": -0.03881575327435982,
+          "weight": 0.5125321059829373
+        },
+        {
+          "origin": "2014-07-05",
+          "observed_through": "2014-07-19",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.025455844358488022,
+          "weight": 0.7248298554327144
+        }
+      ]
+    }
+  },
+  "2014-08-31_2014-09-30": {
+    "capped": {
+      "work_log_effect": 0.23741820104985858,
+      "early_log_effect": 0.13047308368396984,
+      "late_log_effect": 0.29487935442643287,
+      "months": [
+        {
+          "month": "2013-09",
+          "segment": "work",
+          "n": 17,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.32039523105931167,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work",
+          "n": 22,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.2598229302214765,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_1_9",
+          "n": 6,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.005564501213249251,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "work_dom_10_end",
+          "n": 11,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.33241284550625316,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-12",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": 0.3313963321628677,
+          "weight": 0.5
+        },
+        {
+          "month": "2013-09",
+          "segment": "off",
+          "n": 6,
+          "neighbors": [
+            "2013-08",
+            "2013-10"
+          ],
+          "log_contrast": 0.7629035207615331,
+          "weight": 0.4166666666666667
+        },
+        {
+          "month": "2013-12",
+          "segment": "off",
+          "n": 9,
+          "neighbors": [
+            "2013-11",
+            "2014-01"
+          ],
+          "log_contrast": -0.08022766595243702,
+          "weight": 0.5
+        },
+        {
+          "month": "2014-03",
+          "segment": "work",
+          "n": 21,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.3176348283824595,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work",
+          "n": 19,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.22321979465165143,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_1_9",
+          "n": 5,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": -0.02190896294832001,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_1_9",
+          "n": 4,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.06404796689150771,
+          "weight": 0.6666666666666666
+        },
+        {
+          "month": "2014-03",
+          "segment": "work_dom_10_end",
+          "n": 16,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.33041273249370207,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "work_dom_10_end",
+          "n": 15,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.33724304870418464,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-03",
+          "segment": "off",
+          "n": 10,
+          "neighbors": [
+            "2014-04"
+          ],
+          "log_contrast": 0.19116077303064571,
+          "weight": 1.0
+        },
+        {
+          "month": "2014-06",
+          "segment": "off",
+          "n": 8,
+          "neighbors": [
+            "2014-05",
+            "2014-07"
+          ],
+          "log_contrast": 0.2710186932984655,
+          "weight": 1.0
+        }
+      ]
+    },
+    "purchase_bias": {
+      "log_offsets": [
+        0.028657648633031683,
+        0.03689686789831243
+      ],
+      "blocks": [
+        {
+          "origin": "2014-06-07",
+          "observed_through": "2014-06-21",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.12326846949423498,
+          "weight": 0.17245426504317563
+        },
+        {
+          "origin": "2014-06-07",
+          "observed_through": "2014-07-05",
+          "fortnight": 2,
+          "n": 14,
+          "log_error": -0.03881575327435982,
+          "weight": 0.24388716051314333
+        },
+        {
+          "origin": "2014-07-05",
+          "observed_through": "2014-07-19",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": -0.025455844358488022,
+          "weight": 0.3449085300863512
+        },
+        {
+          "origin": "2014-07-05",
+          "observed_through": "2014-08-02",
+          "fortnight": 2,
+          "n": 14,
+          "log_error": 0.001029374860296528,
+          "weight": 0.4877743210262866
+        },
+        {
+          "origin": "2014-08-02",
+          "observed_through": "2014-08-16",
+          "fortnight": 1,
+          "n": 14,
+          "log_error": 0.040768628149191244,
+          "weight": 0.6898170601727025
+        },
+        {
+          "origin": "2014-08-02",
+          "observed_through": "2014-08-30",
+          "fortnight": 2,
+          "n": 14,
+          "log_error": 0.09680696238708286,
+          "weight": 0.9755486420525732
+        }
+      ]
+    }
+  }
+}
