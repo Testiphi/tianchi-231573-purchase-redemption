@@ -1,0 +1,83 @@
+# 天池赛题 231573 ·《资金流入流出预测 - 挑战 Baseline》
+
+> 本目录是赛题页面 https://tianchi.aliyun.com/competition/entrance/231573/information 的本地完整归档：
+> 赛题简介、赛制、数据说明、收益计算规则、提交格式、评估指标、FAQ 全部转成 Markdown，正文表格逐列还原；
+> **官方数据包已下载解压到 `Purchase Redemption Data/`，可直接开跑。**
+
+## 基本信息
+
+| 项 | 内容 |
+| --- | --- |
+| 赛事 ID | 231573 |
+| 中文名 | 资金流入流出预测-挑战Baseline |
+| 英文名 | The Purchase and Redemption Forecasts-Challenge the Baseline |
+| 类型 | 日常学习赛（长期赛，永久排行榜） |
+| 标签 | 金融 |
+| 主办方 | 阿里云计算有限公司 |
+| 参赛队伍 | 16551（抓取时） |
+| 赛季 | seasonId = 87 |
+| 报名 / 结束 | 2027-05-06 |
+| 数据包 | 23.7 MB（`Purchase Redemption Data.zip`，已下载解压） |
+
+## 一句话理解任务
+
+用余额宝用户 2013-07-01 至 2014-08-31 的每日申购 / 赎回明细，预测 **2014 年 9 月 30 天** 全站每日的申购总额（purchase）与赎回总额（redeem），按相对误差映射成 0~10 分，申购占 45%、赎回占 55%。
+
+## 目录结构
+
+```
+天池赛题/
+├── README.md                     ← 本文件：总览 + 索引
+├── Purchase Redemption Data.zip  ← 官方数据包原件（23.7 MB）
+├── Purchase Redemption Data/     ← 已解压的数据
+│   ├── user_balance_table.csv        150.5 MB / 284 万行，20130701~20140831
+│   ├── user_profile_table.csv        0.7 MB / 28041 个用户
+│   ├── mfd_day_share_interest.csv    余额宝收益率 427 天
+│   ├── mfd_bank_shibor.csv           SHIBOR 294 天（缺节假日）
+│   └── comp_predict_table.csv        提交格式样例（3 行，无表头）
+├── docs/
+│   ├── 01-赛题简介与赛制.md      ← 题目背景、赛制安排、参赛对象、报名流程
+│   ├── 02-数据说明.md            ← 四张数据表的完整字段字典 + 收益计算规则 + 提交格式
+│   ├── 03-评估指标.md            ← 评分机制、误差定义、加权规则
+│   ├── 04-FAQ.md                 ← 官方 20 条问答（原文整理）
+│   ├── 05-算力与工具.md          ← 官方提供的代金券与 AI 编码工具
+│   ├── 06-数据文件实测.md        ← 解压后核对：真实列名、行数、完整性、每日总量
+│   └── 赛题全文.md               ← 页面正文的连续全文版（便于整体阅读/搜索）
+├── raw/                          ← 原始抓取物，勿删（可追溯）
+│   ├── race_detail_231573.json       接口原始响应（含 information/introduction/raceTabs）
+│   ├── information.html              赛题正文 HTML 原文
+│   ├── introduction.html             赛题简介 HTML 原文
+│   ├── tab_FAQ.html                  FAQ 标签页 HTML 原文
+│   └── tab_算力与工具.html            算力与工具标签页 HTML 原文
+└── scripts/
+    ├── convert.py                ← HTML → Markdown 转换（bs4）
+    ├── build_full.py             ← 合并成 docs/赛题全文.md
+    ├── inspect_data.py           ← 各 CSV 表头 / 行数 / 日期范围
+    └── verify_data.py            ← 恒等式校验 + 每日总量汇总
+```
+
+## 快速上手
+
+数据已就位，直接读 `Purchase Redemption Data/` 下的 CSV 即可开跑：
+
+```python
+import pandas as pd
+df = pd.read_csv("Purchase Redemption Data/user_balance_table.csv")
+daily = df.groupby("report_date")[["total_purchase_amt", "total_redeem_amt"]].sum() / 100  # 转成元
+```
+
+训练完生成 `tc_comp_predict_table`（2014-09-01 ~ 2014-09-30 共 30 行，三列 `report_date,purchase,redeem`，
+单位**分**，逗号分隔），到赛题页上传即实时评测。
+
+## 三条最容易踩的坑
+
+- **单位是分，不是元**。所有金额字段（含提交文件）都是整数分。
+- **只能用 2014-08-31 及之前的数据**，2014 年 9 月的收益率、SHIBOR 一律不能用来预测（FAQ 第 4、20 条明确）。
+- **申购含收益**。今日申购总量 = 支付宝余额购买 + 银行卡购买 + **今日收益购买**（FAQ 第 6、15 条）。
+
+## 数据来源说明
+
+本目录中的赛题正文全部来自天池官方接口
+`https://tianchi.aliyun.com/v3/proxy/competition/api/race/getDetail?raceId=231573`
+的 `data.race.information`（HTML 正文，152571 字符）与 `data.race.introduction`（简介，2588 字符）字段，
+经 `scripts/convert.py` 转换、人工校订字段名与编号后写入 `docs/`。原始响应保存在 `raw/race_detail_231573.json`，可随时回溯核对。
