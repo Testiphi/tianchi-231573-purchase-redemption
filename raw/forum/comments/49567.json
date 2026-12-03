@@ -1,0 +1,48 @@
+{
+  "code": "SUCCESS",
+  "data": {
+    "total": 1,
+    "list": [
+      {
+        "id": 109908,
+        "gmtCreate": "2019-03-19 11:58:02",
+        "gmtModified": "2019-03-19 11:58:02",
+        "raceId": 231573,
+        "userId": 1095279398714,
+        "postId": 49567,
+        "postUserId": 1095279398942,
+        "body": "<P>可以啊</P>",
+        "isDeleted": false,
+        "isInternal": false,
+        "type": "COMMENT",
+        "isUp": false,
+        "upVote": 0,
+        "pictUrl": "https://ucc.alicdn.com/avatar/avatar3.jpg",
+        "replyCount": 0,
+        "floor": 109908,
+        "ip": "",
+        "status": 2,
+        "internal": false,
+        "up": false
+      }
+    ],
+    "pageNum": 1,
+    "pageSize": 100,
+    "size": 1,
+    "startRow": 1,
+    "endRow": 1,
+    "pages": 1,
+    "prePage": 0,
+    "nextPage": 0,
+    "isFirstPage": true,
+    "isLastPage": true,
+    "hasPreviousPage": false,
+    "hasNextPage": false,
+    "navigatePages": 8,
+    "navigatepageNums": [
+      1
+    ],
+    "navigateFirstPage": 1,
+    "navigateLastPage": 1
+  }
+}

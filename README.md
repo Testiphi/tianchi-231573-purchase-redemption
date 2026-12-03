@@ -42,16 +42,23 @@
 │   ├── 04-FAQ.md                 ← 官方 20 条问答（原文整理）
 │   ├── 05-算力与工具.md          ← 官方提供的代金券与 AI 编码工具
 │   ├── 06-数据文件实测.md        ← 解压后核对：真实列名、行数、完整性、每日总量
+│   ├── 07-论坛公开帖子/          ← 论坛 11 篇公开帖全文（含 3 个 Notebook 代码）+ 全部评论
+│   ├── 08-排行榜分析.md          ← 前 882 名榜单：分数结构、分布、分数线、队伍画像
+│   ├── 09-公开资源盘点.md        ← 不登录能拿到什么 + 全部可复现接口 + 拿不到的部分
 │   └── 赛题全文.md               ← 页面正文的连续全文版（便于整体阅读/搜索）
 ├── raw/                          ← 原始抓取物，勿删（可追溯）
 │   ├── race_detail_231573.json       接口原始响应（含 information/introduction/raceTabs）
 │   ├── information.html              赛题正文 HTML 原文
 │   ├── introduction.html             赛题简介 HTML 原文
 │   ├── tab_FAQ.html                  FAQ 标签页 HTML 原文
-│   └── tab_算力与工具.html            算力与工具标签页 HTML 原文
+│   ├── tab_算力与工具.html            算力与工具标签页 HTML 原文
+│   ├── leaderboard.csv               排行榜前 882 名（980 条记录，含并列）
+│   ├── leaderboard_p1_100.json       排行榜接口原始响应
+│   └── forum/                        论坛帖子、Notebook ipynb、评论的原始 JSON
 └── scripts/
     ├── convert.py                ← HTML → Markdown 转换（bs4）
     ├── build_full.py             ← 合并成 docs/赛题全文.md
+    ├── fetch_public.py           ← 抓赛题详情 / 排行榜 / 论坛（无需登录，可重跑）
     ├── inspect_data.py           ← 各 CSV 表头 / 行数 / 日期范围
     └── verify_data.py            ← 恒等式校验 + 每日总量汇总
 ```
@@ -68,6 +75,23 @@ daily = df.groupby("report_date")[["total_purchase_amt", "total_redeem_amt"]].su
 
 训练完生成 `tc_comp_predict_table`（2014-09-01 ~ 2014-09-30 共 30 行，三列 `report_date,purchase,redeem`，
 单位**分**，逗号分隔），到赛题页上传即实时评测。
+
+## 排行榜参照（前 882 名，2026-12-03 抓取）
+
+| 名次 | 分数 |
+| --- | --- |
+| #1 | 299.8713（满分 300） |
+| #10 | 256.8644 |
+| #50 | 206.7710 |
+| #100 | 176.0267 |
+| #200 | 156.4388 |
+| #882 | 135.5091 |
+
+- 前 10 有 8 支来自中山大学，全部集中在 2026 年 11–12 月提交
+- 135.5091 分聚集了 209 支队伍（分占 4 个只差浮点末位的名次），是官方样例文件的事实保底分
+- 论坛分享的 baseline 集中在 97–120 分，距榜首差约 180 分
+
+详见 [docs/08-排行榜分析.md](docs/08-排行榜分析.md)。
 
 ## 三条最容易踩的坑
 

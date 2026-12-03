@@ -1,0 +1,250 @@
+{
+  "2014-03-31": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [],
+    "inner_linear_scores": []
+  },
+  "2014-04-30": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [
+      "2014-03-15"
+    ],
+    "inner_linear_scores": [
+      [
+        107.37678286313408,
+        107.48401265723496
+      ]
+    ]
+  },
+  "2014-05-31": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12"
+    ],
+    "inner_linear_scores": [
+      [
+        107.37678286313408,
+        107.48401265723496
+      ],
+      [
+        160.86090181119405,
+        160.57602751630333
+      ]
+    ]
+  },
+  "2014-06-30": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12",
+      "2014-05-10"
+    ],
+    "inner_linear_scores": [
+      [
+        107.37678286313408,
+        107.48401265723496
+      ],
+      [
+        160.86090181119405,
+        160.57602751630333
+      ],
+      [
+        159.88959497904216,
+        162.0120913537367
+      ]
+    ]
+  },
+  "2014-07-31": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [
+      "2014-04-12",
+      "2014-05-10",
+      "2014-06-07"
+    ],
+    "inner_linear_scores": [
+      [
+        160.86090181119405,
+        160.57602751630333
+      ],
+      [
+        159.88959497904216,
+        162.0120913537367
+      ],
+      [
+        132.7192300149361,
+        132.04718606094875
+      ]
+    ]
+  },
+  "2014-03-15": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [],
+    "inner_linear_scores": []
+  },
+  "2014-04-15": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [
+      "2014-03-15"
+    ],
+    "inner_linear_scores": [
+      [
+        107.37678286313408,
+        107.48401265723496
+      ]
+    ]
+  },
+  "2014-05-15": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12"
+    ],
+    "inner_linear_scores": [
+      [
+        107.37678286313408,
+        107.48401265723496
+      ],
+      [
+        160.86090181119405,
+        160.57602751630333
+      ]
+    ]
+  },
+  "2014-06-15": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12",
+      "2014-05-10"
+    ],
+    "inner_linear_scores": [
+      [
+        107.37678286313408,
+        107.48401265723496
+      ],
+      [
+        160.86090181119405,
+        160.57602751630333
+      ],
+      [
+        159.88959497904216,
+        162.0120913537367
+      ]
+    ]
+  },
+  "2014-07-15": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [
+      "2014-04-12",
+      "2014-05-10",
+      "2014-06-07"
+    ],
+    "inner_linear_scores": [
+      [
+        160.86090181119405,
+        160.57602751630333
+      ],
+      [
+        159.88959497904216,
+        162.0120913537367
+      ],
+      [
+        132.7192300149361,
+        132.04718606094875
+      ]
+    ]
+  },
+  "2014-08-01": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [
+      "2014-04-12",
+      "2014-05-10",
+      "2014-06-07"
+    ],
+    "inner_linear_scores": [
+      [
+        160.86090181119405,
+        160.57602751630333
+      ],
+      [
+        159.88959497904216,
+        162.0120913537367
+      ],
+      [
+        132.7192300149361,
+        132.04718606094875
+      ]
+    ]
+  },
+  "2014-08-31": {
+    "profiles": [
+      "DOM prior 4 days",
+      "DOM prior 9 days"
+    ],
+    "selected": "DOM prior 4 days",
+    "inner_cutoffs": [
+      "2014-06-07",
+      "2014-07-05",
+      "2014-08-02"
+    ],
+    "inner_linear_scores": [
+      [
+        132.7192300149361,
+        132.04718606094875
+      ],
+      [
+        164.10124268971376,
+        163.8877504368913
+      ],
+      [
+        160.83704619853003,
+        161.1516062331786
+      ]
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "2014-03-31": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "balanced rate anchor",
+    "inner_cutoffs": [],
+    "inner_linear_scores": []
+  },
+  "2014-04-30": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "balanced rate anchor",
+    "inner_cutoffs": [
+      "2014-03-15"
+    ],
+    "inner_linear_scores": [
+      [
+        113.06437667298668,
+        113.06891896139638
+      ]
+    ]
+  },
+  "2014-05-31": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "recent rate anchor",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12"
+    ],
+    "inner_linear_scores": [
+      [
+        113.06437667298668,
+        113.06891896139638
+      ],
+      [
+        134.3681680397657,
+        143.64643863030426
+      ]
+    ]
+  },
+  "2014-06-30": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "recent rate anchor",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12",
+      "2014-05-10"
+    ],
+    "inner_linear_scores": [
+      [
+        113.06437667298668,
+        113.06891896139638
+      ],
+      [
+        134.3681680397657,
+        143.64643863030426
+      ],
+      [
+        150.58609422097607,
+        153.98210841939655
+      ]
+    ]
+  },
+  "2014-07-31": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "recent rate anchor",
+    "inner_cutoffs": [
+      "2014-04-12",
+      "2014-05-10",
+      "2014-06-07"
+    ],
+    "inner_linear_scores": [
+      [
+        134.3681680397657,
+        143.64643863030426
+      ],
+      [
+        150.58609422097607,
+        153.98210841939655
+      ],
+      [
+        125.23279293906032,
+        124.04167556387272
+      ]
+    ]
+  },
+  "2014-03-15": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "balanced rate anchor",
+    "inner_cutoffs": [],
+    "inner_linear_scores": []
+  },
+  "2014-04-15": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "balanced rate anchor",
+    "inner_cutoffs": [
+      "2014-03-15"
+    ],
+    "inner_linear_scores": [
+      [
+        113.06437667298668,
+        113.06891896139638
+      ]
+    ]
+  },
+  "2014-05-15": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "recent rate anchor",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12"
+    ],
+    "inner_linear_scores": [
+      [
+        113.06437667298668,
+        113.06891896139638
+      ],
+      [
+        134.3681680397657,
+        143.64643863030426
+      ]
+    ]
+  },
+  "2014-06-15": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "recent rate anchor",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12",
+      "2014-05-10"
+    ],
+    "inner_linear_scores": [
+      [
+        113.06437667298668,
+        113.06891896139638
+      ],
+      [
+        134.3681680397657,
+        143.64643863030426
+      ],
+      [
+        150.58609422097607,
+        153.98210841939655
+      ]
+    ]
+  },
+  "2014-07-15": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "recent rate anchor",
+    "inner_cutoffs": [
+      "2014-04-12",
+      "2014-05-10",
+      "2014-06-07"
+    ],
+    "inner_linear_scores": [
+      [
+        134.3681680397657,
+        143.64643863030426
+      ],
+      [
+        150.58609422097607,
+        153.98210841939655
+      ],
+      [
+        125.23279293906032,
+        124.04167556387272
+      ]
+    ]
+  },
+  "2014-08-01": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "recent rate anchor",
+    "inner_cutoffs": [
+      "2014-04-12",
+      "2014-05-10",
+      "2014-06-07"
+    ],
+    "inner_linear_scores": [
+      [
+        134.3681680397657,
+        143.64643863030426
+      ],
+      [
+        150.58609422097607,
+        153.98210841939655
+      ],
+      [
+        125.23279293906032,
+        124.04167556387272
+      ]
+    ]
+  },
+  "2014-08-31": {
+    "profiles": [
+      "balanced rate anchor",
+      "recent rate anchor"
+    ],
+    "selected": "balanced rate anchor",
+    "inner_cutoffs": [
+      "2014-06-07",
+      "2014-07-05",
+      "2014-08-02"
+    ],
+    "inner_linear_scores": [
+      [
+        125.23279293906032,
+        124.04167556387272
+      ],
+      [
+        147.83148553722597,
+        146.51580348629753
+      ],
+      [
+        165.29395497093554,
+        165.9138434599767
+      ]
+    ]
+  }
+}

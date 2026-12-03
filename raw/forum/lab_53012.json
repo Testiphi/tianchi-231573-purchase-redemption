@@ -1,0 +1,59 @@
+{
+  "code": "SUCCESS",
+  "data": {
+    "notebookLab": {
+      "id": 44784,
+      "gmtCreate": "2019-04-02 15:38:03",
+      "gmtModified": "2020-11-16 13:59:14",
+      "userId": 1095279403401,
+      "title": "资金流入流出",
+      "viewCount": 852,
+      "commentCount": null,
+      "type": "PUBLIC",
+      "language": "PYTHON3",
+      "forkLabId": 0,
+      "description": "",
+      "postId": 53012,
+      "ownerView": 0,
+      "creatType": "FROMTEMPLATE",
+      "editorType": "TIANCHI",
+      "forkCount": 7,
+      "starCount": 1,
+      "points": 0,
+      "sensitiveWords": null,
+      "lastUpdateTime": null,
+      "draftTitle": null,
+      "draftStatus": null,
+      "ip": "",
+      "deleted": false
+    },
+    "notebookLabDraft": null,
+    "notebooks": [
+      {
+        "id": 45823,
+        "gmtCreate": "2019-04-02 15:40:12",
+        "gmtModified": "2019-04-02 15:40:12",
+        "labId": 44784,
+        "viewUrl": "\"\"",
+        "notebookUrl": "1095279403401/44784/8c6c4fd0-551a-11e9-b6e5-55dc41b3a84a.ipynb",
+        "version": 1,
+        "postId": 0,
+        "status": 3,
+        "datalabIds": null
+      }
+    ],
+    "userName": "lamwangstar",
+    "picUrl": null,
+    "forkCount": 7,
+    "commentAndReplyCount": 1,
+    "notebookAppUrl": null,
+    "viewCount": 2713,
+    "starCount": 1,
+    "datalabCount": 1,
+    "raceName": "资金流入流出预测-挑战Baseline",
+    "raceId": 231573,
+    "ipLocation": null,
+    "star": false,
+    "user": false
+  }
+}

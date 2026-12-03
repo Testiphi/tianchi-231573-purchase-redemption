@@ -1,0 +1,250 @@
+{
+  "2014-03-31": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [],
+    "inner_linear_scores": []
+  },
+  "2014-04-30": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [
+      "2014-03-15"
+    ],
+    "inner_linear_scores": [
+      [
+        114.4310332062528,
+        111.2792579109009
+      ]
+    ]
+  },
+  "2014-05-31": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12"
+    ],
+    "inner_linear_scores": [
+      [
+        114.4310332062528,
+        111.2792579109009
+      ],
+      [
+        146.83173505626507,
+        143.5224783079712
+      ]
+    ]
+  },
+  "2014-06-30": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12",
+      "2014-05-10"
+    ],
+    "inner_linear_scores": [
+      [
+        114.4310332062528,
+        111.2792579109009
+      ],
+      [
+        146.83173505626507,
+        143.5224783079712
+      ],
+      [
+        162.2989075246904,
+        163.0650847348603
+      ]
+    ]
+  },
+  "2014-07-31": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [
+      "2014-04-12",
+      "2014-05-10",
+      "2014-06-07"
+    ],
+    "inner_linear_scores": [
+      [
+        146.83173505626507,
+        143.5224783079712
+      ],
+      [
+        162.2989075246904,
+        163.0650847348603
+      ],
+      [
+        127.2439611122859,
+        130.38311835605455
+      ]
+    ]
+  },
+  "2014-03-15": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [],
+    "inner_linear_scores": []
+  },
+  "2014-04-15": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [
+      "2014-03-15"
+    ],
+    "inner_linear_scores": [
+      [
+        114.4310332062528,
+        111.2792579109009
+      ]
+    ]
+  },
+  "2014-05-15": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12"
+    ],
+    "inner_linear_scores": [
+      [
+        114.4310332062528,
+        111.2792579109009
+      ],
+      [
+        146.83173505626507,
+        143.5224783079712
+      ]
+    ]
+  },
+  "2014-06-15": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [
+      "2014-03-15",
+      "2014-04-12",
+      "2014-05-10"
+    ],
+    "inner_linear_scores": [
+      [
+        114.4310332062528,
+        111.2792579109009
+      ],
+      [
+        146.83173505626507,
+        143.5224783079712
+      ],
+      [
+        162.2989075246904,
+        163.0650847348603
+      ]
+    ]
+  },
+  "2014-07-15": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [
+      "2014-04-12",
+      "2014-05-10",
+      "2014-06-07"
+    ],
+    "inner_linear_scores": [
+      [
+        146.83173505626507,
+        143.5224783079712
+      ],
+      [
+        162.2989075246904,
+        163.0650847348603
+      ],
+      [
+        127.2439611122859,
+        130.38311835605455
+      ]
+    ]
+  },
+  "2014-08-01": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [
+      "2014-04-12",
+      "2014-05-10",
+      "2014-06-07"
+    ],
+    "inner_linear_scores": [
+      [
+        146.83173505626507,
+        143.5224783079712
+      ],
+      [
+        162.2989075246904,
+        163.0650847348603
+      ],
+      [
+        127.2439611122859,
+        130.38311835605455
+      ]
+    ]
+  },
+  "2014-08-31": {
+    "profiles": [
+      "Huber alpha 8",
+      "Huber alpha 24"
+    ],
+    "selected": "Huber alpha 8",
+    "inner_cutoffs": [
+      "2014-06-07",
+      "2014-07-05",
+      "2014-08-02"
+    ],
+    "inner_linear_scores": [
+      [
+        127.2439611122859,
+        130.38311835605455
+      ],
+      [
+        147.03326533891902,
+        144.2988192740541
+      ],
+      [
+        165.39025554469595,
+        165.2505520805296
+      ]
+    ]
+  }
+}

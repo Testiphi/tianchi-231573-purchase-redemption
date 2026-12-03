@@ -1,0 +1,47 @@
+{
+  "code": "SUCCESS",
+  "data": {
+    "total": 1,
+    "list": [
+      {
+        "id": 110979,
+        "gmtCreate": "2019-04-12 15:39:54",
+        "gmtModified": "2019-04-12 15:39:54",
+        "userId": 1095279405932,
+        "postId": 53012,
+        "postUserId": 1095279403401,
+        "body": "<P>兄弟你提交过吗 有分数吗 我可以向你买吗</P><P><BR/></P>",
+        "isDeleted": false,
+        "isInternal": false,
+        "type": "COMMENT",
+        "isUp": false,
+        "upVote": 1,
+        "pictUrl": "https://ucc.alicdn.com/avatar/avatar3.jpg",
+        "replyCount": 0,
+        "floor": 110979,
+        "ip": "",
+        "status": 2,
+        "internal": false,
+        "up": false
+      }
+    ],
+    "pageNum": 1,
+    "pageSize": 100,
+    "size": 1,
+    "startRow": 1,
+    "endRow": 1,
+    "pages": 1,
+    "prePage": 0,
+    "nextPage": 0,
+    "isFirstPage": true,
+    "isLastPage": true,
+    "hasPreviousPage": false,
+    "hasNextPage": false,
+    "navigatePages": 8,
+    "navigatepageNums": [
+      1
+    ],
+    "navigateFirstPage": 1,
+    "navigateLastPage": 1
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "code": "SUCCESS",
+  "data": {
+    "notebookLab": {
+      "id": 49274,
+      "gmtCreate": "2019-05-16 21:52:15",
+      "gmtModified": "2020-11-16 20:32:25",
+      "userId": 1095279164540,
+      "title": "资金流入流出预测-挑战Baseline 得分120+思路分享",
+      "viewCount": 7279,
+      "commentCount": null,
+      "type": "PUBLIC",
+      "language": "PYTHON3",
+      "forkLabId": 0,
+      "description": "",
+      "postId": 57705,
+      "ownerView": 0,
+      "creatType": "FROMRACE",
+      "editorType": "TIANCHI",
+      "forkCount": 444,
+      "starCount": 75,
+      "points": 0,
+      "sensitiveWords": null,
+      "lastUpdateTime": null,
+      "draftTitle": null,
+      "draftStatus": null,
+      "ip": "",
+      "deleted": false
+    },
+    "notebookLabDraft": null,
+    "notebooks": [
+      {
+        "id": 52466,
+        "gmtCreate": "2019-05-29 20:35:28",
+        "gmtModified": "2019-05-29 20:35:28",
+        "labId": 49274,
+        "viewUrl": "\"\"",
+        "notebookUrl": "1095279164540/49274/3d59a930-820e-11e9-a9e9-6559858e5766.ipynb",
+        "version": 3,
+        "postId": 0,
+        "status": 3,
+        "datalabIds": null
+      }
+    ],
+    "userName": "Rriver",
+    "picUrl": "https://ucc.alicdn.com/avatar/avatar3.jpg",
+    "forkCount": 426,
+    "commentAndReplyCount": 17,
+    "notebookAppUrl": null,
+    "viewCount": 24332,
+    "starCount": 75,
+    "datalabCount": 2,
+    "raceName": "资金流入流出预测-挑战Baseline",
+    "raceId": 231573,
+    "ipLocation": null,
+    "star": false,
+    "user": false
+  }
+}

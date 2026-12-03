@@ -1,0 +1,59 @@
+{
+  "code": "SUCCESS",
+  "data": {
+    "notebookLab": {
+      "id": 99976,
+      "gmtCreate": "2020-06-17 15:13:45",
+      "gmtModified": "2020-11-16 16:30:50",
+      "userId": 1095279504588,
+      "title": "CNN：日期特征+历史数据作为特征，得分120+",
+      "viewCount": 532,
+      "commentCount": null,
+      "type": "PUBLIC",
+      "language": "PYTHON3",
+      "forkLabId": 0,
+      "description": "",
+      "postId": 113490,
+      "ownerView": 0,
+      "creatType": "FROMRACE",
+      "editorType": "TIANCHI",
+      "forkCount": 116,
+      "starCount": 9,
+      "points": 0,
+      "sensitiveWords": null,
+      "lastUpdateTime": null,
+      "draftTitle": null,
+      "draftStatus": null,
+      "ip": "",
+      "deleted": false
+    },
+    "notebookLabDraft": null,
+    "notebooks": [
+      {
+        "id": 107643,
+        "gmtCreate": "2020-06-17 15:41:10",
+        "gmtModified": "2020-06-17 15:41:10",
+        "labId": 99976,
+        "viewUrl": "\"\"",
+        "notebookUrl": "1095279504588/99976/e942e2a0-b06d-11ea-9cc6-c947bfde3dbe.ipynb",
+        "version": 3,
+        "postId": 0,
+        "status": 3,
+        "datalabIds": "11790"
+      }
+    ],
+    "userName": "YYG",
+    "picUrl": "https://ucc.alicdn.com/avatar/avatar3.jpg",
+    "forkCount": 113,
+    "commentAndReplyCount": 4,
+    "notebookAppUrl": null,
+    "viewCount": 6766,
+    "starCount": 9,
+    "datalabCount": 1,
+    "raceName": "资金流入流出预测-挑战Baseline",
+    "raceId": 231573,
+    "ipLocation": null,
+    "user": false,
+    "star": false
+  }
+}
