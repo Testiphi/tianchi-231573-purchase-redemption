@@ -1,0 +1,5 @@
+model,suite,fold_mean_pct,pooled_pct,max_ledger_diff_fen
+r3_b1_7channel_cusum_ledger,cv5,2.4523865204270408,2.44020012328041,0
+r3_b1_7channel_cusum_ledger,cv10,4.2765487040817955,4.2765487040817955,0
+r3_b4_eb_additive_cat4_hybrid,cv5,2.453642710288751,2.441714880449015,0
+r3_b4_eb_additive_cat4_hybrid,cv10,4.304072820512622,4.304072820512622,0
