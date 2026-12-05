@@ -1,0 +1,185 @@
+{
+  "scores": {
+    "cv4_lin": 171.04571248485382,
+    "cv4_pow15": 147.18456874146125,
+    "cv4_pow2": 129.71831212264607,
+    "cv4_exp": 133.86684159602294,
+    "cv5_pow15": 138.35500360528016,
+    "cv10_pow15": 135.3011724355212,
+    "cv10_pow2": 118.00728138587837,
+    "aug_pow15": 145.80642964400008
+  },
+  "shape_oracle_pow15": {
+    "cv4": {
+      "P": 152.28310147300874,
+      "R": 149.65244867014778,
+      "total": 150.8362424314352
+    },
+    "cv5": {
+      "P": 150.3573852418554,
+      "R": 138.65831909422027,
+      "total": 143.9228988606561
+    },
+    "cv10": {
+      "P": 151.68597057653025,
+      "R": 134.65593370871255,
+      "total": 142.31945029923054
+    }
+  },
+  "september_10k_CNY": {
+    "P_day": 246.54568823333338,
+    "R_day": 269.0771776666667,
+    "09/05": [
+      243.074661,
+      259.18028
+    ],
+    "09/06": [
+      149.92841,
+      174.629898
+    ],
+    "09/07": [
+      146.667455,
+      178.310471
+    ],
+    "09/08": [
+      167.641993,
+      190.130814
+    ],
+    "09/09": [
+      303.444811,
+      337.88823
+    ],
+    "09/28": [
+      193.375586,
+      287.65923
+    ],
+    "09/29": [
+      313.293279,
+      351.141611
+    ],
+    "09/30": [
+      232.566718,
+      284.978646
+    ],
+    "09/06-08_mean": [
+      154.74595266666668,
+      181.02372766666667
+    ]
+  },
+  "model_id": "r5_c1_ucm_stochastic_cn",
+  "verification": {
+    "replay_max_diff_fen": {
+      "r20140801": 0,
+      "r20140715": 0,
+      "r20140630": 0,
+      "r20140615": 0,
+      "r20140531": 0,
+      "r20140515": 0,
+      "r20140430": 0,
+      "r20140415": 0,
+      "r20140331": 0,
+      "r20140315": 0,
+      "m201408": 0,
+      "m201407": 0,
+      "m201406": 0,
+      "m201405": 0,
+      "m201404": 0
+    },
+    "september_replay_max_diff_fen": 0,
+    "september_qend_true_vs_false_max_diff_fen": 0,
+    "raw_prefix_and_poisoned_suffix_max_diff_fen": 0,
+    "raw_prefix_check_cutoff": "2014-08-01",
+    "september_break_purchase_max_abs_fen": 0,
+    "september_break_redeem_delta_fen": [
+      21718532,
+      21718531,
+      21718532,
+      21718531,
+      21718532,
+      15854527,
+      15854528,
+      15854528,
+      21718531,
+      21718532,
+      21718531,
+      21718532,
+      19546679,
+      19546678,
+      21718531,
+      21718532,
+      21718532,
+      21718532,
+      21718531,
+      19546678,
+      19546679,
+      21718532,
+      21718532,
+      21718532,
+      21718532,
+      21718532,
+      19546679,
+      21718531,
+      21718532,
+      21718532
+    ],
+    "september_details": {
+      "signal": {
+        "cohort_users": 100,
+        "users_bal_ge_10k": 66,
+        "missing_open_users": 4,
+        "missing_close_users": 2,
+        "opening_bal_fen": 703276084,
+        "closing_bal_fen": 555342652,
+        "frac_ge_10k": 0.66,
+        "remaining_bal_ratio": 0.7896509843494124,
+        "cohort_purchase_fen": 251494828,
+        "cohort_redeem_fen": 399428260,
+        "purchase_break_gate": 0.0,
+        "redeem_break_gate": 1.0,
+        "history_end": 20140831,
+        "reference_start": 20140526,
+        "reference_end": 20140817,
+        "history_rows": 1160704,
+        "cusum": 88.01472187946526,
+        "cusum_start": 0,
+        "p_gate": 0.0,
+        "r_gate": 1.0,
+        "hedge": 0.692412746087353,
+        "step_fen": 31366452.333333336
+      },
+      "state_fits": [
+        {
+          "process_variances": [
+            0.008040480583347722,
+            0.0014843964153872715,
+            2.473994025645453e-06
+          ],
+          "terminal_log_level": 19.40101272747334,
+          "state_effective_days": 0.4365073223603077
+        },
+        {
+          "process_variances": [
+            0.021108957787493374,
+            6.75486649199788e-05,
+            3.37743324599894e-05
+          ],
+          "terminal_log_level": 19.307818515669855,
+          "state_effective_days": 11.272697370501696,
+          "level_prior_weight": 0.06253136240222622,
+          "net_prior_fen": -10160491.12167949,
+          "net_gain": 0.38667030579704176,
+          "net_scale": 1.021193951453201
+        }
+      ]
+    }
+  },
+  "units": "predictions in fen, September summary in 10,000 CNY; pairs ordered purchase, redeem",
+  "cv4": "mean of April, May, July and August fold scores",
+  "oracle_grid": "independent per-fold/per-target hindsight scales 0.50..1.50 inclusive, step 0.02",
+  "target_checks": {
+    "cv4_pow15_ge145": true,
+    "cv10_pow15_ge135": true,
+    "cv4_P_oracle_ge151": true,
+    "cv10_P_oracle_ge151": true
+  }
+}

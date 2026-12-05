@@ -1,0 +1,159 @@
+{
+  "scores": {
+    "cv4_lin": 168.62200403510082,
+    "cv4_pow15": 143.7092450814069,
+    "cv4_pow2": 125.61844033762684,
+    "cv4_exp": 130.1199959913182,
+    "cv5_pow15": 135.45378003429414,
+    "cv10_pow15": 132.60912843200774,
+    "cv10_pow2": 115.25242258131308,
+    "aug_pow15": 144.53654288194747
+  },
+  "shape_oracle_pow15": {
+    "cv4": {
+      "P": 150.1454440012007,
+      "R": 149.46586139898733,
+      "total": 149.77167356998336
+    },
+    "cv5": {
+      "P": 147.33402576892848,
+      "R": 138.28754834378887,
+      "total": 142.3584631851017
+    },
+    "cv10": {
+      "P": 147.43761505516034,
+      "R": 136.31032542502584,
+      "total": 141.31760575858635
+    }
+  },
+  "september_10k_CNY": {
+    "P_day": 254.22443886666667,
+    "R_day": 261.4295236333333,
+    "09/05": [
+      250.040156,
+      248.923396
+    ],
+    "09/06": [
+      152.909904,
+      163.983461
+    ],
+    "09/07": [
+      153.451479,
+      168.291858
+    ],
+    "09/08": [
+      179.744951,
+      177.552712
+    ],
+    "09/09": [
+      309.011407,
+      331.613325
+    ],
+    "09/28": [
+      202.640652,
+      291.794269
+    ],
+    "09/29": [
+      341.24126,
+      328.689912
+    ],
+    "09/30": [
+      230.592614,
+      263.489993
+    ],
+    "09/06-08_mean": [
+      162.03544466666668,
+      169.942677
+    ]
+  },
+  "model_id": "r5_b2_city_behavioral_fastdow",
+  "verification": {
+    "replay_max_diff_fen": {
+      "r20140801": 0,
+      "r20140715": 0,
+      "r20140630": 0,
+      "r20140615": 0,
+      "r20140531": 0,
+      "r20140515": 0,
+      "r20140430": 0,
+      "r20140415": 0,
+      "r20140331": 0,
+      "r20140315": 0,
+      "m201408": 0,
+      "m201407": 0,
+      "m201406": 0,
+      "m201405": 0,
+      "m201404": 0
+    },
+    "september_replay_max_diff_fen": 0,
+    "september_qend_true_vs_false_max_diff_fen": 0,
+    "raw_prefix_and_poisoned_suffix_max_diff_fen": 0,
+    "raw_prefix_check_cutoff": "2014-08-01",
+    "september_break_purchase_max_abs_fen": 0,
+    "september_break_redeem_delta_fen": [
+      21718532,
+      21718531,
+      21718531,
+      21718531,
+      21718532,
+      15854528,
+      15854528,
+      15854528,
+      21718531,
+      21718531,
+      21718531,
+      21718531,
+      19546678,
+      19546678,
+      21718531,
+      21718531,
+      21718532,
+      21718531,
+      21718531,
+      19546679,
+      19546678,
+      21718532,
+      21718531,
+      21718531,
+      21718531,
+      21718531,
+      19546679,
+      21718532,
+      21718532,
+      21718532
+    ],
+    "september_details": {
+      "signal": {
+        "cohort_users": 100,
+        "users_bal_ge_10k": 66,
+        "missing_open_users": 4,
+        "missing_close_users": 2,
+        "opening_bal_fen": 703276084,
+        "closing_bal_fen": 555342652,
+        "frac_ge_10k": 0.66,
+        "remaining_bal_ratio": 0.7896509843494124,
+        "cohort_purchase_fen": 251494828,
+        "cohort_redeem_fen": 399428260,
+        "purchase_break_gate": 0.0,
+        "redeem_break_gate": 1.0,
+        "history_end": 20140831,
+        "reference_start": 20140526,
+        "reference_end": 20140817,
+        "history_rows": 1160704,
+        "cusum": 88.01472187946526,
+        "cusum_start": 0,
+        "p_gate": 0.0,
+        "r_gate": 1.0,
+        "hedge": 0.692412746087353,
+        "step_fen": 31366452.333333336
+      },
+      "city_count": 7,
+      "tier_count": 4,
+      "city_weight": 0.55,
+      "tier_weight": 0.45
+    }
+  },
+  "units": "predictions in fen, September summary in 10,000 CNY; pairs ordered purchase, redeem",
+  "cv4": "mean of April, May, July and August fold scores",
+  "oracle_grid": "independent per-fold/per-target hindsight scales 0.50..1.50 inclusive, step 0.02"
+}
