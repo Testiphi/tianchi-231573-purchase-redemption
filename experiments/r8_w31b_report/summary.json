@@ -1,0 +1,366 @@
+{
+  "workstream": "W31B",
+  "paradigm": "Paradigm 2: True Standalone State-Space & SARIMAX/ETS",
+  "anti_clone_audit": {
+    "module": "src/models/r8_statespace_standalone.py",
+    "imports": [
+      "__future__.annotations",
+      "numpy",
+      "pandas",
+      "pathlib.Path",
+      "src.calendar_cn.build_calendar_df",
+      "src.cv.PREDICTIONS",
+      "src.data.ROOT",
+      "src.data.TARGETS",
+      "src.metrics.score_pow15",
+      "statsmodels.tsa.holtwinters.ExponentialSmoothing",
+      "statsmodels.tsa.seasonal.STL",
+      "statsmodels.tsa.statespace.sarimax.SARIMAX",
+      "statsmodels.tsa.statespace.structural.UnobservedComponents",
+      "typing.Any",
+      "warnings"
+    ],
+    "violations": [],
+    "anti_clone_pass": true
+  },
+  "cross_model_diversity": {
+    "mja_resid_corr_P_c1_vs_c2": 0.9944308970071436,
+    "mja_resid_corr_R_c1_vs_c2": 0.9721550294489719,
+    "r6_a1_MJA": 135.58461374804972,
+    "ensemble_50_50_r6_c1_MJA": 137.02658501492928,
+    "ensemble_50_50_r6_c2_MJA": 135.15601731720446,
+    "ensemble_equal_r6_c1_c2_MJA": 135.83801088050532
+  },
+  "models": {
+    "r8_c1_standalone_ucm_cn": {
+      "benchmark": {
+        "lin": 176.64907796367447,
+        "pow15": 153.33965182078052,
+        "pow2": 136.2292127121526,
+        "exp": 140.0968639239126,
+        "cos": 184.82388703665137,
+        "m4": 128.95174506391086,
+        "m5": 151.37646821483605,
+        "m6": 90.7141985691323,
+        "m7": 127.15149269865643,
+        "m8": 130.15967722296523,
+        "MJA": 136.2292127121526,
+        "CV4": 134.40984580009214,
+        "C10m": 134.1092444571612,
+        "C10a": 122.37516496441704,
+        "CV10_mature_w27a": 123.11427450157085,
+        "SH10": 126.51295308995597,
+        "r20140615": 103.61412866077481,
+        "bP_mean_pct": -3.7393105987853814,
+        "bR_mean_pct": -2.1825871604193448
+      },
+      "cv4_slices_and_bias": {
+        "makeup_workday": 115.19023179038741,
+        "normal_weekend": 126.39175674446804,
+        "normal_workday": 138.25847360354715,
+        "post_holiday_return": 131.62150951252127,
+        "pre_holiday_workday": 138.60071873336528,
+        "statutory_holiday": 126.36659606044996,
+        "Mon_P_med_pct": -9.261627828183732,
+        "Fri_P_med_pct": -3.2744308174205816,
+        "Sat_R_med_pct": -0.42673967812853486,
+        "bias_P_med_pct": -2.2883620368159607,
+        "bias_R_med_pct": 0.2724651772341602,
+        "bias_P_mean_pct": -3.7393105987853814,
+        "bias_R_mean_pct": -2.1825871604193448
+      },
+      "diversity_vs_r6_a1": {
+        "mja_resid_corr_P_vs_r6_a1": 0.8914454826281704,
+        "mja_resid_corr_R_vs_r6_a1": 0.9332978860959183,
+        "mja_log_resid_corr_P_vs_r6_a1": 0.9131131252867022,
+        "mja_log_resid_corr_R_vs_r6_a1": 0.9400302202715771,
+        "ensemble_50_50_with_r6_a1_MJA": 137.02658501492928
+      },
+      "quality_gates": {
+        "MJA_ge_133_5": true,
+        "CV4_ge_133_5": true,
+        "C10m_ge_133_0": true,
+        "C10a_ge_119_5": true,
+        "SH10_ge_122_0": true,
+        "bias_P_abs_lt_4_0": true,
+        "bias_R_abs_lt_2_5": true,
+        "corr_P_vs_r6_lt_0_945": true,
+        "corr_R_vs_r6_lt_0_945": true,
+        "zero_leakage_replay_and_flip": true,
+        "gate_increment_8_18_wan": true,
+        "anti_clone_imports": true
+      },
+      "audits": {
+        "replay_m201406_2014-05-31_max_fen": 0.0,
+        "replay_m201408_2014-07-31_max_fen": 0.0,
+        "replay_test_201409_2014-08-31_max_fen": 0.0,
+        "future_quarter_flip_max_fen": 0.0,
+        "gate_purchase_max_diff_fen": 0.0,
+        "gate_on_minus_off_wan_yuan": {
+          "mean": [
+            0.0,
+            15.134306152683001
+          ],
+          "min": [
+            0.0,
+            11.55250277949661
+          ],
+          "max": [
+            0.0,
+            15.825346273283035
+          ]
+        },
+        "gate_increment_in_8_18_wan": true,
+        "sep_t2_above_t1_midautumn_P": true,
+        "sep_t2_above_t1_national_P": true,
+        "sep_0909_P_vs_normal_tue_ratio": 1.0283457128300182,
+        "sep_0909_R_vs_normal_tue_ratio": 1.107780130728541,
+        "sep_0909_not_slashed": true
+      },
+      "september": {
+        "mean_wan_yuan": [
+          248.77321245117835,
+          251.23961279793144
+        ],
+        "normal_weekend_to_workday": [
+          0.5731849485491142,
+          0.6685327264788736
+        ],
+        "key_dates_wan_yuan": {
+          "2014-09-01": [
+            397.02,
+            327.61
+          ],
+          "2014-09-04": [
+            314.79,
+            285.34
+          ],
+          "2014-09-05": [
+            229.82,
+            254.89
+          ],
+          "2014-09-06": [
+            150.58,
+            166.47
+          ],
+          "2014-09-07": [
+            148.37,
+            170.37
+          ],
+          "2014-09-08": [
+            167.25,
+            174.18
+          ],
+          "2014-09-09": [
+            291.47,
+            302.53
+          ],
+          "2014-09-10": [
+            330.44,
+            282.84
+          ],
+          "2014-09-13": [
+            168.77,
+            176.09
+          ],
+          "2014-09-14": [
+            166.28,
+            179.86
+          ],
+          "2014-09-16": [
+            305.07,
+            267.56
+          ],
+          "2014-09-20": [
+            170.53,
+            177.11
+          ],
+          "2014-09-21": [
+            156.88,
+            182.15
+          ],
+          "2014-09-23": [
+            261.81,
+            278.63
+          ],
+          "2014-09-28": [
+            246.91,
+            293.53
+          ],
+          "2014-09-29": [
+            347.08,
+            342.88
+          ],
+          "2014-09-30": [
+            200.17,
+            276.89
+          ]
+        }
+      }
+    },
+    "r8_c2_standalone_sarimax_ets_cn": {
+      "benchmark": {
+        "lin": 174.30963713875101,
+        "pow15": 150.96012587799885,
+        "pow2": 133.8427329095766,
+        "exp": 137.84381961910586,
+        "cos": 182.13332656659136,
+        "m4": 132.4729675513142,
+        "m5": 146.88495435781294,
+        "m6": 86.56947055557586,
+        "m7": 122.5236958663063,
+        "m8": 132.11954850461052,
+        "MJA": 133.8427329095766,
+        "CV4": 133.500291570011,
+        "C10m": 131.75724641899873,
+        "C10a": 119.23827614240818,
+        "CV10_mature_w27a": 119.4951826155268,
+        "SH10": 122.92637026214628,
+        "r20140615": 98.96877923790376,
+        "bP_mean_pct": -3.7317008878506495,
+        "bR_mean_pct": -1.861015146653897
+      },
+      "cv4_slices_and_bias": {
+        "makeup_workday": 103.24838900919781,
+        "normal_weekend": 125.31703065768819,
+        "normal_workday": 137.686185830593,
+        "post_holiday_return": 220.39064004651436,
+        "pre_holiday_workday": 124.61565630872856,
+        "statutory_holiday": 115.99788816278163,
+        "Mon_P_med_pct": -9.20227177866439,
+        "Fri_P_med_pct": -4.6384732174776016,
+        "Sat_R_med_pct": -0.9669341202256265,
+        "bias_P_med_pct": -3.082699331230554,
+        "bias_R_med_pct": -1.182158648391074,
+        "bias_P_mean_pct": -3.7317008878506495,
+        "bias_R_mean_pct": -1.861015146653897
+      },
+      "diversity_vs_r6_a1": {
+        "mja_resid_corr_P_vs_r6_a1": 0.8624047269387868,
+        "mja_resid_corr_R_vs_r6_a1": 0.9118935012407974,
+        "mja_log_resid_corr_P_vs_r6_a1": 0.8859369894047209,
+        "mja_log_resid_corr_R_vs_r6_a1": 0.9196880554173821,
+        "ensemble_50_50_with_r6_a1_MJA": 135.15601731720446
+      },
+      "quality_gates": {
+        "MJA_ge_132_0": true,
+        "C10m_ge_131_5": true,
+        "bias_P_abs_lt_4_0": true,
+        "bias_R_abs_lt_2_5": true,
+        "corr_P_vs_r6_lt_0_92": true,
+        "corr_R_vs_r6_lt_0_92": true,
+        "zero_leakage_replay_and_flip": true,
+        "gate_increment_8_18_wan": true,
+        "anti_clone_imports": true
+      },
+      "audits": {
+        "replay_m201406_2014-05-31_max_fen": 0.0,
+        "replay_m201408_2014-07-31_max_fen": 0.0,
+        "replay_test_201409_2014-08-31_max_fen": 0.0,
+        "future_quarter_flip_max_fen": 0.0,
+        "gate_purchase_max_diff_fen": 0.0,
+        "gate_on_minus_off_wan_yuan": {
+          "mean": [
+            0.0,
+            15.134306152682996
+          ],
+          "min": [
+            0.0,
+            11.55250277949661
+          ],
+          "max": [
+            0.0,
+            15.825346273283035
+          ]
+        },
+        "gate_increment_in_8_18_wan": true,
+        "sep_t2_above_t1_midautumn_P": true,
+        "sep_t2_above_t1_national_P": true,
+        "sep_0909_P_vs_normal_tue_ratio": 1.0367009543498698,
+        "sep_0909_R_vs_normal_tue_ratio": 1.1036193974456139,
+        "sep_0909_not_slashed": true
+      },
+      "september": {
+        "mean_wan_yuan": [
+          251.77999466079046,
+          252.69026576062237
+        ],
+        "normal_weekend_to_workday": [
+          0.5834522412661104,
+          0.6693766169517704
+        ],
+        "key_dates_wan_yuan": {
+          "2014-09-01": [
+            411.22,
+            328.6
+          ],
+          "2014-09-04": [
+            310.47,
+            281.07
+          ],
+          "2014-09-05": [
+            231.07,
+            250.08
+          ],
+          "2014-09-06": [
+            151.88,
+            164.46
+          ],
+          "2014-09-07": [
+            151.29,
+            167.08
+          ],
+          "2014-09-08": [
+            174.59,
+            173.81
+          ],
+          "2014-09-09": [
+            295.13,
+            304.32
+          ],
+          "2014-09-10": [
+            334.15,
+            295.5
+          ],
+          "2014-09-13": [
+            172.45,
+            186.15
+          ],
+          "2014-09-14": [
+            172.33,
+            186.49
+          ],
+          "2014-09-16": [
+            306.1,
+            268.34
+          ],
+          "2014-09-20": [
+            173.59,
+            171.62
+          ],
+          "2014-09-21": [
+            161.84,
+            177.51
+          ],
+          "2014-09-23": [
+            263.26,
+            283.16
+          ],
+          "2014-09-28": [
+            249.67,
+            295.04
+          ],
+          "2014-09-29": [
+            361.33,
+            331.25
+          ],
+          "2014-09-30": [
+            201.14,
+            264.67
+          ]
+        }
+      }
+    }
+  },
+  "all_gates_passed": true
+}
