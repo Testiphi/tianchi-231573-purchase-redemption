@@ -1,0 +1,4834 @@
+{
+  "pools_standalone": {
+    "purchase": {
+      "r11_periodic": [
+        "r6_a1_decoupled_eb_cn",
+        "r8_a1_clean_pf_macro_log_cn",
+        "r8_a2_clean_eb_channel_dow_cn"
+      ],
+      "r11_accounting_kalman": [
+        "r11_c1_accounting_ucm_cn"
+      ],
+      "r11_micro_ledger": [
+        "r2_s2_tier_noqend_surgical",
+        "r6_b2_city_x_7channel_accounting"
+      ],
+      "r11_gam_ml": [
+        "r6_d1_spline_gam_decoupled_cn",
+        "r2_s5_gam_noqend_surgical"
+      ]
+    },
+    "redeem": {
+      "r11_periodic": [
+        "r6_a1_decoupled_eb_cn",
+        "r8_a1_clean_pf_macro_log_cn",
+        "r8_a2_clean_eb_channel_dow_cn"
+      ],
+      "r11_accounting_kalman": [
+        "r11_c1_accounting_ucm_cn"
+      ],
+      "r11_micro_ledger": [
+        "r3_b2_tier_x_channel_break",
+        "r6_b2_city_x_7channel_accounting",
+        "r3_b1_7channel_cusum_ledger"
+      ],
+      "r11_gam_ml": [
+        "r6_d1_spline_gam_decoupled_cn",
+        "r2_s5_gam_noqend_surgical"
+      ]
+    }
+  },
+  "pools_blended": {
+    "purchase": {
+      "r11_periodic": [
+        "r6_a1_decoupled_eb_cn",
+        "r8_a1_clean_pf_macro_log_cn",
+        "r8_a2_clean_eb_channel_dow_cn"
+      ],
+      "r11_accounting_kalman": [
+        "r6_c1_ucm_decoupled_cn",
+        "r11_c1_accounting_ucm_cn"
+      ],
+      "r11_micro_ledger": [
+        "r2_s2_tier_noqend_surgical",
+        "r6_b2_city_x_7channel_accounting"
+      ],
+      "r11_gam_ml": [
+        "r6_d1_spline_gam_decoupled_cn",
+        "r2_s5_gam_noqend_surgical"
+      ]
+    },
+    "redeem": {
+      "r11_periodic": [
+        "r6_a1_decoupled_eb_cn",
+        "r8_a1_clean_pf_macro_log_cn",
+        "r8_a2_clean_eb_channel_dow_cn"
+      ],
+      "r11_accounting_kalman": [
+        "r6_c1_ucm_decoupled_cn",
+        "r11_c1_accounting_ucm_cn"
+      ],
+      "r11_micro_ledger": [
+        "r3_b2_tier_x_channel_break",
+        "r6_b2_city_x_7channel_accounting",
+        "r3_b1_7channel_cusum_ledger"
+      ],
+      "r11_gam_ml": [
+        "r6_d1_spline_gam_decoupled_cn",
+        "r2_s5_gam_noqend_surgical"
+      ]
+    }
+  },
+  "reg_grid_calm": [
+    25.0,
+    100.0,
+    1000000.0
+  ],
+  "prior_struct": {
+    "purchase": [
+      0.38,
+      0.32,
+      0.18,
+      0.12
+    ],
+    "redeem": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  },
+  "empty_inner_splits": 0,
+  "overlapping_training_dates": 0,
+  "paradigm_correlations": {
+    "standalone": {
+      "corr_purchase": [
+        [
+          1.0,
+          0.9742464322303338,
+          0.9066805549543001,
+          0.8696369735118972
+        ],
+        [
+          0.9742464322303339,
+          1.0,
+          0.9479648272103255,
+          0.9184986635772889
+        ],
+        [
+          0.9066805549543,
+          0.9479648272103255,
+          1.0,
+          0.9840744837707615
+        ],
+        [
+          0.8696369735118972,
+          0.9184986635772888,
+          0.9840744837707615,
+          0.9999999999999999
+        ]
+      ],
+      "corr_redeem": [
+        [
+          1.0,
+          0.9930980816588505,
+          0.9584534063646603,
+          0.9480036906014219
+        ],
+        [
+          0.9930980816588506,
+          1.0,
+          0.9587886966383817,
+          0.9537097538929967
+        ],
+        [
+          0.9584534063646603,
+          0.9587886966383817,
+          1.0,
+          0.9873477731494555
+        ],
+        [
+          0.9480036906014218,
+          0.9537097538929968,
+          0.9873477731494555,
+          1.0
+        ]
+      ],
+      "corr_mean": [
+        [
+          1.0,
+          0.9836722569445921,
+          0.9325669806594802,
+          0.9088203320566595
+        ],
+        [
+          0.9836722569445923,
+          1.0,
+          0.9533767619243536,
+          0.9361042087351428
+        ],
+        [
+          0.9325669806594801,
+          0.9533767619243536,
+          1.0,
+          0.9857111284601086
+        ],
+        [
+          0.9088203320566595,
+          0.9361042087351428,
+          0.9857111284601086,
+          1.0
+        ]
+      ],
+      "max_off_mean": 0.9857111284601086,
+      "min_off_mean": 0.9088203320566595,
+      "p1_p2_corr_p": 0.9742464322303338,
+      "p1_p2_corr_r": 0.9930980816588505,
+      "p3_p4_corr_mean": 0.9857111284601086,
+      "cross_core_vs_diverse_max": 0.9533767619243536
+    },
+    "blended": {
+      "corr_purchase": [
+        [
+          1.0,
+          0.9908319274587808,
+          0.9066805549543001,
+          0.8696369735118972
+        ],
+        [
+          0.9908319274587809,
+          1.0,
+          0.9362140958032618,
+          0.9019489989812708
+        ],
+        [
+          0.9066805549543,
+          0.9362140958032618,
+          1.0,
+          0.9840744837707615
+        ],
+        [
+          0.8696369735118972,
+          0.9019489989812708,
+          0.9840744837707615,
+          0.9999999999999999
+        ]
+      ],
+      "corr_redeem": [
+        [
+          1.0,
+          0.9958162596376279,
+          0.9584534063646603,
+          0.9480036906014219
+        ],
+        [
+          0.9958162596376279,
+          1.0,
+          0.9612548138728559,
+          0.9543130613160139
+        ],
+        [
+          0.9584534063646603,
+          0.9612548138728558,
+          1.0,
+          0.9873477731494555
+        ],
+        [
+          0.9480036906014218,
+          0.9543130613160139,
+          0.9873477731494555,
+          1.0
+        ]
+      ],
+      "corr_mean": [
+        [
+          1.0,
+          0.9933240935482044,
+          0.9325669806594802,
+          0.9088203320566595
+        ],
+        [
+          0.9933240935482044,
+          1.0,
+          0.9487344548380588,
+          0.9281310301486423
+        ],
+        [
+          0.9325669806594801,
+          0.9487344548380587,
+          1.0,
+          0.9857111284601086
+        ],
+        [
+          0.9088203320566595,
+          0.9281310301486423,
+          0.9857111284601086,
+          1.0
+        ]
+      ],
+      "max_off_mean": 0.9933240935482044,
+      "min_off_mean": 0.9088203320566595,
+      "p1_p2_corr_p": 0.9908319274587808,
+      "p1_p2_corr_r": 0.9958162596376279,
+      "p3_p4_corr_mean": 0.9857111284601086,
+      "cross_core_vs_diverse_max": 0.9487344548380588
+    }
+  },
+  "folds": {
+    "m201404": {
+      "train_folds": [
+        "m201405",
+        "m201407",
+        "m201408",
+        "r20140430",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201405": 0.18333333333333335,
+        "m201407": 0.18333333333333335,
+        "m201408": 0.18333333333333335,
+        "r20140430": 0.1125,
+        "r20140630": 0.1125,
+        "r20140715": 0.1125,
+        "r20140801": 0.1125
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [
+        "2014-04-08"
+      ],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4101794029786676,
+              0.3521388202765285,
+              0.14377790049212394,
+              0.09390387625268008
+            ],
+            "event": [
+              0.31993993432336076,
+              0.27466827981569225,
+              0.22214676238385667,
+              0.18324502347709049
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1081101987598214
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.24999988931486183,
+              0.24999964730646282,
+              0.250000282002693,
+              0.2500001813759824
+            ],
+            "event": [
+              0.19499991366559224,
+              0.194999724899041,
+              0.3050002199621005,
+              0.30500014147326626
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999960147
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.409333694806911,
+              0.3517536551218568,
+              0.1441060772364863,
+              0.09480657283474596
+            ],
+            "event": [
+              0.3192802819493906,
+              0.2743678509950483,
+              0.22240274024445933,
+              0.18394912681110187
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1148809651362073
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2499999021194261,
+              0.2499996485769729,
+              0.25000028144528297,
+              0.25000016785831797
+            ],
+            "event": [
+              0.19499992365315236,
+              0.19499972589003886,
+              0.3050002195273207,
+              0.305000130929488
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999961524
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.41305842967250983,
+              0.3526550069202873,
+              0.14455284872047727,
+              0.08973371468672546
+            ],
+            "event": [
+              0.3221855751445577,
+              0.2750709053978241,
+              0.22275122200197228,
+              0.17999229745564588
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.0870820860320207
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2499995863672081,
+              0.24999948091482424,
+              0.2500004327539464,
+              0.2500004999640213
+            ],
+            "event": [
+              0.19499967736642232,
+              0.1949995951135629,
+              0.3050003375480782,
+              0.3050003899719366
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999859552
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.325508837796222,
+              0.44841430011175304,
+              0.12058958503329957,
+              0.10548727705872557
+            ],
+            "event": [
+              0.25389689348105315,
+              0.3497631540871674,
+              0.20405987632597367,
+              0.19228007610580594
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.005703608126888
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.24443584979968228,
+              0.22501892053552827,
+              0.27041092516278536,
+              0.2601343045020042
+            ],
+            "event": [
+              0.19065996284375217,
+              0.17551475801771205,
+              0.3209205216269726,
+              0.31290475751156327
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.981298660256847
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "m201405": {
+      "train_folds": [
+        "m201407",
+        "m201408",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201407": 0.275,
+        "m201408": 0.275,
+        "r20140630": 0.15,
+        "r20140715": 0.15,
+        "r20140801": 0.15
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 1,
+      "overlapping_dates": 0,
+      "post_dates": [
+        "2014-05-04"
+      ],
+      "makeup_dates": [
+        "2014-05-04"
+      ],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.38000048374102413,
+              0.3200007136801068,
+              0.17999946673719683,
+              0.11999933584167227
+            ],
+            "event": [
+              0.29640037731799884,
+              0.2496005566704833,
+              0.25039958405501356,
+              0.20359948195650437
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059890629229006
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2283048013034303,
+              0.23227349477041068,
+              0.2713119345981072,
+              0.26810976932805164
+            ],
+            "event": [
+              0.17807774501667564,
+              0.18117332592092034,
+              0.32162330898652364,
+              0.3191256200758803
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.9750830199313274
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800004669547037,
+              0.3200007145550262,
+              0.1799994669320434,
+              0.1199993515582267
+            ],
+            "event": [
+              0.29640036422466887,
+              0.24960055735292044,
+              0.2503995842069939,
+              0.20359949421541684
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059891598539105
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2287668978472266,
+              0.23253104415226614,
+              0.2711568878880335,
+              0.26754517011247386
+            ],
+            "event": [
+              0.17843818032083675,
+              0.18137421443876758,
+              0.3215023725526661,
+              0.31868523268772964
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.9759620341881474
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800004895712004,
+              0.3200007188772446,
+              0.17999951501335948,
+              0.11999927653819552
+            ],
+            "event": [
+              0.29640038186553636,
+              0.24960056072425083,
+              0.2503996217104204,
+              0.2035994356997925
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405988936431304
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.22826107645618857,
+              0.23490116044164916,
+              0.2704281401384689,
+              0.2664096229636933
+            ],
+            "event": [
+              0.1780436396358271,
+              0.18322290514448636,
+              0.32093394930800573,
+              0.31779950591168077
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.977928220416716
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2771182759922235,
+              0.45,
+              0.17179267338702855,
+              0.10108905062074808
+            ],
+            "event": [
+              0.21615225527393434,
+              0.35100000000000003,
+              0.24399828524188227,
+              0.18884945948418352
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.1345382267016557
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.21761941803348228,
+              0.23689565227851558,
+              0.2804718926716669,
+              0.2650130370163354
+            ],
+            "event": [
+              0.16974314606611618,
+              0.18477860877724217,
+              0.3287680762839002,
+              0.3167101688727416
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.962370892457394
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "m201406": {
+      "train_folds": [
+        "m201405",
+        "m201407",
+        "m201408",
+        "r20140415",
+        "r20140430",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201405": 0.18333333333333335,
+        "m201407": 0.18333333333333335,
+        "m201408": 0.18333333333333335,
+        "r20140415": 0.09,
+        "r20140430": 0.09,
+        "r20140630": 0.09,
+        "r20140715": 0.09,
+        "r20140801": 0.09
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [
+        "2014-06-03"
+      ],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4106732805931509,
+              0.34828854817705185,
+              0.14472843558805812,
+              0.09630973564173911
+            ],
+            "event": [
+              0.3203251588626577,
+              0.27166506757810044,
+              0.22288817975868536,
+              0.1851215938005565
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1232495998300718
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25000014196827036,
+              0.24999954823637652,
+              0.2500003254026885,
+              0.24999998439266455
+            ],
+            "event": [
+              0.1950001107352509,
+              0.1949996476243737,
+              0.30500025381409707,
+              0.30499998782627835
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999947145
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.40945978439598807,
+              0.3479652624598103,
+              0.1453168397791453,
+              0.09725811336505631
+            ],
+            "event": [
+              0.3193786318288707,
+              0.27141290471865204,
+              0.22334713502773335,
+              0.18586132842474393
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1317208348306975
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500001561469524,
+              0.24999955420619815,
+              0.2500003172955214,
+              0.249999972351328
+            ],
+            "event": [
+              0.1950001217946229,
+              0.19499965228083457,
+              0.3050002474905067,
+              0.30499997843403587
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.999999999994807
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.411418845665558,
+              0.3478101006879501,
+              0.14777444451022326,
+              0.09299660913626867
+            ],
+            "event": [
+              0.3209066996191352,
+              0.2712918785366011,
+              0.22526406671797417,
+              0.18253735512628955
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1179554816726434
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.24999985811845932,
+              0.24999950326440748,
+              0.2500003649374375,
+              0.25000027367969574
+            ],
+            "event": [
+              0.19499988933239829,
+              0.19499961254623785,
+              0.30500028465120127,
+              0.3050002134701627
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999924
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3477033961680341,
+              0.4254804634592659,
+              0.11745142802491894,
+              0.10936471234778099
+            ],
+            "event": [
+              0.2712086490110666,
+              0.3318747614982274,
+              0.20161211385943678,
+              0.19530447563126918
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.0516949053382145
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.26981257654800095,
+              0.22168013158728686,
+              0.25896601312386897,
+              0.24954127874084342
+            ],
+            "event": [
+              0.21045380970744074,
+              0.17291050263808375,
+              0.3119934902366178,
+              0.30464219741785786
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.9797010896154337
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "m201407": {
+      "train_folds": [
+        "m201405",
+        "m201408",
+        "r20140415",
+        "r20140430",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201405": 0.275,
+        "m201408": 0.275,
+        "r20140415": 0.15,
+        "r20140430": 0.15,
+        "r20140801": 0.15
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.38000045777096664,
+              0.3200003789025393,
+              0.17999941229350802,
+              0.11999975103298605
+            ],
+            "event": [
+              0.296400357061354,
+              0.24960029554398067,
+              0.25039954158893624,
+              0.20359980580572912
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059908488542
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500007050933141,
+              0.2499995541660396,
+              0.25000009817252916,
+              0.24999964256811705
+            ],
+            "event": [
+              0.19500054997278501,
+              0.1949996522495109,
+              0.30500007657457273,
+              0.3049997212031313
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999866676
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.38000045977182595,
+              0.32000037686511024,
+              0.1799994087321956,
+              0.11999975463086816
+            ],
+            "event": [
+              0.29640035862202424,
+              0.249600293954786,
+              0.2503995388111126,
+              0.20359980861207716
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405990851196159
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500007238844734,
+              0.24999956347509245,
+              0.25000008659147527,
+              0.2499996260489589
+            ],
+            "event": [
+              0.19500056462988927,
+              0.1949996595105721,
+              0.30500006754135073,
+              0.30499970831818796
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999862093
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800004914840013,
+              0.32000026066737364,
+              0.1799995943240856,
+              0.11999965352453948
+            ],
+            "event": [
+              0.296400383357521,
+              0.24960020332055144,
+              0.2503996835727868,
+              0.2035997297491408
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.40599094072984
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25000070529240764,
+              0.2499996943631437,
+              0.24999996198672875,
+              0.2499996383577199
+            ],
+            "event": [
+              0.19500055012807796,
+              0.1949997616032521,
+              0.30499997034964843,
+              0.30499971791902153
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999884306
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4207965818977392,
+              0.2987221919740734,
+              0.13395571594225306,
+              0.1465255101859344
+            ],
+            "event": [
+              0.3282213338802366,
+              0.23300330973977726,
+              0.2144854584349574,
+              0.22428989794502885
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.2709821947446245
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3281724757006783,
+              0.2157273020296307,
+              0.22751657991603225,
+              0.22858364235365872
+            ],
+            "event": [
+              0.2559745310465291,
+              0.16826729558311196,
+              0.28746293233450515,
+              0.2882952410358538
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.8722210674229833
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "m201408": {
+      "train_folds": [
+        "m201405",
+        "m201407",
+        "r20140415",
+        "r20140430",
+        "r20140630"
+      ],
+      "fold_masses": {
+        "m201405": 0.275,
+        "m201407": 0.275,
+        "r20140415": 0.15,
+        "r20140430": 0.15,
+        "r20140630": 0.15
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4344504482228557,
+              0.3622554883903781,
+              0.11939955561169671,
+              0.0838945077750696
+            ],
+            "event": [
+              0.3388713496138275,
+              0.2825592809444949,
+              0.20313165337712344,
+              0.17543771606455427
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 2.9302245568356153
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500005240378433,
+              0.24999956212769747,
+              0.2500002103246454,
+              0.24999970350981385
+            ],
+            "event": [
+              0.19500040874951777,
+              0.19499965845960404,
+              0.30500016405322344,
+              0.30499976873765483
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999904237
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.431263544379566,
+              0.36144817808868723,
+              0.12134108190752864,
+              0.08594719562421811
+            ],
+            "event": [
+              0.3363855646160615,
+              0.281929578909176,
+              0.20464604388787233,
+              0.17703881258689014
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 2.9520852177674928
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25000053738909417,
+              0.24999956863312822,
+              0.25000019915914984,
+              0.2499996948186278
+            ],
+            "event": [
+              0.19500041916349345,
+              0.19499966353384002,
+              0.3050001553441369,
+              0.3049997619585297
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.999999999990277
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4322609884136024,
+              0.3665519903452677,
+              0.1210105440196267,
+              0.08017647722150323
+            ],
+            "event": [
+              0.33716357096260985,
+              0.2859105524693088,
+              0.20438822433530884,
+              0.1725376522327725
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 2.9215697900009006
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.250000088022278,
+              0.24999947529612856,
+              0.25000026978576306,
+              0.2500001668958304
+            ],
+            "event": [
+              0.19500006865737687,
+              0.19499959073098028,
+              0.3050002104328952,
+              0.3050001301787477
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.99999999999386
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3952573643413456,
+              0.43820542418010155,
+              0.08,
+              0.08653721147855291
+            ],
+            "event": [
+              0.3083007441862496,
+              0.3418002308604792,
+              0.1724,
+              0.17749902495327127
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 2.761354874188255
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.29530632243673527,
+              0.21297738221308318,
+              0.250418400012244,
+              0.2412978953379376
+            ],
+            "event": [
+              0.23033893150065352,
+              0.16612235812620488,
+              0.30532635200955033,
+              0.29821235836359133
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.9447850213403455
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "r20140315": {
+      "train_folds": [
+        "m201405",
+        "m201407",
+        "m201408",
+        "r20140415",
+        "r20140430",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201405": 0.18333333333333335,
+        "m201407": 0.18333333333333335,
+        "m201408": 0.18333333333333335,
+        "r20140415": 0.09,
+        "r20140430": 0.09,
+        "r20140630": 0.09,
+        "r20140715": 0.09,
+        "r20140801": 0.09
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [
+        "2014-04-08"
+      ],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4106732805931509,
+              0.34828854817705185,
+              0.14472843558805812,
+              0.09630973564173911
+            ],
+            "event": [
+              0.3203251588626577,
+              0.27166506757810044,
+              0.22288817975868536,
+              0.1851215938005565
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1232495998300718
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25000014196827036,
+              0.24999954823637652,
+              0.2500003254026885,
+              0.24999998439266455
+            ],
+            "event": [
+              0.1950001107352509,
+              0.1949996476243737,
+              0.30500025381409707,
+              0.30499998782627835
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999947145
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.40945978439598807,
+              0.3479652624598103,
+              0.1453168397791453,
+              0.09725811336505631
+            ],
+            "event": [
+              0.3193786318288707,
+              0.27141290471865204,
+              0.22334713502773335,
+              0.18586132842474393
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1317208348306975
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500001561469524,
+              0.24999955420619815,
+              0.2500003172955214,
+              0.249999972351328
+            ],
+            "event": [
+              0.1950001217946229,
+              0.19499965228083457,
+              0.3050002474905067,
+              0.30499997843403587
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.999999999994807
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.411418845665558,
+              0.3478101006879501,
+              0.14777444451022326,
+              0.09299660913626867
+            ],
+            "event": [
+              0.3209066996191352,
+              0.2712918785366011,
+              0.22526406671797417,
+              0.18253735512628955
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1179554816726434
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.24999985811845932,
+              0.24999950326440748,
+              0.2500003649374375,
+              0.25000027367969574
+            ],
+            "event": [
+              0.19499988933239829,
+              0.19499961254623785,
+              0.30500028465120127,
+              0.3050002134701627
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999924
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3477033961680341,
+              0.4254804634592659,
+              0.11745142802491894,
+              0.10936471234778099
+            ],
+            "event": [
+              0.2712086490110666,
+              0.3318747614982274,
+              0.20161211385943678,
+              0.19530447563126918
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.0516949053382145
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.26981257654800095,
+              0.22168013158728686,
+              0.25896601312386897,
+              0.24954127874084342
+            ],
+            "event": [
+              0.21045380970744074,
+              0.17291050263808375,
+              0.3119934902366178,
+              0.30464219741785786
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.9797010896154337
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "r20140331": {
+      "train_folds": [
+        "m201405",
+        "m201407",
+        "m201408",
+        "r20140430",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201405": 0.18333333333333335,
+        "m201407": 0.18333333333333335,
+        "m201408": 0.18333333333333335,
+        "r20140430": 0.1125,
+        "r20140630": 0.1125,
+        "r20140715": 0.1125,
+        "r20140801": 0.1125
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [
+        "2014-04-08"
+      ],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4101794029786676,
+              0.3521388202765285,
+              0.14377790049212394,
+              0.09390387625268008
+            ],
+            "event": [
+              0.31993993432336076,
+              0.27466827981569225,
+              0.22214676238385667,
+              0.18324502347709049
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1081101987598214
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.24999988931486183,
+              0.24999964730646282,
+              0.250000282002693,
+              0.2500001813759824
+            ],
+            "event": [
+              0.19499991366559224,
+              0.194999724899041,
+              0.3050002199621005,
+              0.30500014147326626
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999960147
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.409333694806911,
+              0.3517536551218568,
+              0.1441060772364863,
+              0.09480657283474596
+            ],
+            "event": [
+              0.3192802819493906,
+              0.2743678509950483,
+              0.22240274024445933,
+              0.18394912681110187
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1148809651362073
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2499999021194261,
+              0.2499996485769729,
+              0.25000028144528297,
+              0.25000016785831797
+            ],
+            "event": [
+              0.19499992365315236,
+              0.19499972589003886,
+              0.3050002195273207,
+              0.305000130929488
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999961524
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.41305842967250983,
+              0.3526550069202873,
+              0.14455284872047727,
+              0.08973371468672546
+            ],
+            "event": [
+              0.3221855751445577,
+              0.2750709053978241,
+              0.22275122200197228,
+              0.17999229745564588
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.0870820860320207
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2499995863672081,
+              0.24999948091482424,
+              0.2500004327539464,
+              0.2500004999640213
+            ],
+            "event": [
+              0.19499967736642232,
+              0.1949995951135629,
+              0.3050003375480782,
+              0.3050003899719366
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999859552
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.325508837796222,
+              0.44841430011175304,
+              0.12058958503329957,
+              0.10548727705872557
+            ],
+            "event": [
+              0.25389689348105315,
+              0.3497631540871674,
+              0.20405987632597367,
+              0.19228007610580594
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.005703608126888
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.24443584979968228,
+              0.22501892053552827,
+              0.27041092516278536,
+              0.2601343045020042
+            ],
+            "event": [
+              0.19065996284375217,
+              0.17551475801771205,
+              0.3209205216269726,
+              0.31290475751156327
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.981298660256847
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "r20140415": {
+      "train_folds": [
+        "m201407",
+        "m201408",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201407": 0.275,
+        "m201408": 0.275,
+        "r20140630": 0.15,
+        "r20140715": 0.15,
+        "r20140801": 0.15
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 1,
+      "overlapping_dates": 0,
+      "post_dates": [
+        "2014-05-04"
+      ],
+      "makeup_dates": [
+        "2014-05-04"
+      ],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.38000048374102413,
+              0.3200007136801068,
+              0.17999946673719683,
+              0.11999933584167227
+            ],
+            "event": [
+              0.29640037731799884,
+              0.2496005566704833,
+              0.25039958405501356,
+              0.20359948195650437
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059890629229006
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2283048013034303,
+              0.23227349477041068,
+              0.2713119345981072,
+              0.26810976932805164
+            ],
+            "event": [
+              0.17807774501667564,
+              0.18117332592092034,
+              0.32162330898652364,
+              0.3191256200758803
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.9750830199313274
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800004669547037,
+              0.3200007145550262,
+              0.1799994669320434,
+              0.1199993515582267
+            ],
+            "event": [
+              0.29640036422466887,
+              0.24960055735292044,
+              0.2503995842069939,
+              0.20359949421541684
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059891598539105
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2287668978472266,
+              0.23253104415226614,
+              0.2711568878880335,
+              0.26754517011247386
+            ],
+            "event": [
+              0.17843818032083675,
+              0.18137421443876758,
+              0.3215023725526661,
+              0.31868523268772964
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.9759620341881474
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800004895712004,
+              0.3200007188772446,
+              0.17999951501335948,
+              0.11999927653819552
+            ],
+            "event": [
+              0.29640038186553636,
+              0.24960056072425083,
+              0.2503996217104204,
+              0.2035994356997925
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405988936431304
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.22826107645618857,
+              0.23490116044164916,
+              0.2704281401384689,
+              0.2664096229636933
+            ],
+            "event": [
+              0.1780436396358271,
+              0.18322290514448636,
+              0.32093394930800573,
+              0.31779950591168077
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.977928220416716
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2771182759922235,
+              0.45,
+              0.17179267338702855,
+              0.10108905062074808
+            ],
+            "event": [
+              0.21615225527393434,
+              0.35100000000000003,
+              0.24399828524188227,
+              0.18884945948418352
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.1345382267016557
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.21761941803348228,
+              0.23689565227851558,
+              0.2804718926716669,
+              0.2650130370163354
+            ],
+            "event": [
+              0.16974314606611618,
+              0.18477860877724217,
+              0.3287680762839002,
+              0.3167101688727416
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.962370892457394
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "r20140430": {
+      "train_folds": [
+        "m201407",
+        "m201408",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201407": 0.275,
+        "m201408": 0.275,
+        "r20140630": 0.15,
+        "r20140715": 0.15,
+        "r20140801": 0.15
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 1,
+      "overlapping_dates": 0,
+      "post_dates": [
+        "2014-05-04"
+      ],
+      "makeup_dates": [
+        "2014-05-04"
+      ],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.38000048374102413,
+              0.3200007136801068,
+              0.17999946673719683,
+              0.11999933584167227
+            ],
+            "event": [
+              0.29640037731799884,
+              0.2496005566704833,
+              0.25039958405501356,
+              0.20359948195650437
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059890629229006
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2283048013034303,
+              0.23227349477041068,
+              0.2713119345981072,
+              0.26810976932805164
+            ],
+            "event": [
+              0.17807774501667564,
+              0.18117332592092034,
+              0.32162330898652364,
+              0.3191256200758803
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.9750830199313274
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800004669547037,
+              0.3200007145550262,
+              0.1799994669320434,
+              0.1199993515582267
+            ],
+            "event": [
+              0.29640036422466887,
+              0.24960055735292044,
+              0.2503995842069939,
+              0.20359949421541684
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059891598539105
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2287668978472266,
+              0.23253104415226614,
+              0.2711568878880335,
+              0.26754517011247386
+            ],
+            "event": [
+              0.17843818032083675,
+              0.18137421443876758,
+              0.3215023725526661,
+              0.31868523268772964
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.9759620341881474
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800004895712004,
+              0.3200007188772446,
+              0.17999951501335948,
+              0.11999927653819552
+            ],
+            "event": [
+              0.29640038186553636,
+              0.24960056072425083,
+              0.2503996217104204,
+              0.2035994356997925
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405988936431304
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.22826107645618857,
+              0.23490116044164916,
+              0.2704281401384689,
+              0.2664096229636933
+            ],
+            "event": [
+              0.1780436396358271,
+              0.18322290514448636,
+              0.32093394930800573,
+              0.31779950591168077
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.977928220416716
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2771182759922235,
+              0.45,
+              0.17179267338702855,
+              0.10108905062074808
+            ],
+            "event": [
+              0.21615225527393434,
+              0.35100000000000003,
+              0.24399828524188227,
+              0.18884945948418352
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.1345382267016557
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.21761941803348228,
+              0.23689565227851558,
+              0.2804718926716669,
+              0.2650130370163354
+            ],
+            "event": [
+              0.16974314606611618,
+              0.18477860877724217,
+              0.3287680762839002,
+              0.3167101688727416
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.962370892457394
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "r20140515": {
+      "train_folds": [
+        "m201407",
+        "m201408",
+        "r20140415",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201407": 0.275,
+        "m201408": 0.275,
+        "r20140415": 0.1125,
+        "r20140630": 0.1125,
+        "r20140715": 0.1125,
+        "r20140801": 0.1125
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [
+        "2014-06-03"
+      ],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800004480993702,
+              0.3200006112115738,
+              0.17999952012969017,
+              0.11999942055936584
+            ],
+            "event": [
+              0.29640034951750877,
+              0.24960047674502758,
+              0.2503996257011583,
+              0.20359954803630537
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405989679089366
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.24999986668962662,
+              0.24999948883523754,
+              0.25000051400952,
+              0.2500001304656158
+            ],
+            "event": [
+              0.19499989601790876,
+              0.19499960129148527,
+              0.3050004009274256,
+              0.3050001017631803
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999910356
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800004369933525,
+              0.32000061272486113,
+              0.17999951584426613,
+              0.11999943443752029
+            ],
+            "event": [
+              0.296400340854815,
+              0.2496004779253917,
+              0.2503996223585276,
+              0.20359955886126582
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405989745029104
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2499998754610613,
+              0.24999949643261601,
+              0.2500005046420902,
+              0.25000012346423245
+            ],
+            "event": [
+              0.19499990285962782,
+              0.1949996072174405,
+              0.30500039362083037,
+              0.30500009630210134
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.999999999991376
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.380000493627933,
+              0.32000059378536955,
+              0.17999954803419713,
+              0.11999936455250038
+            ],
+            "event": [
+              0.2964003850297877,
+              0.24960046315258824,
+              0.25039964746667376,
+              0.2035995043509503
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059894464595097
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.24999946295044653,
+              0.2499994412628913,
+              0.2500005604648752,
+              0.25000053532178695
+            ],
+            "event": [
+              0.1949995811013483,
+              0.19499956418505524,
+              0.30500043716260267,
+              0.30500041755099383
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.999999999980779
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3036236745598821,
+              0.4499999999999999,
+              0.151936312846822,
+              0.09444001259329592
+            ],
+            "event": [
+              0.23682646615670805,
+              0.3509999999999999,
+              0.22851032402052115,
+              0.18366320982277082
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.0609974616110502
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25035210060204194,
+              0.23253912131914026,
+              0.2654366785277632,
+              0.25167209955105463
+            ],
+            "event": [
+              0.19527463846959273,
+              0.1813805146289294,
+              0.3170406092516553,
+              0.3063042376498226
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.9912815528192604
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "r20140531": {
+      "train_folds": [
+        "m201405",
+        "m201407",
+        "m201408",
+        "r20140415",
+        "r20140430",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201405": 0.18333333333333335,
+        "m201407": 0.18333333333333335,
+        "m201408": 0.18333333333333335,
+        "r20140415": 0.09,
+        "r20140430": 0.09,
+        "r20140630": 0.09,
+        "r20140715": 0.09,
+        "r20140801": 0.09
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [
+        "2014-06-03"
+      ],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4106732805931509,
+              0.34828854817705185,
+              0.14472843558805812,
+              0.09630973564173911
+            ],
+            "event": [
+              0.3203251588626577,
+              0.27166506757810044,
+              0.22288817975868536,
+              0.1851215938005565
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1232495998300718
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25000014196827036,
+              0.24999954823637652,
+              0.2500003254026885,
+              0.24999998439266455
+            ],
+            "event": [
+              0.1950001107352509,
+              0.1949996476243737,
+              0.30500025381409707,
+              0.30499998782627835
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999947145
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.40945978439598807,
+              0.3479652624598103,
+              0.1453168397791453,
+              0.09725811336505631
+            ],
+            "event": [
+              0.3193786318288707,
+              0.27141290471865204,
+              0.22334713502773335,
+              0.18586132842474393
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1317208348306975
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500001561469524,
+              0.24999955420619815,
+              0.2500003172955214,
+              0.249999972351328
+            ],
+            "event": [
+              0.1950001217946229,
+              0.19499965228083457,
+              0.3050002474905067,
+              0.30499997843403587
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.999999999994807
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.411418845665558,
+              0.3478101006879501,
+              0.14777444451022326,
+              0.09299660913626867
+            ],
+            "event": [
+              0.3209066996191352,
+              0.2712918785366011,
+              0.22526406671797417,
+              0.18253735512628955
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1179554816726434
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.24999985811845932,
+              0.24999950326440748,
+              0.2500003649374375,
+              0.25000027367969574
+            ],
+            "event": [
+              0.19499988933239829,
+              0.19499961254623785,
+              0.30500028465120127,
+              0.3050002134701627
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999924
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3477033961680341,
+              0.4254804634592659,
+              0.11745142802491894,
+              0.10936471234778099
+            ],
+            "event": [
+              0.2712086490110666,
+              0.3318747614982274,
+              0.20161211385943678,
+              0.19530447563126918
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.0516949053382145
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.26981257654800095,
+              0.22168013158728686,
+              0.25896601312386897,
+              0.24954127874084342
+            ],
+            "event": [
+              0.21045380970744074,
+              0.17291050263808375,
+              0.3119934902366178,
+              0.30464219741785786
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.9797010896154337
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "r20140615": {
+      "train_folds": [
+        "m201405",
+        "m201408",
+        "r20140415",
+        "r20140430",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201405": 0.275,
+        "m201408": 0.275,
+        "r20140415": 0.1125,
+        "r20140430": 0.1125,
+        "r20140715": 0.1125,
+        "r20140801": 0.1125
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.38000039753292886,
+              0.32000037582332524,
+              0.17999946216724563,
+              0.11999976447650024
+            ],
+            "event": [
+              0.2964003100756845,
+              0.2496002931421937,
+              0.2503995804904516,
+              0.20359981629167018
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059911570952903
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500003785325147,
+              0.24999950620699748,
+              0.2500002587472023,
+              0.2499998565132855
+            ],
+            "event": [
+              0.1950002952553615,
+              0.19499961484145806,
+              0.3050002018228178,
+              0.3049998880803627
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.999999999992406
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800003972230323,
+              0.32000037413719334,
+              0.17999945959259653,
+              0.11999976904717781
+            ],
+            "event": [
+              0.2964003098339652,
+              0.24960029182701082,
+              0.25039957848222527,
+              0.2035998198567987
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405991170373048
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25000039978361516,
+              0.2499995147861481,
+              0.2500002471459356,
+              0.24999983828430114
+            ],
+            "event": [
+              0.19500031183121982,
+              0.19499962153319553,
+              0.3050001927738298,
+              0.3049998738617549
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.99999999999228
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.38000037394197417,
+              0.3200002122323302,
+              0.17999971598866604,
+              0.11999969783702963
+            ],
+            "event": [
+              0.29640029167473986,
+              0.24960016554121758,
+              0.2503997784711595,
+              0.20359976431288312
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405991705178799
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500003716285776,
+              0.24999962941420031,
+              0.25000015364008654,
+              0.24999984531713557
+            ],
+            "event": [
+              0.19500028987029053,
+              0.19499971094307625,
+              0.3050001198392675,
+              0.3049998793473657
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999948326
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3787083852006642,
+              0.31662014163043983,
+              0.14482810032865456,
+              0.1598433728402413
+            ],
+            "event": [
+              0.2953925404565181,
+              0.2469637104717431,
+              0.22296591825635056,
+              0.23467783081538823
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.4459773049798583
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.29884585284416776,
+              0.21510415171660818,
+              0.24516389587888385,
+              0.24088609956034018
+            ],
+            "event": [
+              0.23309976521845086,
+              0.1677812383389544,
+              0.3012278387855294,
+              0.29789115765706536
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.9415066437207713
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "r20140630": {
+      "train_folds": [
+        "m201405",
+        "m201408",
+        "r20140415",
+        "r20140430",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201405": 0.275,
+        "m201408": 0.275,
+        "r20140415": 0.15,
+        "r20140430": 0.15,
+        "r20140801": 0.15
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.38000045777096664,
+              0.3200003789025393,
+              0.17999941229350802,
+              0.11999975103298605
+            ],
+            "event": [
+              0.296400357061354,
+              0.24960029554398067,
+              0.25039954158893624,
+              0.20359980580572912
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059908488542
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500007050933141,
+              0.2499995541660396,
+              0.25000009817252916,
+              0.24999964256811705
+            ],
+            "event": [
+              0.19500054997278501,
+              0.1949996522495109,
+              0.30500007657457273,
+              0.3049997212031313
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999866676
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.38000045977182595,
+              0.32000037686511024,
+              0.1799994087321956,
+              0.11999975463086816
+            ],
+            "event": [
+              0.29640035862202424,
+              0.249600293954786,
+              0.2503995388111126,
+              0.20359980861207716
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405990851196159
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500007238844734,
+              0.24999956347509245,
+              0.25000008659147527,
+              0.2499996260489589
+            ],
+            "event": [
+              0.19500056462988927,
+              0.1949996595105721,
+              0.30500006754135073,
+              0.30499970831818796
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999862093
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800004914840013,
+              0.32000026066737364,
+              0.1799995943240856,
+              0.11999965352453948
+            ],
+            "event": [
+              0.296400383357521,
+              0.24960020332055144,
+              0.2503996835727868,
+              0.2035997297491408
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.40599094072984
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25000070529240764,
+              0.2499996943631437,
+              0.24999996198672875,
+              0.2499996383577199
+            ],
+            "event": [
+              0.19500055012807796,
+              0.1949997616032521,
+              0.30499997034964843,
+              0.30499971791902153
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999884306
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4207965818977392,
+              0.2987221919740734,
+              0.13395571594225306,
+              0.1465255101859344
+            ],
+            "event": [
+              0.3282213338802366,
+              0.23300330973977726,
+              0.2144854584349574,
+              0.22428989794502885
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.2709821947446245
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3281724757006783,
+              0.2157273020296307,
+              0.22751657991603225,
+              0.22858364235365872
+            ],
+            "event": [
+              0.2559745310465291,
+              0.16826729558311196,
+              0.28746293233450515,
+              0.2882952410358538
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.8722210674229833
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "r20140715": {
+      "train_folds": [
+        "m201405",
+        "r20140415",
+        "r20140430"
+      ],
+      "fold_masses": {
+        "m201405": 0.55,
+        "r20140415": 0.225,
+        "r20140430": 0.225
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 3,
+      "overlapping_dates": 0,
+      "post_dates": [],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800009081151718,
+              0.32000073684893116,
+              0.1799986042766558,
+              0.11999975075924127
+            ],
+            "event": [
+              0.296400708329834,
+              0.24960057474216632,
+              0.2503989113357915,
+              0.2035998055922082
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405987596021967
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3019407188518769,
+              0.22857446735376577,
+              0.2492362987910474,
+              0.22024851500331
+            ],
+            "event": [
+              0.23551376070446398,
+              0.1782880845359373,
+              0.304404313057017,
+              0.2817938417025818
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.9363472832959143
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.38000088067263665,
+              0.3200007108999328,
+              0.17999863161499535,
+              0.11999977681243519
+            ],
+            "event": [
+              0.2964006869246566,
+              0.2496005545019476,
+              0.25039893265969637,
+              0.20359982591369946
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.4059878439218236
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3030874487252997,
+              0.22907339770156646,
+              0.2482795309822602,
+              0.21955962259087375
+            ],
+            "event": [
+              0.23640821000573375,
+              0.17867725020722183,
+              0.30365803416616294,
+              0.2812565056208815
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.9341304372852086
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3800009051137567,
+              0.3200006335262416,
+              0.17999889037835948,
+              0.11999957098164221
+            ],
+            "event": [
+              0.29640070598873025,
+              0.24960049415046845,
+              0.2503991344951204,
+              0.20359966536568092
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.405987695305251
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.30185310090823414,
+              0.23628275616971028,
+              0.24220152091666639,
+              0.21966262200538925
+            ],
+            "event": [
+              0.23544541870842264,
+              0.18430054981237404,
+              0.2989171863149998,
+              0.2813368451642036
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.9392088739141555
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.45,
+              0.27794915362978734,
+              0.08190126091633881,
+              0.1901495854538739
+            ],
+            "event": [
+              0.35100000000000003,
+              0.21680033983123412,
+              0.1738829835147443,
+              0.25831667665402164
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.099617874416884
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3710066639928277,
+              0.1899795135583638,
+              0.21965776660433112,
+              0.21935605584447734
+            ],
+            "event": [
+              0.28938519791440565,
+              0.14818402057552377,
+              0.28133305795137825,
+              0.28109772355869234
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.702267032616433
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "r20140801": {
+      "train_folds": [
+        "m201405",
+        "m201407",
+        "r20140415",
+        "r20140430",
+        "r20140630"
+      ],
+      "fold_masses": {
+        "m201405": 0.275,
+        "m201407": 0.275,
+        "r20140415": 0.15,
+        "r20140430": 0.15,
+        "r20140630": 0.15
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [],
+      "makeup_dates": [],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4344504482228557,
+              0.3622554883903781,
+              0.11939955561169671,
+              0.0838945077750696
+            ],
+            "event": [
+              0.3388713496138275,
+              0.2825592809444949,
+              0.20313165337712344,
+              0.17543771606455427
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 2.9302245568356153
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500005240378433,
+              0.24999956212769747,
+              0.2500002103246454,
+              0.24999970350981385
+            ],
+            "event": [
+              0.19500040874951777,
+              0.19499965845960404,
+              0.30500016405322344,
+              0.30499976873765483
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999904237
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.431263544379566,
+              0.36144817808868723,
+              0.12134108190752864,
+              0.08594719562421811
+            ],
+            "event": [
+              0.3363855646160615,
+              0.281929578909176,
+              0.20464604388787233,
+              0.17703881258689014
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 2.9520852177674928
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25000053738909417,
+              0.24999956863312822,
+              0.25000019915914984,
+              0.2499996948186278
+            ],
+            "event": [
+              0.19500041916349345,
+              0.19499966353384002,
+              0.3050001553441369,
+              0.3049997619585297
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.999999999990277
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4322609884136024,
+              0.3665519903452677,
+              0.1210105440196267,
+              0.08017647722150323
+            ],
+            "event": [
+              0.33716357096260985,
+              0.2859105524693088,
+              0.20438822433530884,
+              0.1725376522327725
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 2.9215697900009006
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.250000088022278,
+              0.24999947529612856,
+              0.25000026978576306,
+              0.2500001668958304
+            ],
+            "event": [
+              0.19500006865737687,
+              0.19499959073098028,
+              0.3050002104328952,
+              0.3050001301787477
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.99999999999386
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3952573643413456,
+              0.43820542418010155,
+              0.08,
+              0.08653721147855291
+            ],
+            "event": [
+              0.3083007441862496,
+              0.3418002308604792,
+              0.1724,
+              0.17749902495327127
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 2.761354874188255
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.29530632243673527,
+              0.21297738221308318,
+              0.250418400012244,
+              0.2412978953379376
+            ],
+            "event": [
+              0.23033893150065352,
+              0.16612235812620488,
+              0.30532635200955033,
+              0.29821235836359133
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.9447850213403455
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    },
+    "test_201409": {
+      "train_folds": [
+        "m201405",
+        "m201407",
+        "m201408",
+        "r20140415",
+        "r20140430",
+        "r20140630",
+        "r20140715",
+        "r20140801"
+      ],
+      "fold_masses": {
+        "m201405": 0.18333333333333335,
+        "m201407": 0.18333333333333335,
+        "m201408": 0.18333333333333335,
+        "r20140415": 0.09,
+        "r20140430": 0.09,
+        "r20140630": 0.09,
+        "r20140715": 0.09,
+        "r20140801": 0.09
+      },
+      "empty_inner_splits": 0,
+      "date_purged_inner_splits": 0,
+      "overlapping_dates": 0,
+      "post_dates": [
+        "2014-09-09"
+      ],
+      "makeup_dates": [
+        "2014-09-28"
+      ],
+      "candidates": {
+        "R11_E1_standalone_calm_lofo_steep": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.4106732805931509,
+              0.34828854817705185,
+              0.14472843558805812,
+              0.09630973564173911
+            ],
+            "event": [
+              0.3203251588626577,
+              0.27166506757810044,
+              0.22288817975868536,
+              0.1851215938005565
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1232495998300718
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25000014196827036,
+              0.24999954823637652,
+              0.2500003254026885,
+              0.24999998439266455
+            ],
+            "event": [
+              0.1950001107352509,
+              0.1949996476243737,
+              0.30500025381409707,
+              0.30499998782627835
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999947145
+          }
+        },
+        "R11_E2_standalone_calm_lofo_std": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.40945978439598807,
+              0.3479652624598103,
+              0.1453168397791453,
+              0.09725811336505631
+            ],
+            "event": [
+              0.3193786318288707,
+              0.27141290471865204,
+              0.22334713502773335,
+              0.18586132842474393
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1317208348306975
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.2500001561469524,
+              0.24999955420619815,
+              0.2500003172955214,
+              0.249999972351328
+            ],
+            "event": [
+              0.1950001217946229,
+              0.19499965228083457,
+              0.3050002474905067,
+              0.30499997843403587
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.999999999994807
+          }
+        },
+        "R11_E3_blended_calm_lofo_steep": {
+          "purchase": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.411418845665558,
+              0.3478101006879501,
+              0.14777444451022326,
+              0.09299660913626867
+            ],
+            "event": [
+              0.3209066996191352,
+              0.2712918785366011,
+              0.22526406671797417,
+              0.18253735512628955
+            ],
+            "reg": "reg=25",
+            "event_shift": 0.22,
+            "n_eff": 3.1179554816726434
+          },
+          "redeem": {
+            "pool": "blended",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.24999985811845932,
+              0.24999950326440748,
+              0.2500003649374375,
+              0.25000027367969574
+            ],
+            "event": [
+              0.19499988933239829,
+              0.19499961254623785,
+              0.30500028465120127,
+              0.3050002134701627
+            ],
+            "reg": "reg=1e+06",
+            "event_shift": 0.22,
+            "n_eff": 3.9999999999924
+          }
+        },
+        "R11_E4_standalone_eb_softmax": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.3477033961680341,
+              0.4254804634592659,
+              0.11745142802491894,
+              0.10936471234778099
+            ],
+            "event": [
+              0.2712086490110666,
+              0.3318747614982274,
+              0.20161211385943678,
+              0.19530447563126918
+            ],
+            "reg": "beta=0.15",
+            "event_shift": 0.22,
+            "n_eff": 3.0516949053382145
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.26981257654800095,
+              0.22168013158728686,
+              0.25896601312386897,
+              0.24954127874084342
+            ],
+            "event": [
+              0.21045380970744074,
+              0.17291050263808375,
+              0.3119934902366178,
+              0.30464219741785786
+            ],
+            "reg": "beta=0.05",
+            "event_shift": 0.22,
+            "n_eff": 3.9797010896154337
+          }
+        },
+        "R11_E5_equal_4paradigm": {
+          "purchase": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          },
+          "redeem": {
+            "pool": "standalone",
+            "groups": [
+              "r11_periodic",
+              "r11_accounting_kalman",
+              "r11_micro_ledger",
+              "r11_gam_ml"
+            ],
+            "normal": [
+              0.25,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "event": [
+              0.195,
+              0.195,
+              0.305,
+              0.305
+            ],
+            "reg": "fixed_equal",
+            "event_shift": 0.22,
+            "n_eff": 4.0
+          }
+        }
+      }
+    }
+  },
+  "frozen_source_sha256": {
+    "experiments/r6_a1_decoupled_eb_cn/oof_cv5.csv": "7b47f4b2efd7afc0e461bce55d2ce68c05c4a755fe5ba570ffb6ef240cf4f5f9",
+    "experiments/r8_a1_clean_pf_macro_log_cn/oof_cv5.csv": "a3d3d545ac07c9a3035e9a1873a100bd5c6acfcbf1372ab6db6648b12910ca9d",
+    "experiments/r8_a2_clean_eb_channel_dow_cn/oof_cv5.csv": "05ea9fba6e8905a4f66dcc39c60327032239229f6ae13646423747ee7e46d18b",
+    "experiments/r11_c1_accounting_ucm_cn/oof_cv5.csv": "29a10d3b2eab95d3084e4cf9375e31e9e20f6230f689208a5f1c0f17ddc661a7",
+    "experiments/r2_s2_tier_noqend_surgical/oof_cv5.csv": "a19e4e6599da861d53ec4771d9166675184907d5c8da01edc57d953fc414ddf1",
+    "experiments/r6_b2_city_x_7channel_accounting/oof_cv5.csv": "f10116e90906c36a82574e4b0431a9e967c4e4b956b8f60ee775e6e9df7964aa",
+    "experiments/r6_d1_spline_gam_decoupled_cn/oof_cv5.csv": "fbcb2a5a24acaa37e2cabc2bf9572c72cec17d0c50134df14f7e604f54a5bc54",
+    "experiments/r2_s5_gam_noqend_surgical/oof_cv5.csv": "b1fe619644677ca39971604ced481658673323aaf667a940934c3912db816f6a",
+    "experiments/r3_b2_tier_x_channel_break/oof_cv5.csv": "ab6ea55c74882ef860f66ee0b569fda90cf268d1fe4dc29c3168045451000f0c",
+    "experiments/r3_b1_7channel_cusum_ledger/oof_cv5.csv": "3334acbd469f4e57ce67e16c89a4ccf0dee9ab31e96723c0939e95e9329797cf",
+    "experiments/r6_c1_ucm_decoupled_cn/oof_cv5.csv": "7453867ff0bc836e02f17b95c3cc14183c84cfeaebd47d5ba5e7565563c45a21",
+    "experiments/final_master_ensemble/oof_cv5.csv": "85df0c3663e0af23499acc908f58e6a5d7fc3a9251ee2da39db178f1e9a221dc",
+    "experiments/final_round2_ensemble/oof_cv5.csv": "ecb9a84c1c9989428bc1912edae4b10ee9473e1a3720385df8895610fc2b33b8",
+    "experiments/final_round3_ensemble/oof_cv5.csv": "3b97a42fe000fd3580310f860a80aab56319b90f2cb663cc03ad9758a8c9e710",
+    "experiments/final_round4_ensemble/oof_cv5.csv": "8fc822676066911cf85cc268f6ca9eb100bb90e16ab909dcfb29fb2d4bc421d2",
+    "experiments/final_round5_ensemble/oof_cv5.csv": "35e24caf7d3eb61ad9de46e0beb810888cf0939925d83cc8121b5ceac49dbfce",
+    "experiments/final_round6_ensemble/oof_cv5.csv": "b16391d96f2b867bbbacf296d4d509a40dca0bc0e49b15f2b26a33eaa460ea8c",
+    "experiments/final_round7_ensemble/oof_cv5.csv": "8692b7a5feb25ce93fc818e2ff550b795f65ecbb5030e5a440eaecca1e336452",
+    "experiments/final_round8_ensemble/oof_cv5.csv": "48051f3c28d99555ae9ab0fa73772494fb2216e35a23b33600dff3a3fc9c8c1c",
+    "experiments/final_round9_ensemble/oof_cv5.csv": "0cccc9078f819662e3ff727a1d9f5fc4f1b1a6fdcf7177bc9e7e3120b7ba8132",
+    "experiments/final_round10_ensemble/oof_cv5.csv": "a57445475c4eecb73da6e6304a93697a3e8fedd4131c30e25e6edf5e2f977e6f",
+    "experiments/r6_a1_decoupled_eb_cn/oof_cv10.csv": "283e063d407dc1f5eda52784453b944cd023550e5b994dde0c8ac040d9585d48",
+    "experiments/r8_a1_clean_pf_macro_log_cn/oof_cv10.csv": "32c62af54d9e8b528dcc4fd5cd7f86e569e4aedaf2bc6c88d7e4b9e183d704cb",
+    "experiments/r8_a2_clean_eb_channel_dow_cn/oof_cv10.csv": "52487150af9e2b20cdac521304857def0aedda7e11034bf71531e0c0e466bdab",
+    "experiments/r11_c1_accounting_ucm_cn/oof_cv10.csv": "7719df002cd8ea1493a64c4a3284210c8f1494acf1749d573e59b404434e3b9e",
+    "experiments/r2_s2_tier_noqend_surgical/oof_cv10.csv": "c3d6c5ddf03a33c949fa5cab9f7dcf728f798d3639ebfb9096f376854b159949",
+    "experiments/r6_b2_city_x_7channel_accounting/oof_cv10.csv": "dd90def10475eed5327c343f36d11e10d916c266946af429214c9ab0f64c5af3",
+    "experiments/r6_d1_spline_gam_decoupled_cn/oof_cv10.csv": "10951ff9438f1d3790bc18e40f309047f94acc77a2358b781c663148cee1ec27",
+    "experiments/r2_s5_gam_noqend_surgical/oof_cv10.csv": "b23549e9c9df0d846ceb37c048a3fafdb1824ad008175949dbe422e6a3d2d753",
+    "experiments/r3_b2_tier_x_channel_break/oof_cv10.csv": "ab98598192decd9b83ed92d7e944686c7ab399b1e8214a86d60633f2683501d1",
+    "experiments/r3_b1_7channel_cusum_ledger/oof_cv10.csv": "e6fbdff0b6761374ba09a33ecf93193d40996837d603696eac6b3b9797c7bc6b",
+    "experiments/r6_c1_ucm_decoupled_cn/oof_cv10.csv": "7ac3efa5d0eb86985d8845a6bbe24488131fb8bd2f1a7ea37a3c9aa7f6c04d47",
+    "experiments/final_master_ensemble/oof_cv10.csv": "cae20eeb729f1ad19d863701bb0538ca2ae105793931b08cef40b5f535b4a1dc",
+    "experiments/final_round2_ensemble/oof_cv10.csv": "679fedf891eea488c0c6080336d2b1035a309eacb09c826ab354de12b31e6469",
+    "experiments/final_round3_ensemble/oof_cv10.csv": "1731fbb579367f0bc03bd3985ace205428cca8481d4363efd22c929bc051db39",
+    "experiments/final_round4_ensemble/oof_cv10.csv": "6f92cc32519b513f3e10ae04bebcc1fb07a993521ae0dbce5772eadba5b43b96",
+    "experiments/final_round5_ensemble/oof_cv10.csv": "ab99c011975c8cc31911deff02a5f6dcb1a6cc2d96dc88ce02748c9a95b9a1fc",
+    "experiments/final_round6_ensemble/oof_cv10.csv": "6a4f2d3a2ebfaa2be578b7ad7201ef895c42f138d465fdc3531c0a953e08ea61",
+    "experiments/final_round7_ensemble/oof_cv10.csv": "4674e3f7655d0cf65a2c9d8cbd4175dd10dd0df1a314990a6b10989f91f92145",
+    "experiments/final_round8_ensemble/oof_cv10.csv": "ef14ddebc7333fd959660569d94cbd43b9bf5eba89c09f1fc655b54f677c18ed",
+    "experiments/final_round9_ensemble/oof_cv10.csv": "d9d62bbdb543a5ce93c89a56cccdc69a215b6141791675255190b633610673e2",
+    "experiments/final_round10_ensemble/oof_cv10.csv": "2446b671522177230b6360364f4dfa9b6886e77fb73537c4d41eae94f43c3652",
+    "experiments/r6_a1_decoupled_eb_cn/test_201409.csv": "7f0896f649406c75f32df3a118e9556376acafba348b6a32ec59c58dde10e126",
+    "experiments/r8_a1_clean_pf_macro_log_cn/test_201409.csv": "3a5d6ebde35f25a9eb2ae83d795f7ea4bbbf761430d6836c716b9cb64f4c9ca5",
+    "experiments/r8_a2_clean_eb_channel_dow_cn/test_201409.csv": "f59fd0206b19b5bcf24257460db191f25aa983aa3ffd020e3388d4ae5f739f8b",
+    "experiments/r11_c1_accounting_ucm_cn/test_201409.csv": "e0d44a0295f1035aba64f953eb722033c8b50ab45251a603068bf3b664c2fe5c",
+    "experiments/r2_s2_tier_noqend_surgical/test_201409.csv": "0d66a17dfd25b7b0f555e9404837c04f28bcce06923584f43fefc88380cd39c8",
+    "experiments/r6_b2_city_x_7channel_accounting/test_201409.csv": "2288f72c7f23d46cb8c3f4d893c29d7e28ee7d6485402c67b1b3333d57b285ee",
+    "experiments/r6_d1_spline_gam_decoupled_cn/test_201409.csv": "abb5c7bbe5843996847279ec99a2f9e3d50164ad59baa279b6803e89438a05bb",
+    "experiments/r2_s5_gam_noqend_surgical/test_201409.csv": "c05cd5a861c864672fb692fa7c2305e5095a8850d7e9e7af0815a06f3ef8c0c1",
+    "experiments/r3_b2_tier_x_channel_break/test_201409.csv": "ef63349a9a09710a36cd82bd8fe9e32c30b60d020ceab02a3ef9a0bad06ee705",
+    "experiments/r3_b1_7channel_cusum_ledger/test_201409.csv": "e84c57e9402d710a6f908309c8274576feae248e75138ed6491c58d5f62dd011",
+    "experiments/r6_c1_ucm_decoupled_cn/test_201409.csv": "a97145329dd4925c9f285c6fc8914dbc5e089d1b83121d194768a9aad9a6c0f1",
+    "experiments/final_master_ensemble/test_201409.csv": "66bb1a08562beaaa4df9dbca5fa9855ce819835b4ce2011719713d7fea28cd3c",
+    "experiments/final_round2_ensemble/test_201409.csv": "82b85b491620f11be211ab6ec275c407adf4857b0f371b85a5d35b9d9f71eb54",
+    "experiments/final_round3_ensemble/test_201409.csv": "51d2c2cc0857d79d3ee559cda527c668a4fdea47a93ce5efc17d343d82507fa2",
+    "experiments/final_round4_ensemble/test_201409.csv": "92b0e6b701cf2107bca85d78d7d803ac59ab4d783988b9571d47a70aa155feea",
+    "experiments/final_round5_ensemble/test_201409.csv": "a9d59c1d2083d8129bf0e023a1aa9cadb2413efb0ad99f98aff509ba106dc0c0",
+    "experiments/final_round6_ensemble/test_201409.csv": "c4fccb10ba2ef888345648e59b97654efbdd2f179d593e3330cb7653aab9e758",
+    "experiments/final_round7_ensemble/test_201409.csv": "cfbc2634c48f1a750ae7f322580e9dc760d5f4bf27caf57815f3f7c289218db2",
+    "experiments/final_round8_ensemble/test_201409.csv": "b58de822f9ecba8ecb1c63ed636673a4a325d020d54788971b6cc7c474995225",
+    "experiments/final_round9_ensemble/test_201409.csv": "768ab92d997ef829c75d2c31633f27b921e296a3a953f939edcda997f0c2478c",
+    "experiments/final_round10_ensemble/test_201409.csv": "93ca81762fa0c8e8abcb5d5fc02112cad4b1135fca5257d9ec769e72c0913667"
+  },
+  "historical_backups_sha256": {
+    "final_master_ensemble": {
+      "backup_file": "round1_tc_comp_predict_table_115.6586.csv",
+      "bytes": 870,
+      "sha256": "dd2629db55605403a79408e42d8b26f6e9fb5f35c2f1a5c24274509f86fa069c",
+      "matches_experiment": true
+    },
+    "final_round2_ensemble": {
+      "backup_file": "round2_tc_comp_predict_table_126.1000.csv",
+      "bytes": 870,
+      "sha256": "586de75c15f153b01e14b959652d8c51f72e82dfb5b59c93aacf3575b8ec1a2c",
+      "matches_experiment": true
+    },
+    "final_round3_ensemble": {
+      "backup_file": "round3_tc_comp_predict_table_125.0394.csv",
+      "bytes": 870,
+      "sha256": "2c9fa21e10991b3b70d8a239d782475481f17f653db20c597acfe5d3eef3bc6f",
+      "matches_experiment": true
+    },
+    "final_round4_ensemble": {
+      "backup_file": "round4_tc_comp_predict_table_126.2239.csv",
+      "bytes": 870,
+      "sha256": "4c4648ec0dd3976a600ee7b4c8cef8dbfe79d7ad10063d925eab9a4c107142ad",
+      "matches_experiment": true
+    },
+    "final_round5_ensemble": {
+      "backup_file": "round5_tc_comp_predict_table_121.5511.csv",
+      "bytes": 870,
+      "sha256": "821912dcbf99438a798705dc6882c1bc4f312dccc6e05c774b2d306c3780eabe",
+      "matches_experiment": true
+    },
+    "final_round6_ensemble": {
+      "backup_file": "round6_tc_comp_predict_table_131.2300.csv",
+      "bytes": 870,
+      "sha256": "6dc5038ac099c95707283fdcc98564c5551029c2ffd4323364fa7fb40a3b35e8",
+      "matches_experiment": true
+    },
+    "final_round7_ensemble": {
+      "backup_file": "round7_tc_comp_predict_table_129.7056.csv",
+      "bytes": 870,
+      "sha256": "c90c4a3c82f876b02defc76428ed9f28f25825a866b5ea8bb7284a0583ad157e",
+      "matches_experiment": true
+    },
+    "final_round8_ensemble": {
+      "backup_file": "round8_tc_comp_predict_table_126.8574.csv",
+      "bytes": 870,
+      "sha256": "9a590804a8104ea65740a0f2ca9c5c9a649d15c2ca10132719d71d48fef1a9b4",
+      "matches_experiment": true
+    },
+    "final_round9_ensemble": {
+      "backup_file": "round9_tc_comp_predict_table_128.7194.csv",
+      "bytes": 870,
+      "sha256": "14d4b39b2fd48e526e5545800497ba7cd594a25b3018f9d4c1d2d0f10dd4e45d",
+      "matches_experiment": true
+    },
+    "final_round10_ensemble": {
+      "backup_file": "round10_tc_comp_predict_table_129.9893.csv",
+      "bytes": 870,
+      "sha256": "2710fbf21e87e0d8b58b85a9fd80075eaca268e887cea0bc4b32f3c07e41fceb",
+      "matches_experiment": true
+    }
+  }
+}
