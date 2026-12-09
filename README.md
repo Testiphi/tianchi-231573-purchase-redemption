@@ -108,7 +108,7 @@ daily = df.groupby("report_date")[["total_purchase_amt", "total_redeem_amt"]].su
 | Round 7 | `final_round7_ensemble` | 129.7056 | 复盘发现多分支同源坍缩与多重负偏置叠加回退 |
 | Round 8 | `final_round8_ensemble` | 126.8574 | AST 校验四范式完全独立重构，沉淀干净低自由度周期模型 `r8_a1`/`r8_a2` |
 | Round 9 | `final_round9_ensemble` | 128.7194 | 7 通道快周周期修复回升 +1.86，复盘发现未接触折 `r20140315` 与 DOM 平滑度可作核心反过拟合探针 |
-| Round 10 | `final_round10_ensemble` | 待评测 | 极简防过拟合升级（`r10_c1_ucm_clean_eb_cn` + 平稳结构先验嵌套 LOFO），全 9 项门禁与双进程复现通过 |
+| Round 10 | `final_round10_ensemble` | 129.9893 | 历史第 2 高分（较 R9 +1.27 / 较 R8 +3.13）：极简防过拟合升级（`r10_c1` + 平稳结构先验嵌套 LOFO） |
 
 ## 三条最容易踩的坑
 
