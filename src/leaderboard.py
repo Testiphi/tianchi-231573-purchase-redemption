@@ -1,44 +1,60 @@
-"""Rank experiment summaries by mean calendar-month linear proxy score."""
+"""Rank experiment summaries by official K=5.9189 CV5 score + min-fold stability.
+
+Note: ``total_score_composite`` is permanently retired and excluded from all
+ranking and selection logic.
+"""
 
 import json
 from pathlib import Path
 
 import pandas as pd
 
+from .metrics import evaluate_cv5_official
+
 
 EXPERIMENTS = Path(__file__).resolve().parents[1] / "experiments"
-COLUMNS = ["model_id", "cv5_lin", "cv5_pow15", "cv5_comp", "cv5_wmape", "cv5_p_lin",
-           "cv5_r_lin", "cv10_lin", "cv10_wmape", "aug_lin", "zero_days"]
+COLUMNS = [
+    "model_id", "cv5_official", "cv5_min_official", "min_to_mean_ratio",
+    "min_fold_pass", "cv5_wmape", "cv5_sigma", "cv5_lin", "m06_official", "zero_days",
+]
 
 
 def build_leaderboard(experiments_dir=EXPERIMENTS):
-    """zero_days counts purchase and redemption misses >30% across all CV5 days."""
+    """Evaluate all experiments under the official K=5.9189 curve from oof_cv5.csv."""
     rows = []
-    for path in sorted(Path(experiments_dir).glob("*/summary.json")):
-        summary = json.loads(path.read_text(encoding="utf-8"))
-        five, ten = summary["cv5_mean"], summary.get("cv10_mean") or {}
-        pooled = summary["cv5_pooled"]
+    for path in sorted(Path(experiments_dir).glob("*/oof_cv5.csv")):
+        model_id = path.parent.name
+        try:
+            oof = pd.read_csv(path, parse_dates=["report_date"])
+            if len(oof) < 150 or "m201406" not in set(oof["fold"]):
+                continue
+            res = evaluate_cv5_official(oof)
+        except Exception:
+            continue
         rows.append({
-            "model_id": summary["model_id"], "cv5_lin": five["total_score_lin"],
-            "cv5_pow15": five["total_score_pow15"], "cv5_comp": five["total_score_composite"],
-            "cv5_wmape": five["w_mape"], "cv5_p_lin": five["p_score_lin"],
-            "cv5_r_lin": five["r_score_lin"], "cv10_lin": ten.get("total_score_lin"),
-            "cv10_wmape": ten.get("w_mape"), "aug_lin": summary["cv5_folds"]["m201408"]["total_score_lin"],
-            "zero_days": pooled["zero_days_p"] + pooled["zero_days_r"],
+            "model_id": model_id,
+            "cv5_official": res["cv5_mean_official"],
+            "cv5_min_official": res["cv5_min_official"],
+            "min_to_mean_ratio": res["min_to_mean_ratio"],
+            "min_fold_pass": int(res["min_fold_gate_pass"]),
+            "cv5_wmape": res["cv5_wmape"],
+            "cv5_sigma": res["cv5_sigma_weighted"],
+            "cv5_lin": res["cv5_mean_lin"],
+            "m06_official": res["folds"]["m201406"]["total_score_official"],
+            "zero_days": res["zero_days_total"],
         })
     return pd.DataFrame(rows, columns=COLUMNS).sort_values(
-        ["cv5_lin", "model_id"], ascending=[False, True], ignore_index=True)
+        ["cv5_official", "cv5_min_official", "model_id"],
+        ascending=[False, False, True],
+        ignore_index=True,
+    )
 
 
 def main():
     board = build_leaderboard()
     EXPERIMENTS.mkdir(exist_ok=True)
-    board.to_csv(EXPERIMENTS / "leaderboard.csv", index=False)
-    print("| " + " | ".join(COLUMNS) + " |")
-    print("| :--- | " + " | ".join(["---:"] * (len(COLUMNS) - 1)) + " |")
-    for row in board.itertuples(index=False):
-        values = ["" if pd.isna(v) else f"{v:.6f}" for v in row[1:-1]]
-        print("| " + " | ".join([row.model_id, *values, str(row.zero_days)]) + " |")
+    board.to_csv(EXPERIMENTS / "leaderboard_official.csv", index=False)
+    print(board.head(25).to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
 
 if __name__ == "__main__":
