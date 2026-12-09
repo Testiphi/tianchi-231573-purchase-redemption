@@ -317,12 +317,15 @@ def _forecast_category4(t, c_all, n):
     return level * ret[n:]
 
 
-def _fit_channel_model(t, c_all, y_hist, *, channel_kind, qend_log_eff=None, bal_elast=0.0):
+def _fit_channel_model(t, c_all, y_hist, *, channel_kind, qend_log_eff=None, bal_elast=0.0, shock_mask=None):
     """Fit a single channel cleanly with Huber seasonality + direct official+logL1 level/DOW polish.
 
     channel_kind in {"bank_p", "bal_p", "transfer_r", "consume_r"}:
       - bank_p: preserves weekend payday spikes (dom in {1, 5, 10, 15, 16})!
       - transfer_r: subtracts causal qend_log_eff during estimation, restores it on future Q-end H2!
+      - shock_mask: optional boolean array (len n, strictly <= cutoff_date) marking known historical
+        exogenous shock days (e.g. past IPO waves, SHIBOR inversion crunches, past PBOC cuts) so
+        tail shocks right before cutoff (like 06-30 crunch or 07-31 cut) don't poison next-month level!
     """
     n = len(t)
     age = (t.index[-1] - t.index).days.to_numpy(float)
@@ -333,6 +336,7 @@ def _fit_channel_model(t, c_all, y_hist, *, channel_kind, qend_log_eff=None, bal
     hol = c_all["holiday"].to_numpy()
     ordinary = c_all["eval_slice"].str.startswith("normal").to_numpy() & ~c_all["pre2"].to_numpy()
     use = ordinary[:n]
+    calm_wt = np.where(shock_mask, 0.12, 1.0) if shock_mask is not None else np.ones(n, dtype=float)
     regime = np.where(t.index >= "2014-04-01", 1.0, np.where(t.index >= MATURE, 0.50, 0.14))
 
     yb_hist = t["yBalance"].to_numpy(float).clip(1.0)
@@ -343,8 +347,8 @@ def _fit_channel_model(t, c_all, y_hist, *, channel_kind, qend_log_eff=None, bal
     q_eff = np.zeros(len(c_all), dtype=float) if qend_log_eff is None else qend_log_eff
     log_y = np.log(y_hist.clip(1.0) * bal_scale) - q_eff[:n]
 
-    w_dow = np.exp2(-age / 52.0) * regime * use
-    w_dom = np.exp2(-age / 200.0) * regime * use
+    w_dow = np.exp2(-age / 52.0) * regime * use * calm_wt
+    w_dom = np.exp2(-age / 200.0) * regime * use * calm_wt
     w_ev = np.exp2(-age / 360.0) * np.where(t.index >= MATURE, 1.0, 0.55)
     w_ev /= np.maximum(1.0, c_all["holiday_len"].to_numpy(float)[:n])
     w_ev[(c_all.index[:n].month == 1) & c_all["makeup"].to_numpy()[:n]] = 0.0
@@ -442,22 +446,25 @@ def _fit_channel_model(t, c_all, y_hist, *, channel_kind, qend_log_eff=None, bal
     shape = eff_dow + eff_dom + eff_ev
 
     # Estimate channel level directly via official K=5.9189 + |log(p/y)| spike-sensitive loss
-    # anchored gently to a multi-window median/trimmed level.
+    # anchored gently to a multi-window median/trimmed level (downweighting historical shock days <= cutoff!).
     valid = use & (t.index >= MATURE)
     if valid.sum() < 10:
         valid = use
+    calm_valid = valid & (calm_wt > 0.5)
+    if calm_valid.sum() < 10:
+        calm_valid = valid
     resid = log_y - shape[:n]
     mw_ests = []
     for days in (14, 28, 56, 90):
-        blk = resid[valid & (age < days)]
+        blk = resid[calm_valid & (age < days)]
         if len(blk) < 3:
-            blk = resid[valid][-days:]
+            blk = resid[calm_valid][-days:]
         lo, hi = np.quantile(blk, [0.12, 0.88])
         mw_ests.append(0.70 * float(np.median(blk)) + 0.30 * float(np.clip(blk, lo, hi).mean()))
     lv_mw = float(np.average(mw_ests, weights=(0.30, 0.36, 0.22, 0.12)))
 
-    w_lv = np.exp2(-age / 32.0) * valid
-    w_lv = w_lv / w_lv.sum()
+    w_lv = np.exp2(-age / 32.0) * valid * calm_wt
+    w_lv = w_lv / max(float(w_lv.sum()), 1e-12)
 
     def lv_obj(a):
         v, g = _smooth_official_plus_log_loss(a[0] + shape[:n], log_y, w_lv, log_l1_weight=0.25)
@@ -468,7 +475,7 @@ def _fit_channel_model(t, c_all, y_hist, *, channel_kind, qend_log_eff=None, bal
 
     # Future channel forecast WITH causal q_eff[n:] restored!
     fut = np.exp(lv_opt + shape[n:] + q_eff[n:])
-    return fut, resid, valid
+    return fut, resid, calm_valid
 
 
 @threadpool_limits.wrap(limits=1)
@@ -644,3 +651,127 @@ def causal_qend_redeem_multiplier(train_df, future_df, cutoff_date):
     q_eff, q_audit = _causal_qend_h2_transfer_effect(t, c_all, trans_hist / yb_hist)
     mult = (1.0 - tr_share) + tr_share * np.exp(q_eff[n:])
     return mult, tr_share, q_audit
+
+
+def _causal_historical_shock_mask(t):
+    """Identify strictly-historical (<= cutoff_date) exogenous shock days from observable data ONLY.
+
+    Marks days inside t.index (<= cutoff_date) where:
+      - Interbank SHIBOR term structure is inverted (Interest_1_M > Interest_3_M), OR
+      - Known past IPO subscription / T-1 pre-funding / past PBOC 14d repo cut dates (strictly <= cutoff_date!).
+    Used ONLY to downweight tail shock days when estimating calm next-month baseline levels
+    (e.g., prevents 06-24..30 crunch from inflating Jul R, 07-30/31 cut from crushing Aug P,
+    and 08-27 IPO spike from inflating Sep R!).
+    """
+    from ..external_exante import IPO_SUBSCRIPTION_COUNTS, PBOC_14D_REPO_CUT_BPS
+
+    idx = t.index
+    cutoff = idx[-1]
+    sh1m = t["Interest_1_M"].ffill().bfill().to_numpy(float) if "Interest_1_M" in t.columns else np.zeros(len(t))
+    sh3m = t["Interest_3_M"].ffill().bfill().to_numpy(float) if "Interest_3_M" in t.columns else np.full(len(t), 99.0)
+    inv_shock = (sh1m - sh3m) > 0.05
+
+    ipo_dates = {pd.Timestamp(k) for k in IPO_SUBSCRIPTION_COUNTS if pd.Timestamp(k) <= cutoff}
+    pboc_dates = {pd.Timestamp(k) for k in PBOC_14D_REPO_CUT_BPS if pd.Timestamp(k) <= cutoff}
+
+    shock_p = np.zeros(len(t), dtype=bool)
+    shock_r = inv_shock.copy()
+    for i, d in enumerate(idx):
+        if d in ipo_dates or (d + DAY) in ipo_dates or (d + 2 * DAY) in ipo_dates:
+            shock_r[i] = True
+        # For Purchase, ONLY downweight single-day PBOC cut / heavy IPO subscription drops
+        # (never drop a 15-day SHIBOR regime, which hides real secular level drift!).
+        if d in pboc_dates or (d - DAY) in pboc_dates:
+            shock_p[i] = True
+    return shock_p, shock_r
+
+
+@threadpool_limits.wrap(limits=1)
+def r12_s2_destressed_channel_cn(train_df, future_df, cutoff_date, q_scale=0.50):
+    """Upgraded Stage 1 channel engine: strictly-causal tail destressing + 5-channel + gentle Q-end (q_scale=0.50)."""
+    t, dates = _slice_strict(train_df, future_df, cutoff_date)
+    n, h = len(t), len(dates)
+    c_all = get_calendar(t.index.append(dates))
+    c_fut = c_all.iloc[n:]
+
+    shock_p, shock_r = _causal_historical_shock_mask(t)
+    yb_hist = t["yBalance"].to_numpy(float).clip(1.0)
+    bal_end = float(t["tBalance"].iat[-1])
+    age = (t.index[-1] - t.index).days.to_numpy(float)
+
+    # 1. Purchase = purchase_bank_amt + purchase_bal_amt + deterministic share_amt (tail-destressed!)
+    bank_hist = t["purchase_bank_amt"].to_numpy(float).clip(1.0)
+    bal_hist = t["purchase_bal_amt"].to_numpy(float).clip(1.0)
+    share_hist = t["share_amt"].to_numpy(float).clip(0.0)
+    share_fut = np.full(h, bal_end * float(np.median(share_hist[-7:] / yb_hist[-7:])))
+
+    pred_bank, res_bank, calm_p = _fit_channel_model(
+        t, c_all, bank_hist, channel_kind="bank_p", bal_elast=0.0, shock_mask=shock_p
+    )
+    pred_bal, _, _ = _fit_channel_model(
+        t, c_all, bal_hist, channel_kind="bal_p", bal_elast=0.0, shock_mask=shock_p
+    )
+    pred_p = pred_bank + pred_bal + share_fut
+
+    # 2. Redeem = transfer_amt (gentle institutional Q-end q_scale) + consume_ex_cat4 + category4 (tail-destressed!)
+    trans_hist = t["transfer_amt"].to_numpy(float).clip(1.0)
+    c4_hist = t["category4"].to_numpy(float).clip(0.0)
+    cons_tot = t["consume_amt"].to_numpy(float).clip(1.0)
+    cons_ex_c4 = np.maximum(cons_tot - c4_hist, 0.20 * cons_tot)
+
+    tr_rate = trans_hist / yb_hist
+    qend_full, q_audit = _causal_qend_h2_transfer_effect(t, c_all, tr_rate)
+    # Remove full historical Q-end before estimating calm seasonality; apply q_scale * qend on future H2!
+    q_for_fit = qend_full.copy()
+    q_for_fit[n:] = q_scale * qend_full[n:]
+
+    pred_trans, _, calm_r = _fit_channel_model(
+        t, c_all, trans_hist, channel_kind="transfer_r", qend_log_eff=q_for_fit, bal_elast=0.45, shock_mask=shock_r
+    )
+    pred_cons_ex, _, _ = _fit_channel_model(
+        t, c_all, cons_ex_c4, channel_kind="consume_r", bal_elast=0.20, shock_mask=None
+    )
+    pred_c4 = _forecast_category4(t, c_all, n)
+    pred_r = pred_trans + pred_cons_ex + pred_c4
+
+    # 3. Clean cash-flow reconciliation using ONLY calm (non-shock) historical days!
+    r_ds_hist = trans_hist * np.exp(-qend_full[:n]) + cons_tot
+    net = t["total_purchase_amt"].to_numpy(float) - r_ds_hist
+    calm_both = ~(shock_p | shock_r)
+    net_blocks = []
+    for k in (10, 24, 42):
+        blk = net[calm_both & (age < k)]
+        if len(blk) < 3:
+            blk = net[-k:]
+        net_blocks.append(float(np.median(blk)))
+    net_est = float(np.average(net_blocks, weights=(0.45, 0.35, 0.20)))
+    net_est *= 14.0 * (-np.expm1(-h / 14.0)) / h
+
+    rec = res_bank[calm_p & (age < 14)]
+    prv = res_bank[calm_p & (age >= 14) & (age < 42)]
+    if len(rec) >= 4 and len(prv) >= 4:
+        trend = float(np.clip(np.exp(np.median(rec) - np.median(prv)), 0.78, 1.28))
+        pred_p = pred_p * (trend ** 0.42)
+
+    r_no_q = float((pred_trans * np.exp(-q_for_fit[n:]) + pred_cons_ex + pred_c4).mean())
+    p_cash = float(np.clip((r_no_q + net_est) / max(float(pred_p.mean()), 1.0), 0.75, 1.32))
+    pred_p = pred_p * (p_cash ** 0.40)
+
+    # Settled-balance acceleration impulse on ordinary workdays.
+    stock = t["tBalance"].to_numpy(float)
+    maturity = float(np.clip(((t.index[-1] - MATURE).days - 28.0) / 35.0, 0.0, 1.0))
+    if len(stock) >= 49 and maturity > 0.0:
+        last, mid, old = stock[-7:].mean(), stock[-21:-14].mean(), stock[-49:-42].mean()
+        acc = float(np.log(last / mid) - 0.5 * np.log(mid / old))
+        imp = float(np.clip(acc, -0.09, 0.09)) * maturity
+        work = c_fut["eval_slice"].eq("normal_workday").to_numpy(float)
+        pred_p = pred_p * np.exp(work * imp)
+        pred_r = pred_r * np.exp(-0.55 * work * imp)
+
+    res = pd.DataFrame({
+        "report_date": dates,
+        "pred_purchase": pred_p,
+        "pred_redeem": pred_r,
+    })
+    res.attrs.update(qend_audit=q_audit, q_scale=q_scale)
+    return res

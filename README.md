@@ -109,7 +109,8 @@ daily = df.groupby("report_date")[["total_purchase_amt", "total_redeem_amt"]].su
 | Round 8 | `final_round8_ensemble` | 126.8574 | AST 校验四范式完全独立重构，沉淀干净低自由度周期模型 `r8_a1`/`r8_a2` |
 | Round 9 | `final_round9_ensemble` | 128.7194 | 7 通道快周周期修复回升 +1.86，复盘发现未接触折 `r20140315` 与 DOM 平滑度可作核心反过拟合探针 |
 | Round 10 | `final_round10_ensemble` | 129.9893 | 历史第 2 高分（较 R9 +1.27 / 较 R8 +3.13）：极简防过拟合升级（`r10_c1` + 平稳结构先验嵌套 LOFO） |
-| Round 11 | `final_round11_ensemble` | 待评测 | 独立资金通道状态空间 `r11_c1` 破除 P1/P2 同源坍缩，剔除 R10 赎回毛刺，双边平滑度与 5 曲线全胜 R6 |
+| Round 11 | `final_round11_ensemble` | 未提交（已归档） | 独立资金通道状态空间 `r11_c1` 破除 P1/P2 同源坍缩（`CV_new = 131.99`, `m06 = 95.0`），后转向先修评价体系与尖峰建模 |
+| **Round 12** | **`r12_final_stage2_exante_q50`** | **待评测（最新）** | **官方曲线 `K=5.9189` 重建**：8 范式去尾毒 Stage 1（`q_scale=0.50` 温和季末底噪）+ 5 因子事前公开外部残差符号锁定 L2 岭回归（资金守恒 IPO 备资/净解冻 + `T-1` `SHIBOR 1M-3M` 倒挂 + 盘前 `GC007` 倒挂 + `T-1` 余额宝 7 日年化周变动），**严格 LOFO `CV_new = 143.79`（vs R6 `+12.40`），`m06 = 127.93`（`+33.35`），`min/mean = 0.890 PASS`，归零项 `38 → 20`，`σ = 0.160`** |
 
 ### 官方评价曲线（`K = 5.9189`）与本地 CV 使用限制
 

@@ -99,8 +99,8 @@ def build_exante_external_table(start="2013-07-01", end="2014-09-30"):
     sep_pub = pd.read_csv(SEP_RATES_CSV, parse_dates=["report_date"])
     sh_full = pd.concat(
         [
-            sh_loc[["report_date", "Interest_O_N", "Interest_1_W", "Interest_2_W", "Interest_1_M"]],
-            sep_pub.dropna(subset=["Interest_1_M"])[["report_date", "Interest_O_N", "Interest_1_W", "Interest_2_W", "Interest_1_M"]],
+            sh_loc[["report_date", "Interest_O_N", "Interest_1_W", "Interest_2_W", "Interest_1_M", "Interest_3_M"]],
+            sep_pub.dropna(subset=["Interest_1_M"])[["report_date", "Interest_O_N", "Interest_1_W", "Interest_2_W", "Interest_1_M", "Interest_3_M"]],
         ],
         ignore_index=True,
     ).drop_duplicates("report_date").sort_values("report_date").set_index("report_date")
@@ -119,8 +119,17 @@ def build_exante_external_table(start="2013-07-01", end="2014-09-30"):
 
     df["shibor_1m_prev"] = sh_cal["Interest_1_M"]
     df["shibor_2w_prev"] = sh_cal["Interest_2_W"]
+    df["shibor_3m_prev"] = sh_cal["Interest_3_M"]
     df["shibor_on_prev"] = sh_cal["Interest_O_N"]
     df["yuebao_7d_prev"] = yb_cal
+
+    # Textbook money-market term-structure inversion (ZERO tunable thresholds, strictly T-1!):
+    # Positive ONLY during genuine short/mid-term liquidity crunches (Dec-13, Jan-14, Jun-14, Jul-14);
+    # exact 0.000 in calm months (Apr, May, Aug, Sep-2014)!
+    df["sh_inv_1m_3m"] = np.maximum(0.0, df["shibor_1m_prev"] - df["shibor_3m_prev"])
+    df["sh_inv_2w_3m"] = np.maximum(0.0, df["shibor_2w_prev"] - df["shibor_3m_prev"])
+    # Concave sqrt/log1p transform so extreme Dec-13 (+2.14%) and Jun-14 (+0.87%) scale smoothly
+    df["sh_inv_1m_log"] = np.log1p(df["sh_inv_1m_3m"])
 
     # Key financial arbitrage spread: max(0, SHIBOR_1M(T-1) - Yu'EBao_7d(T-1))!
     # Zero whenever Yu'EBao beats interbank 1M rate (Apr, May); surges up to +1.18% in mid/late Jun!
